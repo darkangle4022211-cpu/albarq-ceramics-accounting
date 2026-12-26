@@ -1,0 +1,419 @@
+{
+  "project": "albarq ciramics accounting software",
+  "version": "1.0.0",
+  "architecture": "Enterprise Multi-Tier .NET 6 WPF MVVM Architecture with SQLCipher Database",
+  "description": "Multi-tier enterprise accounting, ceramic tile stock control, wholesale POS, and financial reporting ERP built on .NET 6 WPF MVVM, SQLCipher encrypted SQLite, Flyway migrations (V1-V18), and dual-tier pricing.",
+  "generated_at": "2026-09-24T18:29:42Z",
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "name": "albarq ciramics accounting software"
+  },
+  "stats": {
+    "total_nodes": 12,
+    "total_edges": 12,
+    "subsystems": 5
+  },
+  "groups": {
+    "desktop_ui": {
+      "name": "WPF Presentation (MVVM)",
+      "description": "Views, ViewModels, Ribbon Shell, and Document Center."
+    },
+    "core_domain": {
+      "name": "ALBARQ.Core Domain Layer",
+      "description": "Ceramic pricing engine, customer ledgers, and invoice models."
+    },
+    "data_access": {
+      "name": "ALBARQ.Data Persistence",
+      "description": "EF Core context, SQLCipher encryption, and V1-V18 schema migrations."
+    },
+    "reporting": {
+      "name": "ALBARQ.Reports Engine",
+      "description": "Thermal invoice slips, customer account statements, and PDF reports."
+    },
+    "deployment": {
+      "name": "Packaging & Inno Setup",
+      "description": "Inno Setup compiler installer scripts and portable builds."
+    }
+  },
+  "nodes": [
+    {
+      "id": "wpf_app",
+      "label": "App.xaml.cs",
+      "type": "entrypoint",
+      "file_type": "code",
+      "group": "desktop_ui",
+      "path": "ALBARQ.Desktop/App.xaml.cs",
+      "description": "Application startup, IOC container registration, and splash loader.",
+      "source_file": "ALBARQ.Desktop/App.xaml.cs",
+      "norm_label": "app.xaml.cs",
+      "community": 669
+    },
+    {
+      "id": "main_window",
+      "label": "MainWindow.xaml",
+      "type": "main_view",
+      "file_type": "code",
+      "group": "desktop_ui",
+      "path": "ALBARQ.Desktop/Views/MainWindow.xaml",
+      "description": "Master navigation shell, tab manager, and quick-action ribbon.",
+      "source_file": "ALBARQ.Desktop/Views/MainWindow.xaml",
+      "norm_label": "mainwindow.xaml",
+      "community": 669
+    },
+    {
+      "id": "sales_vm",
+      "label": "SalesInvoiceViewModel.cs",
+      "type": "view_model",
+      "file_type": "code",
+      "group": "desktop_ui",
+      "path": "ALBARQ.Desktop/ViewModels/SalesInvoiceViewModel.cs",
+      "description": "Sale invoice calculation, carton/meter converter, discount rules.",
+      "source_file": "ALBARQ.Desktop/ViewModels/SalesInvoiceViewModel.cs",
+      "norm_label": "salesinvoiceviewmodel.cs",
+      "community": 669
+    },
+    {
+      "id": "inventory_vm",
+      "label": "InventoryViewModel.cs",
+      "type": "view_model",
+      "file_type": "code",
+      "group": "desktop_ui",
+      "path": "ALBARQ.Desktop/ViewModels/InventoryViewModel.cs",
+      "description": "Tile inventory tracking, batch allocation, and weighted cost calculation.",
+      "source_file": "ALBARQ.Desktop/ViewModels/InventoryViewModel.cs",
+      "norm_label": "inventoryviewmodel.cs",
+      "community": 669
+    },
+    {
+      "id": "doc_center_vm",
+      "label": "DocumentCenterViewModel.cs",
+      "type": "view_model",
+      "file_type": "code",
+      "group": "desktop_ui",
+      "path": "ALBARQ.Desktop/ViewModels/DocumentCenterViewModel.cs",
+      "description": "Document management, scanned receipt and billty attachment viewer.",
+      "source_file": "ALBARQ.Desktop/ViewModels/DocumentCenterViewModel.cs",
+      "norm_label": "documentcenterviewmodel.cs",
+      "community": 669
+    },
+    {
+      "id": "core_models",
+      "label": "ALBARQ.Core Models",
+      "type": "domain_entities",
+      "file_type": "code",
+      "group": "core_domain",
+      "path": "ALBARQ.Core/Models/",
+      "description": "Customer, Item, SaleInvoice, PurchaseInvoice, and Ledger entities.",
+      "source_file": "ALBARQ.Core/Models/",
+      "norm_label": "albarq.core models",
+      "community": 295
+    },
+    {
+      "id": "pricing_engine",
+      "label": "PricingEngine.cs",
+      "type": "domain_service",
+      "file_type": "code",
+      "group": "core_domain",
+      "path": "ALBARQ.Core/Services/PricingEngine.cs",
+      "description": "Calculates multi-tier ceramic wholesale, contractor, and retail prices.",
+      "source_file": "ALBARQ.Core/Services/PricingEngine.cs",
+      "norm_label": "pricingengine.cs",
+      "community": 295
+    },
+    {
+      "id": "db_context",
+      "label": "AlbarqDbContext.cs",
+      "type": "data_context",
+      "file_type": "code",
+      "group": "data_access",
+      "path": "ALBARQ.Data/AlbarqDbContext.cs",
+      "description": "Entity Framework Core SQLCipher encrypted database context.",
+      "source_file": "ALBARQ.Data/AlbarqDbContext.cs",
+      "norm_label": "albarqdbcontext.cs",
+      "community": 88
+    },
+    {
+      "id": "doc_repo",
+      "label": "DocumentImageRepository.cs",
+      "type": "repository",
+      "file_type": "code",
+      "group": "data_access",
+      "path": "ALBARQ.Data/Repositories/DocumentImageRepository.cs",
+      "description": "BLOB repository for storing scanned receipts and payment proof.",
+      "source_file": "ALBARQ.Data/Repositories/DocumentImageRepository.cs",
+      "norm_label": "documentimagerepository.cs",
+      "community": 88
+    },
+    {
+      "id": "migrations",
+      "label": "Migrations V1..V18",
+      "type": "db_migrations",
+      "file_type": "schema",
+      "group": "data_access",
+      "path": "ALBARQ.Data/Migrations/",
+      "description": "Flyway SQL migrations: billty tracking, stock histories, document images.",
+      "source_file": "ALBARQ.Data/Migrations/",
+      "norm_label": "migrations v1..v18",
+      "community": 88
+    },
+    {
+      "id": "report_service",
+      "label": "ReportGenerator.cs",
+      "type": "reports",
+      "file_type": "code",
+      "group": "reporting",
+      "path": "ALBARQ.Reports/ReportGenerator.cs",
+      "description": "FastReport and SkiaSharp thermal invoice receipt generator.",
+      "source_file": "ALBARQ.Reports/ReportGenerator.cs",
+      "norm_label": "reportgenerator.cs",
+      "community": 287
+    },
+    {
+      "id": "inno_installer",
+      "label": "installer.iss",
+      "type": "packaging",
+      "file_type": "config",
+      "group": "deployment",
+      "path": "installer.iss",
+      "description": "Inno Setup compiler script for building self-contained portable .exe.",
+      "source_file": "installer.iss",
+      "norm_label": "installer.iss",
+      "community": 148
+    }
+  ],
+  "edges": [
+    {
+      "source": "wpf_app",
+      "target": "main_window",
+      "type": "initializes",
+      "label": "Show MainWindow",
+      "protocol": "WPF Thread",
+      "kind": "initializes",
+      "weight": 1.0
+    },
+    {
+      "source": "main_window",
+      "target": "sales_vm",
+      "type": "binds",
+      "label": "DataContext = SalesVM",
+      "protocol": "XAML Binding",
+      "kind": "binds",
+      "weight": 1.0
+    },
+    {
+      "source": "main_window",
+      "target": "inventory_vm",
+      "type": "binds",
+      "label": "DataContext = InventoryVM",
+      "protocol": "XAML Binding",
+      "kind": "binds",
+      "weight": 1.0
+    },
+    {
+      "source": "main_window",
+      "target": "doc_center_vm",
+      "type": "binds",
+      "label": "DataContext = DocCenterVM",
+      "protocol": "XAML Binding",
+      "kind": "binds",
+      "weight": 1.0
+    },
+    {
+      "source": "sales_vm",
+      "target": "pricing_engine",
+      "type": "calculates",
+      "label": "GetItemPrice()",
+      "protocol": "Method Call",
+      "kind": "calculates",
+      "weight": 1.0
+    },
+    {
+      "source": "sales_vm",
+      "target": "core_models",
+      "type": "creates",
+      "label": "New SaleInvoice",
+      "protocol": "Instantiate",
+      "kind": "creates",
+      "weight": 1.0
+    },
+    {
+      "source": "sales_vm",
+      "target": "db_context",
+      "type": "commits",
+      "label": "SaveChangesAsync()",
+      "protocol": "EF Core",
+      "kind": "commits",
+      "weight": 1.0
+    },
+    {
+      "source": "inventory_vm",
+      "target": "db_context",
+      "type": "updates",
+      "label": "Stock Reconciliation",
+      "protocol": "EF Core",
+      "kind": "updates",
+      "weight": 1.0
+    },
+    {
+      "source": "doc_center_vm",
+      "target": "doc_repo",
+      "type": "persists",
+      "label": "SaveDocumentImage()",
+      "protocol": "Repository Call",
+      "kind": "persists",
+      "weight": 1.0
+    },
+    {
+      "source": "db_context",
+      "target": "migrations",
+      "type": "migrates",
+      "label": "ExecuteSqlRaw(V1..V18)",
+      "protocol": "SQL Migration",
+      "kind": "migrates",
+      "weight": 1.0
+    },
+    {
+      "source": "sales_vm",
+      "target": "report_service",
+      "type": "prints",
+      "label": "PrintThermalSlip()",
+      "protocol": "SkiaSharp / Windows Spooler",
+      "kind": "prints",
+      "weight": 1.0
+    },
+    {
+      "source": "inno_installer",
+      "target": "wpf_app",
+      "type": "packages",
+      "label": "Bundle SingleFile Exe",
+      "protocol": "Build Pipeline",
+      "kind": "packages",
+      "weight": 1.0
+    }
+  ],
+  "links": [
+    {
+      "source": "wpf_app",
+      "target": "main_window",
+      "type": "initializes",
+      "label": "Show MainWindow",
+      "protocol": "WPF Thread",
+      "kind": "initializes",
+      "weight": 1.0
+    },
+    {
+      "source": "main_window",
+      "target": "sales_vm",
+      "type": "binds",
+      "label": "DataContext = SalesVM",
+      "protocol": "XAML Binding",
+      "kind": "binds",
+      "weight": 1.0
+    },
+    {
+      "source": "main_window",
+      "target": "inventory_vm",
+      "type": "binds",
+      "label": "DataContext = InventoryVM",
+      "protocol": "XAML Binding",
+      "kind": "binds",
+      "weight": 1.0
+    },
+    {
+      "source": "main_window",
+      "target": "doc_center_vm",
+      "type": "binds",
+      "label": "DataContext = DocCenterVM",
+      "protocol": "XAML Binding",
+      "kind": "binds",
+      "weight": 1.0
+    },
+    {
+      "source": "sales_vm",
+      "target": "pricing_engine",
+      "type": "calculates",
+      "label": "GetItemPrice()",
+      "protocol": "Method Call",
+      "kind": "calculates",
+      "weight": 1.0
+    },
+    {
+      "source": "sales_vm",
+      "target": "core_models",
+      "type": "creates",
+      "label": "New SaleInvoice",
+      "protocol": "Instantiate",
+      "kind": "creates",
+      "weight": 1.0
+    },
+    {
+      "source": "sales_vm",
+      "target": "db_context",
+      "type": "commits",
+      "label": "SaveChangesAsync()",
+      "protocol": "EF Core",
+      "kind": "commits",
+      "weight": 1.0
+    },
+    {
+      "source": "inventory_vm",
+      "target": "db_context",
+      "type": "updates",
+      "label": "Stock Reconciliation",
+      "protocol": "EF Core",
+      "kind": "updates",
+      "weight": 1.0
+    },
+    {
+      "source": "doc_center_vm",
+      "target": "doc_repo",
+      "type": "persists",
+      "label": "SaveDocumentImage()",
+      "protocol": "Repository Call",
+      "kind": "persists",
+      "weight": 1.0
+    },
+    {
+      "source": "db_context",
+      "target": "migrations",
+      "type": "migrates",
+      "label": "ExecuteSqlRaw(V1..V18)",
+      "protocol": "SQL Migration",
+      "kind": "migrates",
+      "weight": 1.0
+    },
+    {
+      "source": "sales_vm",
+      "target": "report_service",
+      "type": "prints",
+      "label": "PrintThermalSlip()",
+      "protocol": "SkiaSharp / Windows Spooler",
+      "kind": "prints",
+      "weight": 1.0
+    },
+    {
+      "source": "inno_installer",
+      "target": "wpf_app",
+      "type": "packages",
+      "label": "Bundle SingleFile Exe",
+      "protocol": "Build Pipeline",
+      "kind": "packages",
+      "weight": 1.0
+    }
+  ],
+  "data_flows": [
+    {
+      "name": "Ceramics POS Sale Invoice Creation & Inventory Deduction",
+      "steps": [
+        "1. Cashier opens Sales Invoice View and selects customer account",
+        "2. Tile item entered via barcode scanner or SKU search",
+        "3. PricingEngine checks customer discount tier and applies wholesale rate",
+        "4. Quantity converted from cartons to square meters automatically",
+        "5. Invoice committed to SQLCipher database within transaction scope",
+        "6. Stock balance in items table decreased by sold quantity; history logged",
+        "7. Thermal receipt sent directly to POS printer via ReportGenerator"
+      ]
+    }
+  ]
+}

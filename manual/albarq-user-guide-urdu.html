@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AL-BARQ سیرامکس اکاؤنٹنگ سافٹ ویئر - مکمل صارف گائیڈ</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Inter:wght@400;600;700&display=swap');
+
+  :root {
+    --primary: #DC2626;
+    --primary-dark: #991B1B;
+    --accent: #F59E0B;
+    --bg: #FFFFFF;
+    --text: #1E293B;
+    --text-light: #64748B;
+    --border: #E2E8F0;
+    --card-bg: #F8FAFC;
+    --code-bg: #F1F5F9;
+    --success: #059669;
+    --info: #2563EB;
+    --warning: #D97706;
+    --danger: #DC2626;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Urdu Typesetting', serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 2.2;
+    font-size: 16px;
+    direction: rtl;
+    text-align: right;
+  }
+
+  /* ── Cover Page ── */
+  .cover-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 50%, #991B1B 100%);
+    color: white;
+    text-align: center;
+    page-break-after: always;
+    padding: 40px;
+  }
+  .cover-page .logo {
+    font-size: 72px;
+    font-weight: 700;
+    font-family: 'Inter', sans-serif;
+    color: #DC2626;
+    text-shadow: 0 4px 20px rgba(220,38,38,0.5);
+    margin-bottom: 10px;
+    letter-spacing: 6px;
+  }
+  .cover-page .logo-icon { font-size: 80px; margin-bottom: 20px; }
+  .cover-page h1 {
+    font-size: 36px;
+    margin: 20px 0 10px;
+    font-weight: 700;
+  }
+  .cover-page .subtitle {
+    font-size: 22px;
+    color: #CBD5E1;
+    margin-bottom: 40px;
+  }
+  .cover-page .version {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #94A3B8;
+    margin-top: 60px;
+  }
+
+  /* ── Table of Contents ── */
+  .toc {
+    page-break-after: always;
+    padding: 60px 80px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .toc h2 {
+    font-size: 32px;
+    color: var(--primary);
+    border-bottom: 3px solid var(--primary);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+  }
+  .toc-list {
+    list-style: none;
+    counter-reset: toc-counter;
+  }
+  .toc-list li {
+    counter-increment: toc-counter;
+    padding: 10px 0;
+    border-bottom: 1px dotted var(--border);
+    font-size: 18px;
+  }
+  .toc-list li::before {
+    content: counter(toc-counter) " ─ ";
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    color: var(--primary);
+    margin-left: 8px;
+  }
+  .toc-list li a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .toc-list li a:hover { color: var(--primary); }
+
+  /* ── Main Content ── */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 80px;
+  }
+
+  h2.section-title {
+    font-size: 30px;
+    color: var(--primary);
+    border-bottom: 3px solid var(--primary);
+    padding-bottom: 8px;
+    margin: 50px 0 20px;
+    page-break-before: always;
+  }
+  h2.section-title:first-of-type { page-break-before: auto; }
+
+  h3 {
+    font-size: 22px;
+    color: var(--primary-dark);
+    margin: 25px 0 10px;
+  }
+
+  p {
+    margin: 10px 0;
+    text-align: justify;
+    direction: rtl;
+  }
+
+  /* ── Screenshot Styling ── */
+  .screenshot {
+    text-align: center;
+    margin: 25px 0;
+    page-break-inside: avoid;
+  }
+  .screenshot img {
+    max-width: 100%;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  .screenshot .caption {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-top: 8px;
+    font-style: italic;
+  }
+
+  /* ── Step Lists ── */
+  .steps {
+    list-style: none;
+    counter-reset: step-counter;
+    margin: 15px 0;
+    padding: 0;
+  }
+  .steps li {
+    counter-increment: step-counter;
+    padding: 12px 20px 12px 15px;
+    margin: 8px 0;
+    background: var(--card-bg);
+    border-radius: 8px;
+    border-right: 4px solid var(--primary);
+    position: relative;
+  }
+  .steps li::before {
+    content: counter(step-counter);
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: white;
+    background: var(--primary);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    margin-left: 10px;
+    vertical-align: middle;
+  }
+
+  /* ── Keyboard Shortcut Table ── */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    direction: rtl;
+  }
+  th, td {
+    padding: 12px 16px;
+    border: 1px solid var(--border);
+    text-align: right;
+  }
+  th {
+    background: var(--primary);
+    color: white;
+    font-weight: 700;
+  }
+  tr:nth-child(even) { background: var(--card-bg); }
+  .key-badge {
+    font-family: 'Inter', sans-serif;
+    background: #1E293B;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    direction: ltr;
+  }
+
+  /* ── Info Boxes ── */
+  .info-box {
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    page-break-inside: avoid;
+  }
+  .info-box.tip {
+    background: #F0FDF4;
+    border-right: 4px solid var(--success);
+    color: #166534;
+  }
+  .info-box.warning {
+    background: #FFFBEB;
+    border-right: 4px solid var(--warning);
+    color: #92400E;
+  }
+  .info-box.danger {
+    background: #FEF2F2;
+    border-right: 4px solid var(--danger);
+    color: #991B1B;
+  }
+  .info-box.info {
+    background: #EFF6FF;
+    border-right: 4px solid var(--info);
+    color: #1E40AF;
+  }
+  .info-box strong { display: block; margin-bottom: 5px; font-size: 17px; }
+
+  /* ── Footer ── */
+  .footer {
+    text-align: center;
+    padding: 30px;
+    color: var(--text-light);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+    margin-top: 50px;
+  }
+
+  @media print {
+    body { font-size: 14px; }
+    .container { padding: 20px 40px; }
+    .cover-page { min-height: 95vh; }
+    h2.section-title { page-break-before: always; }
+    .screenshot, .info-box, .steps li { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════ -->
+<!--                      COVER PAGE                          -->
+<!-- ══════════════════════════════════════════════════════════ -->
+<div class="cover-page">
+  <div class="logo-icon">⚡</div>
+  <div class="logo">AL-BARQ</div>
+  <h1>سیرامکس اکاؤنٹنگ سافٹ ویئر</h1>
+  <div class="subtitle">مکمل اردو صارف گائیڈ</div>
+  <p style="font-size: 18px; max-width: 600px; color: #CBD5E1; line-height: 1.8;">
+    یہ گائیڈ آپ کو سافٹ ویئر کی تمام خصوصیات سیکھنے میں مدد دے گی۔<br>
+    ہر فنکشن کی تصویر اور آسان اردو میں وضاحت شامل ہے۔
+  </p>
+  <div class="version">Version 1.0 &nbsp;|&nbsp; تیار کردہ: جولائی 2026</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════ -->
+<!--                   TABLE OF CONTENTS                       -->
+<!-- ══════════════════════════════════════════════════════════ -->
+<div class="toc">
+  <h2>📑 فہرست مضامین</h2>
+  <ol class="toc-list">
+    <li><a href="#intro">تعارف اور سافٹ ویئر انسٹال کرنا</a></li>
+    <li><a href="#shortcuts">کی بورڈ شارٹ کٹ (تمام بٹن)</a></li>
+    <li><a href="#sidebar">سائیڈ بار نیویگیشن (مینیو)</a></li>
+    <li><a href="#dashboard">ڈیش بورڈ (Dashboard)</a></li>
+    <li><a href="#receive-stock">اسٹاک وصول کرنا / خریداری (Receive Stock) — F1</a></li>
+    <li><a href="#stock-list">اسٹاک لسٹ (Stock List) — F6</a></li>
+    <li><a href="#new-sale">نئی فروخت / انوائس بنانا (New Sale) — F2</a></li>
+    <li><a href="#sales-register">سیلز رجسٹر (Sales Register) — F3</a></li>
+    <li><a href="#purchases-register">خریداریاں رجسٹر (Purchases Register)</a></li>
+    <li><a href="#document-center">ڈاکیومنٹ سینٹر / تصویری ریکارڈ (Document Center) — F5</a></li>
+    <li><a href="#ai-assist">آئی اے اسسٹنٹ / ذہین مدد (AI Assist) — F12</a></li>
+    <li><a href="#khata">کھاتہ / گاہک لسٹ (Khata) — F7</a></li>
+    <li><a href="#customer-detail">گاہک کی تفصیل اور لیجر (Customer Ledger)</a></li>
+    <li><a href="#reports">رپورٹس / حساب کتاب (Reports) — F8</a></li>
+    <li><a href="#balance-sheet">بیلنس شیٹ (Balance Sheet) — F11</a></li>
+    <li><a href="#backup">بیک اپ اور بحالی (Backup & Restore) — F10</a></li>
+    <li><a href="#settings">ترتیبات / سیٹنگز (Settings) — F9</a></li>
+    <li><a href="#trash">کچرا دان / ڈیلیٹ شدہ آئٹمز (Trash)</a></li>
+    <li><a href="#tips">اہم مشورے اور عمومی سوالات</a></li>
+  </ol>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════ -->
+<!--                       CONTENT                             -->
+<!-- ══════════════════════════════════════════════════════════ -->
+<div class="container">
+
+<!-- ─────────────── 1. INTRODUCTION ─────────────── -->
+<h2 class="section-title" id="intro">⚡ ۱. تعارف اور سافٹ ویئر انسٹال کرنا</h2>
+
+<h3>AL-BARQ کیا ہے؟</h3>
+<p>
+  AL-BARQ ایک مکمل اکاؤنٹنگ اور انوینٹری مینجمنٹ سافٹ ویئر ہے جو خاص طور پر سیرامکس اور ٹائلز کی دکانوں کے لیے بنایا گیا ہے۔ اس سافٹ ویئر کی مدد سے آپ اپنی دکان کا مکمل حساب کتاب رکھ سکتے ہیں۔
+</p>
+
+<h3>سافٹ ویئر کی اہم خصوصیات:</h3>
+<ol class="steps">
+  <li>اسٹاک / مال کی خریداری کا ریکارڈ رکھنا</li>
+  <li>گاہکوں کو سامان بیچنا اور انوائس (بل) بنانا</li>
+  <li>گاہکوں کا کھاتہ (ادھار، جمع، باقی) دیکھنا</li>
+  <li>تصاویر اور دستاویزات محفوظ کرنا (ڈاکیومنٹ سینٹر)</li>
+  <li>بیلنس شیٹ اور مالی رپورٹس دیکھنا</li>
+  <li>ڈیٹا بیک اپ اور بحالی</li>
+</ol>
+
+<h3>انسٹال کرنے کا طریقہ:</h3>
+<ol class="steps">
+  <li><strong>سیٹ اپ فائل چلائیں:</strong> <code>AL-BARQ-Setup-v1.0.0</code> فائل پر ڈبل کلک کریں۔</li>
+  <li><strong>لائسنس ایگریمنٹ:</strong> "I accept the agreement" منتخب کریں اور "Next" دبائیں۔</li>
+  <li><strong>انسٹال فولڈر:</strong> جہاں چاہیں وہاں انسٹال کریں (عام طور پر <code>C:\Program Files\AL-BARQ</code>)۔</li>
+  <li><strong>ڈیسک ٹاپ شارٹ کٹ:</strong> "Create a desktop shortcut" پر ٹک لگائیں۔</li>
+  <li><strong>"Install" بٹن دبائیں</strong> اور انتظار کریں۔ چند سیکنڈ میں انسٹال ہو جائے گا۔</li>
+  <li><strong>"Finish" دبائیں</strong> اور سافٹ ویئر کھل جائے گا۔</li>
+</ol>
+
+<div class="info-box tip">
+  <strong>✅ مشورہ:</strong>
+  پہلی بار چلانے پر ونڈوز آپ سے اجازت مانگ سکتا ہے۔ "Yes" یا "Run Anyway" دبا دیں۔ یہ بالکل محفوظ ہے۔
+</div>
+
+<!-- ─────────────── 2. KEYBOARD SHORTCUTS ─────────────── -->
+<h2 class="section-title" id="shortcuts">⌨ ۲. کی بورڈ شارٹ کٹ (تمام بٹن)</h2>
+
+<p>
+  آپ سافٹ ویئر کے کسی بھی سیکشن میں جانے کے لیے کی بورڈ کے بٹن استعمال کر سکتے ہیں۔ ماؤس کی ضرورت نہیں! نیچے تمام شارٹ کٹ بٹنز کی فہرست دی گئی ہے:
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>بٹن</th>
+      <th>سیکشن کا نام</th>
+      <th>اردو میں</th>
+      <th>کیا کرتا ہے</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="key-badge">F1</span></td>
+      <td>Receive Stock</td>
+      <td>اسٹاک وصول / خریداری</td>
+      <td>نئی خریداری کا فارم کھولتا ہے — سپلائر سے مال آنے پر استعمال کریں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F2</span></td>
+      <td>New Sale</td>
+      <td>نئی فروخت</td>
+      <td>نئی سیل / انوائس بنانے کا فارم کھولتا ہے</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F3</span></td>
+      <td>Sales Register</td>
+      <td>فروخت کا رجسٹر</td>
+      <td>پچھلی تمام سیلز کی فہرست دکھاتا ہے</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F5</span></td>
+      <td>Document Center</td>
+      <td>تصویری ریکارڈ</td>
+      <td>تصاویر اور دستاویزات محفوظ کرنے کا سیکشن</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F6</span></td>
+      <td>Stock List</td>
+      <td>سٹاک لسٹ</td>
+      <td>تمام آئٹمز (مال) کی فہرست اور موجودہ مقدار</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F7</span></td>
+      <td>Khata</td>
+      <td>کھاتہ / گاہک لسٹ</td>
+      <td>تمام گاہکوں کی فہرست اور ان کا حساب</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F8</span></td>
+      <td>Reports</td>
+      <td>حساب کتاب / رپورٹس</td>
+      <td>مختلف مالی رپورٹس دیکھیں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F9</span></td>
+      <td>Settings</td>
+      <td>ترتیبات</td>
+      <td>دکان کا نام، فون نمبر وغیرہ تبدیل کریں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F10</span></td>
+      <td>Backup & Restore</td>
+      <td>بیک اپ اور بحالی</td>
+      <td>ڈیٹا کی کاپی بنائیں یا پرانا ڈیٹا واپس لائیں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F11</span></td>
+      <td>Balance Sheet</td>
+      <td>بیلنس شیٹ</td>
+      <td>مکمل مالی خلاصہ — کتنا آیا، کتنا گیا، کتنا بچا</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F12</span></td>
+      <td>AI Assist</td>
+      <td>ذہین مدد</td>
+      <td>مصنوعی ذہانت سے مدد (تجرباتی)</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ─────────────── 3. SIDEBAR ─────────────── -->
+<h2 class="section-title" id="sidebar">📋 ۳. سائیڈ بار نیویگیشن (مینیو)</h2>
+
+<p>
+  سافٹ ویئر کے بائیں طرف ایک مینیو ہے جسے "سائیڈ بار" کہتے ہیں۔ یہاں سے آپ سافٹ ویئر کے تمام سیکشنز میں جا سکتے ہیں۔ ہر بٹن کے ساتھ اس کا کی بورڈ شارٹ کٹ بھی لکھا ہوا ہے۔
+</p>
+
+<div class="screenshot">
+  <img src="images/sidebar.png" alt="سائیڈ بار نیویگیشن">
+  <div class="caption">سائیڈ بار — سافٹ ویئر کا مین مینیو (بائیں طرف)</div>
+</div>
+
+<!-- ─────────────── 4. DASHBOARD ─────────────── -->
+<h2 class="section-title" id="dashboard">🏠 ۴. ڈیش بورڈ (Dashboard)</h2>
+
+<p>
+  جب آپ سافٹ ویئر کھولتے ہیں تو سب سے پہلے ڈیش بورڈ نظر آتا ہے۔ یہ آپ کے کاروبار کا خلاصہ ہے۔
+</p>
+
+<div class="screenshot">
+  <img src="images/dashboard.png" alt="ڈیش بورڈ">
+  <div class="caption">ڈیش بورڈ — کاروبار کا روزانہ خلاصہ اور گرافیکل رجحان</div>
+</div>
+
+<h3>ڈیش بورڈ پر کیا دکھائی دیتا ہے:</h3>
+<ol class="steps">
+  <li><strong>آج کی فروخت (Today's Sales):</strong> آج کی کل فروخت کی گئی رقم (سرخ خانے میں)۔</li>
+  <li><strong>باقی ادھار (Khata Receivable):</strong> تمام گاہکوں سے وصول کرنے والی کل رقم (نیلے خانے میں)۔</li>
+  <li><strong>نقد رقم (Cash in Hand):</strong> دکان میں موجود کل نقدی رقم (سبز خانے میں)۔</li>
+  <li><strong>کم اسٹاک آئٹمز (Low Stock Items):</strong> ان اشیاء کی تعداد جن کا اسٹاک ختم ہونے کے قریب ہے (نارنجی خانے میں)۔</li>
+</ol>
+
+<!-- ─────────────── 5. RECEIVE STOCK ─────────────── -->
+<h2 class="section-title" id="receive-stock">📥 ۵. اسٹاک وصول کرنا / خریداری (Receive Stock) — F1</h2>
+
+<p>
+  جب سپلائر سے مال آتا ہے تو آپ اس سیکشن میں خریداری درج کریں گے۔ اس سے آپ کا اسٹاک خود بخود بڑھ جائے گا اور سیل کرتے وقت یہ آئٹمز دستیاب ہوں گی۔
+</p>
+
+<div class="screenshot">
+  <img src="images/receive_stock.png" alt="اسٹاک وصول کرنا">
+  <div class="caption">خریداری / اسٹاک وصول کرنے کا فارم (Receive Stock) — F1 دبا کر کھولیں</div>
+</div>
+
+<h3>خریداری درج کرنے کا طریقہ:</h3>
+<ol class="steps">
+  <li><strong>F1 دبائیں</strong> یا سائیڈ بار سے "📥 Receive Stock" پر کلک کریں۔ ایک نئی ونڈو کھلے گی۔</li>
+  <li><strong>سپلائر (Supplier) منتخب کریں:</strong> جس سے مال آیا ہے اس کا نام لکھیں یا لسٹ سے منتخب کریں۔</li>
+  <li><strong>بلٹی نمبر (Bilty Number) اور تاریخ:</strong> بلٹی نمبر درج کریں اور خریداری کی تاریخ منتخب کریں۔</li>
+  <li><strong>اخراجات درج کریں:</strong> مزدوری (Mazdoori)، پرالی (Parali)، ٹرانسپورٹ (Transport)، اور نقصان (Damage) کی رقم الگ الگ لکھیں تاکہ سافٹ ویئر آئٹم کی اصل لاگت کا صحیح حساب لگا سکے۔</li>
+  <li><strong>آئٹم کی تفصیل درج کریں:</strong> آئٹم کا نام، موٹائی، سائز، گریڈ (A/B)، اور مقدار درج کریں۔</li>
+  <li><strong>"Save Item (F5)" دبائیں:</strong> آئٹم فہرست میں شامل ہو جائے گی۔</li>
+  <li><strong>"Save Purchase (F4)" دبائیں:</strong> پوری خریداری کا بل محفوظ ہو جائے گا اور اسٹاک اپڈیٹ ہو جائے گا۔</li>
+</ol>
+
+<!-- ─────────────── 6. STOCK LIST ─────────────── -->
+<h2 class="section-title" id="stock-list">📋 ۶. اسٹاک لسٹ (Stock List) — F6</h2>
+
+<p>
+  اس سیکشن میں آپ اپنی دکان کے تمام مال (آئٹمز) کی فہرست دیکھ سکتے ہیں۔ ہر آئٹم کی موجودہ مقدار، گریڈ، خریداری ریٹ، فروخت ریٹ، اور کل قیمت نظر آئے گی۔
+</p>
+
+<div class="screenshot">
+  <img src="images/stock_list.png" alt="اسٹاک لسٹ">
+  <div class="caption">اسٹاک لسٹ اور آئٹم ایڈیٹر — F6 دبا کر کھولیں</div>
+</div>
+
+<h3>اسٹاک لسٹ کیسے استعمال کریں:</h3>
+<ol class="steps">
+  <li><strong>F6 دبائیں</strong> یا سائیڈ بار سے "📋 Stock List" پر کلک کریں۔</li>
+  <li><strong>تلاش (Search) کریں:</strong> اوپر سرچ باکس میں آئٹم کا نام یا کوڈ لکھ کر فلٹر کریں۔</li>
+  <li><strong>A-Grade اور B-Grade اسٹاک:</strong> ہر ٹائل کے دونوں گریڈز کا اسٹاک اور لاگت الگ الگ دکھائی دیتی ہے۔</li>
+  <li><strong>آئٹم فارم (Item Form):</strong> نیچے دیے گئے فارم سے آپ کسی بھی آئٹم کی معلومات، نام، کیٹیگری، رنگ، سائز، یا ری آرڈر لیول تبدیل کر کے "Save Item" کر سکتے ہیں۔</li>
+</ol>
+
+<!-- ─────────────── 7. NEW SALE ─────────────── -->
+<h2 class="section-title" id="new-sale">💰 ۷. نئی فروخت / انوائس بنانا (New Sale) — F2</h2>
+
+<p>
+  گاہک کو سامان بیچتے وقت انوائس (بل) بنائیں۔
+</p>
+
+<div class="screenshot">
+  <img src="images/new_sale.png" alt="نئی فروخت">
+  <div class="caption">نئی فروخت / انوائس فارم — F2 دبا کر کھولیں</div>
+</div>
+
+<h3>بل بنانے کا طریقہ:</h3>
+<ol class="steps">
+  <li><strong>F2 دبائیں</strong> یا سائیڈ بار سے "💰 New Sale" پر کلک کریں۔</li>
+  <li><strong>پروڈکٹ کا نام (Product Name) منتخب کریں:</strong> لسٹ سے وہ آئٹم منتخب کریں جو گاہک خرید رہا ہے۔</li>
+  <li><strong>گریڈ اور مقدار:</strong> ٹائل کا گریڈ (A یا B) منتخب کریں اور خریدنے والی تعداد (Quantity) لکھیں۔</li>
+  <li><strong>ریٹ (Sale Rate):</strong> پروڈکٹ کا ڈیفالٹ سیل ریٹ خود بخود آ جائے گا، ضرورت پڑنے پر آپ اسے تبدیل بھی کر سکتے ہیں۔</li>
+  <li><strong>"+ Add Line" دبائیں:</strong> آئٹم نیچے بل کی لسٹ میں شامل ہو جائے گی۔ مزید آئٹمز شامل کرنے کے لیے یہی طریقہ دہرائیں۔</li>
+  <li><strong>بل محفوظ کریں (Save Invoice):</strong> نیچے سرخ رنگ کی پٹی میں موجود بٹن کو دبائیں یا کی بورڈ سے شارٹ کٹ دبائیں تاکہ بل محفوظ ہو جائے۔</li>
+</ol>
+
+<!-- ─────────────── 8. SALES REGISTER ─────────────── -->
+<h2 class="section-title" id="sales-register">📋 ۸. سیلز رجسٹر (Sales Register) — F3</h2>
+
+<p>
+  یہ سیکشن آپ کی تمام پچھلی سیلز (فروختگی) کا ریکارڈ دکھاتا ہے۔
+</p>
+
+<div class="screenshot">
+  <img src="images/sales_register.png" alt="سیلز رجسٹر">
+  <div class="caption">فروخت کا ریکارڈ (Sales Register) — F3 دبا کر کھولیں</div>
+</div>
+
+<!-- ─────────────── 9. PURCHASES REGISTER ─────────────── -->
+<h2 class="section-title" id="purchases-register">📜 ۹. خریداریاں رجسٹر (Purchases Register)</h2>
+
+<p>
+  یہ سیکشن دکان پر کی گئی تمام خریداریوں (سپلائر بلوں) کا ریکارڈ دکھاتا ہے۔
+</p>
+
+<div class="screenshot">
+  <img src="images/purchases_register.png" alt="خریداریاں رجسٹر">
+  <div class="caption">خریداریوں کا ریکارڈ (Purchases Register)</div>
+</div>
+
+<!-- ─────────────── 10. DOCUMENT CENTER ─────────────── -->
+<h2 class="section-title" id="document-center">🖼 ۱۰. ڈاکیومنٹ سینٹر / تصویری ریکارڈ (Document Center) — F5</h2>
+
+<p>
+  یہاں آپ سپلائرز کے بلوں یا کسی بھی قسم کی رسید کی تصاویر محفوظ کر سکتے ہیں۔
+</p>
+
+<div class="screenshot">
+  <img src="images/document_center.png" alt="ڈاکیومنٹ سینٹر">
+  <div class="caption">ڈاکیومنٹ سینٹر — تصاویر اور دستاویزات محفوظ کرنے کی تجوری</div>
+</div>
+
+<!-- ─────────────── 11. AI ASSIST ─────────────── -->
+<h2 class="section-title" id="ai-assist">🤖 ۱۱. آئی اے اسسٹنٹ / ذہین مدد (AI Assist) — F12</h2>
+
+<p>
+  سافٹ ویئر کے اندر ایک جدید مصنوعی ذہانت (AI) کا فیچر شامل ہے جو دکان کے کھاتے اور سیلز کی رپورٹ کو سمجھنے میں مدد دیتا ہے۔
+</p>
+
+<div class="screenshot">
+  <img src="images/ai_assist.png" alt="ذہین مدد">
+  <div class="caption">ذہین مدد (AI Assist) — دکان کا خودکار معاون</div>
+</div>
+
+<!-- ─────────────── 12. KHATA ─────────────── -->
+<h2 class="section-title" id="khata">📒 ۱۲. کھاتہ / گاہک لسٹ (Khata) — F7</h2>
+
+<p>
+  کھاتہ سیکشن میں آپ کے تمام گاہکوں کی فہرست ہے۔ ہر گاہک کے سامنے اس کی کل باقی رقم (ادھار) نظر آتی ہے۔
+</p>
+
+<div class="screenshot">
+  <img src="images/customer_list.png" alt="کھاتہ / گاہک لسٹ">
+  <div class="caption">گاہکوں کا کھاتہ اور ادھار مینجمنٹ — F7 دبا کر کھولیں</div>
+</div>
+
+<!-- ─────────────── 13. CUSTOMER DETAIL ─────────────── -->
+<h2 class="section-title" id="customer-detail">👤 ۱۳. گاہک کی تفصیل اور لیجر (Customer Ledger)</h2>
+
+<p>
+  گاہک کے نام پر کلک کرنے سے اس کا تفصیلی کھاتہ صفحہ کھل جاتا ہے۔ یہ صفحہ گاہک کا مکمل لیجر اور ادائیگی کا تفصیلی ریکارڈ پیش کرتا ہے۔
+</p>
+
+<div class="screenshot">
+  <img src="images/customer_detail.png" alt="گاہک کی تفصیل">
+  <div class="caption">گاہک کا تفصیلی صفحہ اور لیجر کارڈ (Customer Detail & Ledger)</div>
+</div>
+
+<h3>تفصیلی صفحے کے اہم حصے:</h3>
+<ol class="steps">
+  <li><strong>مالی خلاصہ (Financial Summary):</strong> سب سے اوپر گاہک کی کل خریداری (Total Purchased)، کل ادائیگی (Total Paid)، پیشگی رقم (Advance)، خریدی گئی آئٹمز کی تعداد، اور حتمی بقایا رقم (Balance Left) واضح دیکھی جا سکتی ہے۔</li>
+  <li><strong>لیجر ریکارڈ (Ledger Grid):</strong> تاریخ وار گاہک کے ساتھ تمام لین دین کی ہسٹری (Debit, Credit, Balance) دکھاتا ہے۔</li>
+  <li><strong>کھاتے میں ادھار جوڑنا (Add Items to Debt):</strong> اگر کوئی گاہک بل کے بغیر براہِ راست کھاتے میں ادھار شامل کروانا چاہے تو اس فارم سے آئٹم کا نام، مقدار، اور ریٹ لکھ کر **"Add Item"** کر سکتے ہیں۔</li>
+  <li><strong>غیر بل آئٹمز (Manual Items):</strong> وہ اشیاء جو بغیر انوائس کے براہِ راست گاہک کے نام پر ادھار چڑھی ہوئی ہیں۔</li>
+  <li><strong>ادائیگی جمع کرنا (Receive Money / Record Payment):</strong> جب گاہک ادھار کی رقم واپس کرے تو نیچے موجود خانے میں رقم لکھ کر **"Receive Money"** کا بٹن دبائیں۔</li>
+  <li><strong>دیوالیہ ریکارڈ (Write-off Bad Debt):</strong> اگر گاہک سے رقم ملنے کی امید نہ ہو تو اسے دیوالیہ درج کر کے کھاتہ برابر کیا جا سکتا ہے۔</li>
+  <li><strong>چیک کی تفصیلات (Pending Cheques):</strong> اگر گاہک نے چیک دیا ہو تو اس کا سٹیٹس (Cleared یا Bounced) یہاں سے مینیج کریں۔</li>
+  <li><strong>پی ڈی ایف رپورٹ بنانا (Print Statement):</strong> گاہک کے پورے لیجر کی خوبصورت پی ڈی ایف فائل بنا کر اسے واٹس ایپ کرنے کے لیے **"Generate PDF"** پر کلک کریں۔</li>
+</ol>
+
+<!-- ─────────────── 14. REPORTS ─────────────── -->
+<h2 class="section-title" id="reports">📈 ۱۴. رپورٹس / حساب کتاب (Reports) — F8</h2>
+
+<p>
+  رپورٹس سیکشن آپ کو مختلف مالی رپورٹس فراہم کرتا ہے۔
+</p>
+
+<div class="screenshot">
+  <img src="images/reports.png" alt="رپورٹس">
+  <div class="caption">مالی رپورٹس اور اثاثہ جات کی تقسیم (Reports) — F8 دبا کر کھولیں</div>
+</div>
+
+<!-- ─────────────── 15. BALANCE SHEET ─────────────── -->
+<h2 class="section-title" id="balance-sheet">📊 ۱۵. بیلنس شیٹ (Balance Sheet) — F11</h2>
+
+<p>
+  بیلنس شیٹ آپ کے کاروبار کا مکمل مالی خلاصہ ہے۔ یہ بتاتی ہے کہ کل کتنا آیا، کتنا گیا، اور کتنا بچا۔
+</p>
+
+<div class="screenshot">
+  <img src="images/balance_sheet.png" alt="بیلنس شیٹ">
+  <div class="caption">بیلنس شیٹ اور فنانشل سٹیٹمنٹ — F11 دبا کر کھولیں</div>
+</div>
+
+<!-- ─────────────── 16. BACKUP & RESTORE ─────────────── -->
+<h2 class="section-title" id="backup">💾 ۱۶. بیک اپ اور بحالی (Backup & Restore) — F10</h2>
+
+<p>
+  بیک اپ آپ کے تمام ڈیٹا (گاہک، سیلز، اسٹاک، تصاویر) کی ایک کاپی ہے جو آپ محفوظ جگہ رکھ سکتے ہیں۔
+</p>
+
+<h3>بیک اپ بنانے کا طریقہ:</h3>
+<ol class="steps">
+  <li><strong>F10 دبائیں</strong> یا سائیڈ بار سے "💾 Backup & Restore" پر کلک کریں۔</li>
+  <li><strong>"Create Backup" بٹن دبائیں۔</strong></li>
+  <li><strong>جگہ منتخب کریں:</strong> اور فائل کو محفوظ کریں۔</li>
+</ol>
+
+<!-- ─────────────── 17. SETTINGS ─────────────── -->
+<h2 class="section-title" id="settings">⚙ ۱۷. ترتیبات / سیٹنگز (Settings) — F9</h2>
+
+<p>
+  سیٹنگز میں آپ اپنی دکان کی بنیادی معلومات تبدیل کر سکتے ہیں جو انوائس (بل) پر چھپتی ہیں۔
+</p>
+
+<div class="screenshot">
+  <img src="images/settings.png" alt="سیٹنگز">
+  <div class="caption">ترتیبات / سیٹنگز — دکان کی معلومات — F9 دبا کر کھولیں</div>
+</div>
+
+<!-- ─────────────── 18. TRASH ─────────────── -->
+<h2 class="section-title" id="trash">🗑 ۱۸. کچرا دان / ڈیلیٹ شدہ آئٹمز (Trash)</h2>
+
+<p>
+  جب آپ سافٹ ویئر میں کوئی چیز ڈیلیٹ کرتے ہیں تو وہ "کچرا دان" (Trash) میں چلی جاتی ہے جہاں سے اسے بحال کیا جا سکتا ہے۔
+</p>
+
+<!-- ─────────────── 19. TIPS ─────────────── -->
+<h2 class="section-title" id="tips">💡 ۱۹. اہم مشورے اور عمومی سوالات</h2>
+
+<h3>روزانہ کا معمول:</h3>
+<div class="info-box tip">
+  <strong>✅ صبح:</strong>
+  سافٹ ویئر کھولیں → ڈیش بورڈ دیکھیں → آج کی فروخت کا خلاصہ دیکھیں
+</div>
+<div class="info-box tip">
+  <strong>✅ مال آنے پر:</strong>
+  F1 دبائیں → خریداری درج کریں → اسٹاک خود بخود بڑھ جائے گا
+</div>
+<div class="info-box tip">
+  <strong>✅ مال بیچنے پر:</strong>
+  F2 دبائیں → انوائس بنائیں → اسٹاک خود بخود کم ہو جائے گا
+</div>
+<div class="info-box tip">
+  <strong>✅ ہفتہ وار:</strong>
+  F6 سے اسٹاک چیک کریں → F10 سے بیک اپ بنائیں → USB میں رکھیں
+</div>
+
+<!-- ─────────────── Quick Reference Card ─────────────── -->
+<h2 class="section-title" style="page-break-before: always;">📋 فوری حوالہ کارڈ</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width: 15%;">بٹن</th>
+      <th style="width: 35%;">کیا کھلتا ہے</th>
+      <th style="width: 50%;">کب استعمال کریں</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="key-badge">F1</span></td>
+      <td>خریداری / اسٹاک وصول</td>
+      <td>جب سپلائر سے مال آئے</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F2</span></td>
+      <td>نئی فروخت / انوائس</td>
+      <td>جب گاہک کو سامان بیچیں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F3</span></td>
+      <td>فروخت کا رجسٹر</td>
+      <td>پچھلی سیلز دیکھنے کے لیے</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F5</span></td>
+      <td>تصویری ریکارڈ</td>
+      <td>بل / رسید کی تصویر محفوظ کریں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F6</span></td>
+      <td>اسٹاک لسٹ</td>
+      <td>مال کی موجودگی چیک کریں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F7</span></td>
+      <td>کھاتہ (گاہک لسٹ)</td>
+      <td>گاہکوں کا حساب دیکھیں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F8</span></td>
+      <td>رپورٹس</td>
+      <td>مالی رپورٹ دیکھیں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F9</span></td>
+      <td>ترتیبات</td>
+      <td>دکان کی معلومات تبدیل کریں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F10</span></td>
+      <td>بیک اپ</td>
+      <td>ڈیٹا کی کاپی بنائیں / واپس لائیں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F11</span></td>
+      <td>بیلنس شیٹ</td>
+      <td>مکمل مالی خلاصہ دیکھیں</td>
+    </tr>
+    <tr>
+      <td><span class="key-badge">F12</span></td>
+      <td>ذہین مدد (AI)</td>
+      <td>مصنوعی ذہانت سے مدد لیں</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="footer">
+  <p>⚡ AL-BARQ سیرامکس اکاؤنٹنگ سافٹ ویئر — مکمل اردو صارف گائیڈ</p>
+  <p>ورژن 1.0 &nbsp;|&nbsp; جولائی 2026</p>
+  <p>تمام حقوق محفوظ ہیں</p>
+</div>
+
+</div><!-- /container -->
+</body>
+</html>

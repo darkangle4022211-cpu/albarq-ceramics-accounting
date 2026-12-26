@@ -1,0 +1,44 @@
+<Window x:Class="ALBARQ.Desktop.Views.FirstLaunchWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="AL-BARQ Desktop — First Launch"
+        Icon="/Resources/albarq.ico"
+        Height="540" Width="720" WindowStartupLocation="CenterScreen"
+        Background="{StaticResource PageBgBrush}">
+    <StackPanel Margin="32">
+        <Image Source="pack://application:,,,/Resources/albarq-logo.png" Height="96" Stretch="Uniform" HorizontalAlignment="Left" Margin="0,0,0,12" />
+        <TextBlock Text="Welcome to AL-BARQ Desktop" Style="{StaticResource H1}" Foreground="{StaticResource PrimaryRedBrush}" />
+        <TextBlock Text="البارق سرامکس — Business Management System" Style="{StaticResource H2}" Margin="0,4,0,16" />
+        <TextBlock TextWrapping="Wrap" Style="{StaticResource Caption}" Margin="0,0,0,16">
+            Before we begin, you need to set up the basics. This screen will guide you through:
+        </TextBlock>
+        <Border Style="{StaticResource Card}" Margin="0,0,0,12">
+            <StackPanel>
+                <CheckBox Content="✓ Database created and encrypted" IsChecked="True" IsEnabled="False" />
+                <CheckBox Content="✓ Default categories loaded" IsChecked="True" IsEnabled="False" />
+                <CheckBox Content="→ Step 1: Set Business Profile (Settings)" Margin="0,8,0,0" />
+                <CheckBox Content="→ Step 2: Import Excel data or enter opening balances (Q6, Q10)" Margin="0,4,0,0" />
+                <CheckBox Content="→ Step 3: Add trucks (if you track transport)" Margin="0,4,0,0" />
+                <CheckBox Content="→ Step 4: Configure AI / FBR (optional, v1.1)" Margin="0,4,0,0" />
+            </StackPanel>
+        </Border>
+
+        <Border Style="{StaticResource Card}" Margin="0,0,0,12" Background="#FFF8E1">
+            <StackPanel>
+                <TextBlock Text="New to AL-BARQ? Try sample data first." FontWeight="Bold" Foreground="#92400E" />
+                <TextBlock TextWrapping="Wrap" Margin="0,4,0,8" FontSize="11">
+                    Loads 5 customers, 3 suppliers, 10 items, 3 trucks so you can explore the UI immediately.
+                    You can delete sample records any time from each CRUD screen.
+                </TextBlock>
+                <Button x:Name="LoadSampleBtn" Content="Load Sample Data" Style="{StaticResource PrimaryButton}"
+                        HorizontalAlignment="Left" Click="LoadSample_Click" />
+                <TextBlock x:Name="SampleStatus" Text="" Foreground="#059669" Margin="0,8,0,0" TextWrapping="Wrap" />
+            </StackPanel>
+        </Border>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Skip — Start Empty" Style="{StaticResource SecondaryButton}" Margin="0,0,8,0" Click="GetStarted_Click" />
+            <Button Content="Get Started" Style="{StaticResource PrimaryButton}" Click="GetStarted_Click" />
+        </StackPanel>
+    </StackPanel>
+</Window>

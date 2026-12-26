@@ -1,0 +1,60 @@
+<UserControl x:Class="ALBARQ.Desktop.Views.SalesListView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource PageBgBrush}">
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Sales Register (فروخت کا ریکارڈ)" Style="{StaticResource H1}" Margin="0,0,0,4" />
+        <TextBlock Grid.Row="1" Text="FR-SAL-009 to 012: list all sales, void the ones that need to be reversed. Stock and customer balance are restored."
+                   Style="{StaticResource Caption}" Margin="0,0,0,12" />
+
+        <Grid Grid.Row="2" Margin="0,0,0,12">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <DatePicker Grid.Column="0" SelectedDate="{Binding FromDate}" Margin="0,0,4,0" />
+            <DatePicker Grid.Column="1" SelectedDate="{Binding ToDate}" Margin="4,0" />
+            <CheckBox Grid.Column="2" Content="Show voided" IsChecked="{Binding ShowVoided, UpdateSourceTrigger=PropertyChanged}" VerticalAlignment="Center" Margin="8,0" />
+            <Button Grid.Column="3" Content="🔄 Refresh" Style="{StaticResource SecondaryButton}" Command="{Binding RefreshCommand}" />
+        </Grid>
+
+        <Border Grid.Row="3" Style="{StaticResource Card}" Padding="0">
+            <DataGrid ItemsSource="{Binding Sales}" SelectedItem="{Binding SelectedSale}" AutoGenerateColumns="False"
+                      IsReadOnly="True" HeadersVisibility="Column" GridLinesVisibility="Horizontal"
+                      MouseDoubleClick="Grid_MouseDoubleClick">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Bill" Binding="{Binding BillNumber}" Width="100" />
+                    <DataGridTextColumn Header="Date" Binding="{Binding SaleDate, StringFormat=dd-MMM-yyyy HH:mm}" Width="140" />
+                    <DataGridTextColumn Header="Customer" Binding="{Binding CustomerName}" Width="*" />
+                    <DataGridTextColumn Header="Items" Binding="{Binding ItemsSummary}" Width="2*" />
+                    <DataGridTextColumn Header="Subtotal" Binding="{Binding Subtotal, StringFormat=N2}" Width="100" />
+                    <DataGridTextColumn Header="Paid" Binding="{Binding AmountPaid, StringFormat=N2}" Width="100" />
+                    <DataGridTextColumn Header="Balance" Binding="{Binding BalanceDue, StringFormat=N2}" Width="100" />
+                    <DataGridTextColumn Header="Status" Binding="{Binding StatusId}" Width="70" />
+                    <DataGridTextColumn Header="Method" Binding="{Binding PaymentMethodId}" Width="70" />
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+
+        <StackPanel Grid.Row="4" Orientation="Horizontal" Margin="0,8,0,0" HorizontalAlignment="Left">
+            <Button Content="Edit Selected" Style="{StaticResource PrimaryButton}"
+                    Command="{Binding EditSelectedCommand}" Margin="0,0,8,0"
+                    ToolTip="Open this sale in the New Sale form for re-editing. Stock will be re-adjusted automatically." />
+            <Button Content="Print Selected Invoice" Style="{StaticResource SecondaryButton}"
+                    Command="{Binding PrintSelectedCommand}" />
+            <Button Content="Void Selected Sale" Style="{StaticResource SecondaryButton}" Background="#FEE2E2"
+                    Command="{Binding VoidSelectedCommand}" Margin="8,0,0,0" />
+            <TextBlock Text="{Binding StatusMessage}" Style="{StaticResource Caption}" Margin="12,0,0,0" VerticalAlignment="Center" />
+        </StackPanel>
+    </Grid>
+</UserControl>

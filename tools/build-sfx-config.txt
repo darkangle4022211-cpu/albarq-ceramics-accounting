@@ -1,0 +1,10 @@
+; SFX config for ALBARQ Portable v19
+; Extracts to %TEMP%\ALBARQ-Portable then runs ALBARQ.exe
+Title=AL-BARQ Ceramics & Sanitary - Phase BI Plus v19 (Manual Khata Items)
+Text
+Extract path=%TEMP%\ALBARQ-Portable
+Overwrite=2
+Silent=2
+Setup=ALBARQ.exe
+Shortcut=D, "AL-BARQ", "ALBARQ.exe", "", "AL-BARQ Ceramics & Sanitary"
+Delete=ALBARQ-Portable

@@ -1,0 +1,17 @@
+<Window x:Class="ALBARQ.Desktop.Views.ReceiveStockDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="📥 Receive Stock — نئی خریداری"
+        Height="820" Width="1100"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource PageBgBrush}">
+    <Grid>
+        <!--
+            Phase C: hosts the existing NewPurchaseView as a modal child.
+            NewPurchaseView is a UserControl, so we wrap it in a ContentControl.
+            The host VM (NewPurchaseViewModel) is injected via the dialog ctor
+            so the same instance is shared with the caller.
+        -->
+        <ContentControl x:Name="Host" />
+    </Grid>
+</Window>

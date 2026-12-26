@@ -1,0 +1,55 @@
+<UserControl x:Class="ALBARQ.Desktop.Views.ExcelImportView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource PageBgBrush}">
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="Excel/CSV Import — Q10: bring your existing data in" Style="{StaticResource H1}" Margin="0,0,0,12" />
+        <Border Grid.Row="1" Style="{StaticResource Card}" Margin="0,0,0,12">
+            <StackPanel>
+                <TextBlock Text="Import Type" Style="{StaticResource Caption}" Margin="0,0,0,4" />
+                <ComboBox ItemsSource="{Binding ImportTypes}" SelectedItem="{Binding SelectedType}" Margin="0,0,0,8" />
+                <Grid Margin="0,0,0,8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBox Grid.Column="0" Text="{Binding SelectedFile}" IsReadOnly="True" Tag="Pick a CSV..."/>
+                    <Button Grid.Column="1" Content="📂 Browse" Command="{Binding BrowseFileCommand}" Margin="4,0,0,0"/>
+                </Grid>
+                <Button Content="Import Now" Style="{StaticResource PrimaryButton}" Command="{Binding BrowseAndImportCommand}" />
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="2" Style="{StaticResource Card}" Margin="0,0,0,12" Padding="0">
+            <StackPanel>
+                <TextBlock Text="Preview (first 20 rows)" Style="{StaticResource H2}" Margin="12,12,0,8"/>
+                <DataGrid ItemsSource="{Binding PreviewRows}" AutoGenerateColumns="False" IsReadOnly="True" MaxHeight="220" HeadersVisibility="Column" GridLinesVisibility="Horizontal">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Row" Binding="{Binding RowNumber}" Width="60"/>
+                        <DataGridTextColumn Header="Content" Binding="{Binding Content}" Width="*"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="3" Style="{StaticResource Card}" Margin="0,0,0,12" Padding="0">
+            <StackPanel>
+                <TextBlock Text="Import log" Style="{StaticResource H2}" Margin="12,12,0,8"/>
+                <ItemsControl ItemsSource="{Binding ErrorLog}" MaxHeight="120">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding}" Foreground="{StaticResource ErrorRedBrush}" FontFamily="Consolas" FontSize="11" Margin="12,2"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <TextBlock Text="{Binding StatusMessage}" Style="{StaticResource Caption}" Margin="12,4" TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

@@ -1,0 +1,14 @@
+[2026-06-19 01:50:39.062] [00004AA4] === Logging started ===
+[2026-06-19 01:50:39.103] [00004AA4] Executing: "C:\Program Files\dotnet\dotnet.exe" build ALBARQ.sln -c Release, PID: 19108, PPID: 20412
+[2026-06-19 01:50:39.111] [00004AA4] IsElevated: False
+[2026-06-19 01:50:39.111] [00004AA4] Is64BitProcess: True
+[2026-06-19 01:50:39.111] [00004AA4] RebootPending: False
+[2026-06-19 01:50:39.111] [00004AA4] ProcessorArchitecture: amd64
+[2026-06-19 01:50:39.111] [00004AA4] HostArchitecture: x64
+[2026-06-19 01:50:39.111] [00004AA4] SdkDirectory: 6.0.428
+[2026-06-19 01:50:39.111] [00004AA4] VerifySignatures: False
+[2026-06-19 01:50:39.111] [00004AA4] SDK feature band: 6.0.400
+[2026-06-19 01:50:50.282] [00004AA4] Shutting down
+[2026-06-19 01:50:50.282] [00004AA4] Shutdown completed.
+[2026-06-19 01:50:50.282] [00004AA4] Restart required: False
+[2026-06-19 01:50:50.283] [00004AA4] === Logging ended ===

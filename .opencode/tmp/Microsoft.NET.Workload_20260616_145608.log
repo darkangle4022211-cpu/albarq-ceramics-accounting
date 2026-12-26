@@ -1,0 +1,38 @@
+[2026-06-16 14:56:08.206] [00000170] === Logging started ===
+[2026-06-16 14:56:08.348] [00000170] Executing: "C:\Program Files\dotnet\dotnet.exe" build ALBARQ.sln -c Release, PID: 368, PPID: 17312
+[2026-06-16 14:56:08.366] [00000170] IsElevated: False
+[2026-06-16 14:56:08.366] [00000170] Is64BitProcess: True
+[2026-06-16 14:56:08.366] [00000170] RebootPending: False
+[2026-06-16 14:56:08.366] [00000170] ProcessorArchitecture: amd64
+[2026-06-16 14:56:08.366] [00000170] HostArchitecture: x64
+[2026-06-16 14:56:08.366] [00000170] SdkDirectory: 6.0.428
+[2026-06-16 14:56:08.366] [00000170] VerifySignatures: False
+[2026-06-16 14:56:08.366] [00000170] SDK feature band: 6.0.400
+[2026-06-16 14:56:18.598] [00000170] ExtractManifestAsync: Extracting 'D:\albarq ciramics accounting software\.opencode\tmp\ba91ec19-49c4-4969-8599-c38c8c63ef84\microsoft.net.sdk.maui.manifest-6.0.400.msi.x64\6.0.553\microsoft.net.sdk.maui.manifest-6.0.400.msi.x64.6.0.553.nupkg' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.maui'
+[2026-06-16 14:56:18.598] [00000170] ExtractManifestAsync: Extracting 'D:\albarq ciramics accounting software\.opencode\tmp\ba91ec19-49c4-4969-8599-c38c8c63ef84\microsoft.net.sdk.ios.manifest-6.0.400.msi.x64\16.4.60\microsoft.net.sdk.ios.manifest-6.0.400.msi.x64.16.4.60.nupkg' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.ios'
+[2026-06-16 14:56:18.607] [00000170] ExtractManifestAsync: Temporary extraction path: 'D:\albarq ciramics accounting software\.opencode\tmp\c6b57c1f-aa63-4016-af98-fb47ed0ac122'
+[2026-06-16 14:56:18.607] [00000170] ExtractManifestAsync: Temporary extraction path: 'D:\albarq ciramics accounting software\.opencode\tmp\002ba8b6-7acc-44e0-8382-e2c36f794f8c'
+[2026-06-16 14:56:18.624] [00000170] ExtractManifestAsync: Extracting 'D:\albarq ciramics accounting software\.opencode\tmp\ba91ec19-49c4-4969-8599-c38c8c63ef84\microsoft.net.workload.emscripten.manifest-6.0.400.msi.x64\6.0.36\microsoft.net.workload.emscripten.manifest-6.0.400.msi.x64.6.0.36.nupkg' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.workload.emscripten'
+[2026-06-16 14:56:18.624] [00000170] ExtractManifestAsync: Temporary extraction path: 'D:\albarq ciramics accounting software\.opencode\tmp\8bc1bf73-e50c-45e3-b729-15baa5c23e47'
+[2026-06-16 14:56:18.643] [00000170] ExtractManifestAsync: Extracting 'D:\albarq ciramics accounting software\.opencode\tmp\ba91ec19-49c4-4969-8599-c38c8c63ef84\microsoft.net.workload.mono.toolchain.manifest-6.0.400.msi.x64\6.0.36\microsoft.net.workload.mono.toolchain.manifest-6.0.400.msi.x64.6.0.36.nupkg' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.workload.mono.toolchain'
+[2026-06-16 14:56:18.643] [00000170] ExtractManifestAsync: Temporary extraction path: 'D:\albarq ciramics accounting software\.opencode\tmp\40318bee-eda5-4a55-8f7f-66cc19696ebe'
+[2026-06-16 14:56:18.652] [00000170] ExtractManifestAsync: Extracting 'D:\albarq ciramics accounting software\.opencode\tmp\ba91ec19-49c4-4969-8599-c38c8c63ef84\microsoft.net.sdk.android.manifest-6.0.400.msi.x64\32.0.509\microsoft.net.sdk.android.manifest-6.0.400.msi.x64.32.0.509.nupkg' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.android'
+[2026-06-16 14:56:18.652] [00000170] ExtractManifestAsync: Temporary extraction path: 'D:\albarq ciramics accounting software\.opencode\tmp\ddcded64-9ae3-4954-a7fb-592e5741976a'
+[2026-06-16 14:56:18.733] [00000170] ExtractManifestAsync: Copying manifest from 'D:\albarq ciramics accounting software\.opencode\tmp\c6b57c1f-aa63-4016-af98-fb47ed0ac122' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.ios'
+[2026-06-16 14:56:18.733] [00000170] ExtractManifestAsync: Copying manifest from 'D:\albarq ciramics accounting software\.opencode\tmp\002ba8b6-7acc-44e0-8382-e2c36f794f8c' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.maui'
+[2026-06-16 14:56:18.733] [00000170] ExtractManifestAsync: Copying manifest from 'D:\albarq ciramics accounting software\.opencode\tmp\8bc1bf73-e50c-45e3-b729-15baa5c23e47' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.workload.emscripten'
+[2026-06-16 14:56:18.733] [00000170] ExtractManifestAsync: Copying manifest from 'D:\albarq ciramics accounting software\.opencode\tmp\40318bee-eda5-4a55-8f7f-66cc19696ebe' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.workload.mono.toolchain'
+[2026-06-16 14:56:18.733] [00000170] ExtractManifestAsync: Copying manifest from 'D:\albarq ciramics accounting software\.opencode\tmp\ddcded64-9ae3-4954-a7fb-592e5741976a' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.android'
+[2026-06-16 14:56:18.750] [00000170] ExtractManifestAsync: Extracting 'D:\albarq ciramics accounting software\.opencode\tmp\ba91ec19-49c4-4969-8599-c38c8c63ef84\microsoft.net.sdk.maccatalyst.manifest-6.0.400.msi.x64\16.4.60\microsoft.net.sdk.maccatalyst.manifest-6.0.400.msi.x64.16.4.60.nupkg' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.maccatalyst'
+[2026-06-16 14:56:18.750] [00000170] ExtractManifestAsync: Temporary extraction path: 'D:\albarq ciramics accounting software\.opencode\tmp\84449e8b-c9bd-45c3-b63b-3c6869ebaf44'
+[2026-06-16 14:56:18.768] [00000170] ExtractManifestAsync: Copying manifest from 'D:\albarq ciramics accounting software\.opencode\tmp\84449e8b-c9bd-45c3-b63b-3c6869ebaf44' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.maccatalyst'
+[2026-06-16 14:56:19.171] [00000170] ExtractManifestAsync: Extracting 'D:\albarq ciramics accounting software\.opencode\tmp\ba91ec19-49c4-4969-8599-c38c8c63ef84\microsoft.net.sdk.macos.manifest-6.0.400.msi.x64\13.3.60\microsoft.net.sdk.macos.manifest-6.0.400.msi.x64.13.3.60.nupkg' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.macos'
+[2026-06-16 14:56:19.173] [00000170] ExtractManifestAsync: Temporary extraction path: 'D:\albarq ciramics accounting software\.opencode\tmp\52513078-706f-4f65-a2c4-3fb1cc2265a1'
+[2026-06-16 14:56:19.195] [00000170] ExtractManifestAsync: Extracting 'D:\albarq ciramics accounting software\.opencode\tmp\ba91ec19-49c4-4969-8599-c38c8c63ef84\microsoft.net.sdk.tvos.manifest-6.0.400.msi.x64\16.4.60\microsoft.net.sdk.tvos.manifest-6.0.400.msi.x64.16.4.60.nupkg' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.tvos'
+[2026-06-16 14:56:19.195] [00000170] ExtractManifestAsync: Temporary extraction path: 'D:\albarq ciramics accounting software\.opencode\tmp\6e078595-51c4-4676-95a8-e9c784fec18d'
+[2026-06-16 14:56:19.209] [00000170] ExtractManifestAsync: Copying manifest from 'D:\albarq ciramics accounting software\.opencode\tmp\52513078-706f-4f65-a2c4-3fb1cc2265a1' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.macos'
+[2026-06-16 14:56:19.226] [00000170] ExtractManifestAsync: Copying manifest from 'D:\albarq ciramics accounting software\.opencode\tmp\6e078595-51c4-4676-95a8-e9c784fec18d' to 'C:\Users\9.CO\.dotnet\sdk-advertising\6.0.400\microsoft.net.sdk.tvos'
+[2026-06-16 14:56:37.719] [00000170] Shutting down
+[2026-06-16 14:56:37.720] [00000170] Shutdown completed.
+[2026-06-16 14:56:37.720] [00000170] Restart required: False
+[2026-06-16 14:56:37.720] [00000170] === Logging ended ===

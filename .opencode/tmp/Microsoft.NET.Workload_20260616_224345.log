@@ -1,0 +1,14 @@
+[2026-06-16 22:43:45.659] [00000D44] === Logging started ===
+[2026-06-16 22:43:45.698] [00000D44] Executing: "C:\Program Files\dotnet\dotnet.exe" run -c Release, PID: 3396, PPID: 15456
+[2026-06-16 22:43:45.703] [00000D44] IsElevated: False
+[2026-06-16 22:43:45.703] [00000D44] Is64BitProcess: True
+[2026-06-16 22:43:45.703] [00000D44] RebootPending: False
+[2026-06-16 22:43:45.703] [00000D44] ProcessorArchitecture: amd64
+[2026-06-16 22:43:45.703] [00000D44] HostArchitecture: x64
+[2026-06-16 22:43:45.703] [00000D44] SdkDirectory: 6.0.428
+[2026-06-16 22:43:45.703] [00000D44] VerifySignatures: False
+[2026-06-16 22:43:45.703] [00000D44] SDK feature band: 6.0.400
+[2026-06-16 22:43:50.648] [00000D44] Shutting down
+[2026-06-16 22:43:50.648] [00000D44] Shutdown completed.
+[2026-06-16 22:43:50.648] [00000D44] Restart required: False
+[2026-06-16 22:43:50.649] [00000D44] === Logging ended ===

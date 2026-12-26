@@ -1,0 +1,135 @@
+<UserControl x:Class="ALBARQ.Desktop.Views.QuickReceiveStockView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ALBARQ.Desktop.ViewModels;assembly=ALBARQ.Desktop"
+             xmlns:m="clr-namespace:ALBARQ.Core.Models;assembly=ALBARQ.Core"
+             xmlns:views="clr-namespace:ALBARQ.Desktop.Views"
+             Background="{StaticResource PageBgBrush}">
+    <UserControl.Resources>
+        <Style x:Key="CellInput" TargetType="TextBox">
+            <Setter Property="Padding" Value="6,4" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="BorderBrush" Value="#CBD5E1" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+        </Style>
+        <Style x:Key="CellCombo" TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}">
+            <Setter Property="Padding" Value="6,4" />
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Title -->
+        <TextBlock Grid.Row="0" Text="Receive Stock (Quick)" Style="{StaticResource H1}" Margin="0,0,0,8" />
+        <TextBlock Grid.Row="1" Foreground="#64748B" TextWrapping="Wrap" Margin="0,0,0,12"
+                   Text="Pick a supplier (or type a new one) and fill the item form below. Enter Stock + Cost for A-grade and/or B-grade, then Save Purchase. Bilty number is optional (the supplier's delivery challan). Mazdoori / Parali / Transport / Damage are per-purchase totals that feed into true cost." />
+
+        <!-- Header card -->
+        <Border Grid.Row="2" Style="{StaticResource Card}" Margin="0,0,0,8">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <!-- Supplier ComboBox: Phase BI Plus v4 — editable so the user can
+                     type a brand-new supplier name. Matches existing/supplier by
+                     name (case-insensitive). On Save, if no match, INSERTs a new
+                     Supplier row + uses its Id for the Purchase. -->
+                <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,0,12,8">
+                    <TextBlock Text="Supplier (type to add new)" Style="{StaticResource Caption}" />
+                    <ComboBox ItemsSource="{Binding Suppliers}"
+                              DisplayMemberPath="Name" SelectedValuePath="Id"
+                              SelectedValue="{Binding SelectedSupplier, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}"
+                              Text="{Binding SelectedSupplierText, UpdateSourceTrigger=PropertyChanged}"
+                              IsEditable="True" StaysOpenOnEdit="True"
+                              Style="{StaticResource CellCombo}" />
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="1" Margin="0,0,12,8">
+                    <TextBlock Text="Bilty Number (delivery challan)" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding BilltyNumber, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource CellInput}" />
+                </StackPanel>
+                <StackPanel Grid.Row="0" Grid.Column="2" Margin="0,0,0,8">
+                    <TextBlock Text="Date" Style="{StaticResource Caption}" />
+                    <DatePicker SelectedDate="{Binding PurchaseDate, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,0,12,8">
+                    <TextBlock Text="Mazdoori (per-purchase)" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding Mazdoori, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" Style="{StaticResource CellInput}" />
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="1" Margin="0,0,12,8">
+                    <TextBlock Text="Parali (per-purchase)" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding Parali, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" Style="{StaticResource CellInput}" />
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="2" Margin="0,0,0,8">
+                    <TextBlock Text="Transport (per-purchase)" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding Transport, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" Style="{StaticResource CellInput}" />
+                </StackPanel>
+                <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,0,12,8">
+                    <TextBlock Text="Damage (per-purchase)" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding DamageExpense, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" Style="{StaticResource CellInput}" />
+                </StackPanel>
+                <StackPanel Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,0,12,8">
+                    <TextBlock Text="Notes" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding Notes, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource CellInput}" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Item form (replaces the old line-items DataGrid) -->
+        <Border Grid.Row="3" Style="{StaticResource Card}" Margin="0,0,0,8">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Text="New / Edit Item (one item per receive)"
+                           Style="{StaticResource H3}" Margin="0,0,0,8" />
+                <views:ItemFormView Grid.Row="1" x:Name="ItemFormHost" DataContext="{Binding ItemForm}" />
+            </Grid>
+        </Border>
+
+        <!-- Totals + actions -->
+        <Grid Grid.Row="4" Margin="0,8,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0" VerticalAlignment="Center">
+                <TextBlock>
+                    <Run Text="Items value: Rs. " />
+                    <Run Text="{Binding TotalItemValue, StringFormat=N0, Mode=OneWay}" FontWeight="SemiBold" />
+                    <Run Text="   |   Grand total (items + expenses): Rs. " />
+                    <Run Text="{Binding GrandTotal, StringFormat=N0, Mode=OneWay}" FontWeight="Bold" Foreground="#0F766E" />
+                </TextBlock>
+                <TextBlock Text="{Binding StatusMessage}" Foreground="#475569" FontStyle="Italic" Margin="0,4,0,0" TextWrapping="Wrap" />
+            </StackPanel>
+            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                <!-- Phase BI Plus v20 (save-purchase-bug-hunt): the Command binding
+                     was silently failing in the WPF runtime — clicking the button
+                     didn't fire SaveAsync. Use direct Click handlers so the
+                     button is guaranteed to reach the code regardless of WPF
+                     command pipeline issues. -->
+                <Button x:Name="NewButton" Content="New" Click="NewButton_Click"
+                        Style="{StaticResource SecondaryButton}" Padding="12,6" Margin="0,0,8,0" />
+                <Button x:Name="SavePurchaseButton" Content="💾  Save Purchase (F4)" Click="SavePurchaseButton_Click"
+                        Style="{StaticResource PrimaryButton}" Padding="20,8" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

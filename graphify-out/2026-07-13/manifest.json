@@ -1,0 +1,3747 @@
+{
+  ".opencode/package.json": {
+    "mtime": 1781453811.0965836,
+    "ast_hash": "e937129d2365b643fc1ef5bc48800f7a",
+    "semantic_hash": "e937129d2365b643fc1ef5bc48800f7a"
+  },
+  "ALBARQ-Launcher.ps1": {
+    "mtime": 1782243406.4876282,
+    "ast_hash": "eb2a3605e40a5fa513688b6b38ec12cb",
+    "semantic_hash": "eb2a3605e40a5fa513688b6b38ec12cb"
+  },
+  "ALBARQ.Core/ALBARQ.Core.csproj": {
+    "mtime": 1781044191.1529262,
+    "ast_hash": "21ceba82defa6621d10954414d70b822",
+    "semantic_hash": "21ceba82defa6621d10954414d70b822"
+  },
+  "ALBARQ.Core/Enums/Enums.cs": {
+    "mtime": 1782396929.7536013,
+    "ast_hash": "44bf0469563c2bd7e5b673e626a6d66e",
+    "semantic_hash": "44bf0469563c2bd7e5b673e626a6d66e"
+  },
+  "ALBARQ.Core/Interfaces/IAgentService.cs": {
+    "mtime": 1781978952.0043378,
+    "ast_hash": "b3b25a572fb44451435667fb0e7b1892",
+    "semantic_hash": "b3b25a572fb44451435667fb0e7b1892"
+  },
+  "ALBARQ.Core/Interfaces/IRepositories.cs": {
+    "mtime": 1783941661.9337344,
+    "ast_hash": "6590722d6401749dfa85ee0648513af7",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Core/Interfaces/IWaterTanksService.cs": {
+    "mtime": 1781827914.5257864,
+    "ast_hash": "501e49412c8c6f83e357a872d4f2721c",
+    "semantic_hash": "501e49412c8c6f83e357a872d4f2721c"
+  },
+  "ALBARQ.Core/Models/BalanceSheetSnapshot.cs": {
+    "mtime": 1782405182.1088054,
+    "ast_hash": "cba2aebda46ca7081efdc6772038aa8b",
+    "semantic_hash": "cba2aebda46ca7081efdc6772038aa8b"
+  },
+  "ALBARQ.Core/Models/CashLedger.cs": {
+    "mtime": 1782396941.8232121,
+    "ast_hash": "81e02fee9361eca748504bba0b860718",
+    "semantic_hash": "81e02fee9361eca748504bba0b860718"
+  },
+  "ALBARQ.Core/Models/Customer.cs": {
+    "mtime": 1783429323.0322695,
+    "ast_hash": "6ae19286ca49cb699b1d59ba9bfaeae4",
+    "semantic_hash": "6ae19286ca49cb699b1d59ba9bfaeae4"
+  },
+  "ALBARQ.Core/Models/CustomerKhataItem.cs": {
+    "mtime": 1783430014.5430117,
+    "ast_hash": "aecfe2adcece376b944b2bee4ac96bca",
+    "semantic_hash": "aecfe2adcece376b944b2bee4ac96bca"
+  },
+  "ALBARQ.Core/Models/DashboardDtos.cs": {
+    "mtime": 1783427443.8371701,
+    "ast_hash": "a65bea9d69dfd38326b5458cbb2393ab",
+    "semantic_hash": "a65bea9d69dfd38326b5458cbb2393ab"
+  },
+  "ALBARQ.Core/Models/Purchase.cs": {
+    "mtime": 1783187322.8806987,
+    "ast_hash": "a572a698c7640b6d58bf9a12dfa921fa",
+    "semantic_hash": "a572a698c7640b6d58bf9a12dfa921fa"
+  },
+  "ALBARQ.Core/bin/Debug/net6.0/ALBARQ.Core.deps.json": {
+    "mtime": 1783941798.1691008,
+    "ast_hash": "c1a80609d81e5a25bbc0e272a5fa73c5",
+    "semantic_hash": "c1a80609d81e5a25bbc0e272a5fa73c5"
+  },
+  "ALBARQ.Core/bin/Release/net6.0/ALBARQ.Core.deps.json": {
+    "mtime": 1783941754.7836416,
+    "ast_hash": "c1a80609d81e5a25bbc0e272a5fa73c5",
+    "semantic_hash": "c1a80609d81e5a25bbc0e272a5fa73c5"
+  },
+  "ALBARQ.Core/obj/ALBARQ.Core.csproj.nuget.dgspec.json": {
+    "mtime": 1783941751.5899186,
+    "ast_hash": "e5ebbfd58bd0482fac9db338a4ad7262",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Core/obj/Debug/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1782070578.579566,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Core/obj/Debug/net6.0/ALBARQ.Core.AssemblyInfo.cs": {
+    "mtime": 1782070578.5862856,
+    "ast_hash": "9fdbf19519dcbafbb1a3b24b3098d447",
+    "semantic_hash": "9fdbf19519dcbafbb1a3b24b3098d447"
+  },
+  "ALBARQ.Core/obj/Debug/net6.0/ALBARQ.Core.GlobalUsings.g.cs": {
+    "mtime": 1782070578.4272397,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "ALBARQ.Core/obj/Release/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1782070770.0379977,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Core/obj/Release/net6.0/ALBARQ.Core.AssemblyInfo.cs": {
+    "mtime": 1783548060.4202757,
+    "ast_hash": "7ba8490e1e828c8d8bb1e08955f110ab",
+    "semantic_hash": "7ba8490e1e828c8d8bb1e08955f110ab"
+  },
+  "ALBARQ.Core/obj/Release/net6.0/ALBARQ.Core.GlobalUsings.g.cs": {
+    "mtime": 1782070769.7676976,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "ALBARQ.Core/obj/project.assets.json": {
+    "mtime": 1783941751.5778897,
+    "ast_hash": "ac341c7e9e93dfa220f0a3da8aacd2fd",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Data/ALBARQ.Data.csproj": {
+    "mtime": 1781343387.690758,
+    "ast_hash": "f82943febc42a55fb15998958cd698bb",
+    "semantic_hash": "f82943febc42a55fb15998958cd698bb"
+  },
+  "ALBARQ.Data/DbContext.cs": {
+    "mtime": 1781905862.2292094,
+    "ast_hash": "cbbe5c08f8e761d00584fadae30ae8b6",
+    "semantic_hash": "cbbe5c08f8e761d00584fadae30ae8b6"
+  },
+  "ALBARQ.Data/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "ALBARQ.Data/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "ALBARQ.Data/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "ALBARQ.Data/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "ALBARQ.Data/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "ALBARQ.Data/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "ALBARQ.Data/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "ALBARQ.Data/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "ALBARQ.Data/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "ALBARQ.Data/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "ALBARQ.Data/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "ALBARQ.Data/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "ALBARQ.Data/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "ALBARQ.Data/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "ALBARQ.Data/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "ALBARQ.Data/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "ALBARQ.Data/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "ALBARQ.Data/Repositories/CashLedgerRepository.cs": {
+    "mtime": 1783885607.9756007,
+    "ast_hash": "8576815af41103a8b19bd54185a7e8aa",
+    "semantic_hash": "8576815af41103a8b19bd54185a7e8aa"
+  },
+  "ALBARQ.Data/Repositories/CategoryRepository.cs": {
+    "mtime": 1783537418.018536,
+    "ast_hash": "622a1520877feb5d405c095133e278dc",
+    "semantic_hash": "622a1520877feb5d405c095133e278dc"
+  },
+  "ALBARQ.Data/Repositories/CustomerRepository.cs": {
+    "mtime": 1783885618.789535,
+    "ast_hash": "953efd9d8b85f8d64a0206f980854492",
+    "semantic_hash": "953efd9d8b85f8d64a0206f980854492"
+  },
+  "ALBARQ.Data/Repositories/ExpenseRepository.cs": {
+    "mtime": 1782079946.8886015,
+    "ast_hash": "ea1d57d27eae6e4fca87f85ac3ff6614",
+    "semantic_hash": "ea1d57d27eae6e4fca87f85ac3ff6614"
+  },
+  "ALBARQ.Data/Repositories/ItemRepository.cs": {
+    "mtime": 1783537354.5499632,
+    "ast_hash": "98b883b68fdd63a438674b177d1a1609",
+    "semantic_hash": "98b883b68fdd63a438674b177d1a1609"
+  },
+  "ALBARQ.Data/Repositories/PurchaseRepository.cs": {
+    "mtime": 1783537206.3057578,
+    "ast_hash": "d05319c68e248685a013ebd3b1801efa",
+    "semantic_hash": "d05319c68e248685a013ebd3b1801efa"
+  },
+  "ALBARQ.Data/Repositories/SaleRepository.cs": {
+    "mtime": 1783195468.2281735,
+    "ast_hash": "723270acacbe9dfee4ff3c771c9b97d7",
+    "semantic_hash": "723270acacbe9dfee4ff3c771c9b97d7"
+  },
+  "ALBARQ.Data/Repositories/SettingsAndExtras.cs": {
+    "mtime": 1781343363.4933114,
+    "ast_hash": "bb19a1abcdff3b595eb71bb287c348ac",
+    "semantic_hash": "bb19a1abcdff3b595eb71bb287c348ac"
+  },
+  "ALBARQ.Data/Repositories/StockHistoryRepository.cs": {
+    "mtime": 1781260087.0267367,
+    "ast_hash": "e7d869e49fe6ed91ffe5c532c7cba6d6",
+    "semantic_hash": "e7d869e49fe6ed91ffe5c532c7cba6d6"
+  },
+  "ALBARQ.Data/Repositories/SupplierRepository.cs": {
+    "mtime": 1783885626.5354848,
+    "ast_hash": "079db0f989daa5b66b0ac3fd056748ac",
+    "semantic_hash": "079db0f989daa5b66b0ac3fd056748ac"
+  },
+  "ALBARQ.Data/Repositories/TruckRepository.cs": {
+    "mtime": 1782079809.36092,
+    "ast_hash": "8430873ec52d9320d745d8c6f1f2e1f2",
+    "semantic_hash": "8430873ec52d9320d745d8c6f1f2e1f2"
+  },
+  "ALBARQ.Data/bin/Debug/net6.0/ALBARQ.Data.deps.json": {
+    "mtime": 1783941799.0803719,
+    "ast_hash": "0a630297df7ac1c56a02c983997ef658",
+    "semantic_hash": "0a630297df7ac1c56a02c983997ef658"
+  },
+  "ALBARQ.Data/bin/Release/net6.0/ALBARQ.Data.deps.json": {
+    "mtime": 1783941755.8919413,
+    "ast_hash": "0a630297df7ac1c56a02c983997ef658",
+    "semantic_hash": "0a630297df7ac1c56a02c983997ef658"
+  },
+  "ALBARQ.Data/obj/ALBARQ.Data.csproj.nuget.dgspec.json": {
+    "mtime": 1783941751.7668004,
+    "ast_hash": "d8fad9574880a7b94a9e93fb85266c1f",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Data/obj/Debug/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1782070579.223542,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Data/obj/Debug/net6.0/ALBARQ.Data.AssemblyInfo.cs": {
+    "mtime": 1782070579.233574,
+    "ast_hash": "9e92fbfcfb3c30fff148033c10a3da55",
+    "semantic_hash": "9e92fbfcfb3c30fff148033c10a3da55"
+  },
+  "ALBARQ.Data/obj/Debug/net6.0/ALBARQ.Data.GlobalUsings.g.cs": {
+    "mtime": 1782070578.4272397,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "ALBARQ.Data/obj/Release/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1782070770.967154,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Data/obj/Release/net6.0/ALBARQ.Data.AssemblyInfo.cs": {
+    "mtime": 1783548060.6739104,
+    "ast_hash": "c6fee1e010f1a3f006846cb0ac2dbd33",
+    "semantic_hash": "c6fee1e010f1a3f006846cb0ac2dbd33"
+  },
+  "ALBARQ.Data/obj/Release/net6.0/ALBARQ.Data.GlobalUsings.g.cs": {
+    "mtime": 1782070769.7798593,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "ALBARQ.Data/obj/project.assets.json": {
+    "mtime": 1783941751.7625942,
+    "ast_hash": "100f0a529eae969eedf2dd533da99f66",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/ALBARQ.Desktop.csproj": {
+    "mtime": 1782066842.5588567,
+    "ast_hash": "858b8150e77fe0705dcb5161e2b86eec",
+    "semantic_hash": "858b8150e77fe0705dcb5161e2b86eec"
+  },
+  "ALBARQ.Desktop/App.xaml.cs": {
+    "mtime": 1783941684.9878285,
+    "ast_hash": "45d692a74161ea381fec85563f98f153",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Converters/Converters.cs": {
+    "mtime": 1783427581.684741,
+    "ast_hash": "6ba543651e9a783875feee57c120c69c",
+    "semantic_hash": "6ba543651e9a783875feee57c120c69c"
+  },
+  "ALBARQ.Desktop/LocalizationManager.cs": {
+    "mtime": 1781470113.691777,
+    "ast_hash": "60afc2d7383497efe0497fad316dde2f",
+    "semantic_hash": "60afc2d7383497efe0497fad316dde2f"
+  },
+  "ALBARQ.Desktop/MainWindow.xaml.cs": {
+    "mtime": 1783941746.1803577,
+    "ast_hash": "a136848a9a2a6f1f804c8d119b3dc5a9",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Resources/Strings.json": {
+    "mtime": 1783938153.1586401,
+    "ast_hash": "915d1ba23733e97b8a0b011825e004ac",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Services/TrashService.cs": {
+    "mtime": 1782081083.1708128,
+    "ast_hash": "00c4df528998e49929128731ab69cfdc",
+    "semantic_hash": "00c4df528998e49929128731ab69cfdc"
+  },
+  "ALBARQ.Desktop/Themes/ThemeManager.cs": {
+    "mtime": 1781826485.1499813,
+    "ast_hash": "676b1dbf5f068249a8b527bb5fc657ee",
+    "semantic_hash": "676b1dbf5f068249a8b527bb5fc657ee"
+  },
+  "ALBARQ.Desktop/ViewModels/BalanceSheetViewModel.cs": {
+    "mtime": 1782405503.0109327,
+    "ast_hash": "10cd5777c5703250f74838e65428d44b",
+    "semantic_hash": "10cd5777c5703250f74838e65428d44b"
+  },
+  "ALBARQ.Desktop/ViewModels/DashboardViewModel.cs": {
+    "mtime": 1781244572.0157585,
+    "ast_hash": "aebeacc87e983eb2fa7e048dd8becc21",
+    "semantic_hash": "aebeacc87e983eb2fa7e048dd8becc21"
+  },
+  "ALBARQ.Desktop/ViewModels/ItemFormViewModel.cs": {
+    "mtime": 1783521773.5046391,
+    "ast_hash": "4c73b7079dd8473447aed817693a70d7",
+    "semantic_hash": "4c73b7079dd8473447aed817693a70d7"
+  },
+  "ALBARQ.Desktop/ViewModels/NewPurchaseViewModel.cs": {
+    "mtime": 1783528720.935509,
+    "ast_hash": "7b0c4303e22a28bc93671c8cbc1cc94b",
+    "semantic_hash": "7b0c4303e22a28bc93671c8cbc1cc94b"
+  },
+  "ALBARQ.Desktop/ViewModels/NewSaleViewModel.cs": {
+    "mtime": 1783940058.8421037,
+    "ast_hash": "9e01691814a0ad3aa434bc7afffed651",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/ViewModels/OcrQueueItem.cs": {
+    "mtime": 1782588891.7474432,
+    "ast_hash": "cda0ae0da1dec500b9ae67aa2b3f6175",
+    "semantic_hash": "cda0ae0da1dec500b9ae67aa2b3f6175"
+  },
+  "ALBARQ.Desktop/ViewModels/OcrScanViewModel.cs": {
+    "mtime": 1783528421.6927965,
+    "ast_hash": "73455a57ea590dab42b5e18438dc5fb8",
+    "semantic_hash": "73455a57ea590dab42b5e18438dc5fb8"
+  },
+  "ALBARQ.Desktop/ViewModels/OtherViewModels.cs": {
+    "mtime": 1783598135.8212624,
+    "ast_hash": "8decf2114f4d86cb4d2add3a8883e090",
+    "semantic_hash": "8decf2114f4d86cb4d2add3a8883e090"
+  },
+  "ALBARQ.Desktop/ViewModels/PurchaseListViewModel.cs": {
+    "mtime": 1783538818.972225,
+    "ast_hash": "70946b63beb94d4c0f4e433c776b406a",
+    "semantic_hash": "70946b63beb94d4c0f4e433c776b406a"
+  },
+  "ALBARQ.Desktop/ViewModels/QuickReceiveStockViewModel.cs": {
+    "mtime": 1783539479.5631537,
+    "ast_hash": "3c6446334fec9714b4fee3bdeadfe7fa",
+    "semantic_hash": "3c6446334fec9714b4fee3bdeadfe7fa"
+  },
+  "ALBARQ.Desktop/ViewModels/QuickStockViewModel.cs": {
+    "mtime": 1782587583.2422273,
+    "ast_hash": "910935c2adb0514e5d719d36aea618ff",
+    "semantic_hash": "910935c2adb0514e5d719d36aea618ff"
+  },
+  "ALBARQ.Desktop/ViewModels/ReportsViewModel.cs": {
+    "mtime": 1782420775.317451,
+    "ast_hash": "7f93ef81f3005c06c518be9cdb3f655a",
+    "semantic_hash": "7f93ef81f3005c06c518be9cdb3f655a"
+  },
+  "ALBARQ.Desktop/ViewModels/SalesListViewModel.cs": {
+    "mtime": 1783195497.6193252,
+    "ast_hash": "f603cac2bfab8ee7670633822bbbb7ca",
+    "semantic_hash": "f603cac2bfab8ee7670633822bbbb7ca"
+  },
+  "ALBARQ.Desktop/ViewModels/SettingsAndMoreViewModels.cs": {
+    "mtime": 1783260608.5700893,
+    "ast_hash": "1f77f3c97c6af037a0dae128460dcd3b",
+    "semantic_hash": "1f77f3c97c6af037a0dae128460dcd3b"
+  },
+  "ALBARQ.Desktop/ViewModels/TrashViewModel.cs": {
+    "mtime": 1781816316.2616446,
+    "ast_hash": "993a72ce49574ae8dc0507e3c2fca311",
+    "semantic_hash": "993a72ce49574ae8dc0507e3c2fca311"
+  },
+  "ALBARQ.Desktop/Views/AiAssistView.xaml.cs": {
+    "mtime": 1782320948.5807016,
+    "ast_hash": "5c82f5643a7b8ef3bb5af1edb252e0c0",
+    "semantic_hash": "5c82f5643a7b8ef3bb5af1edb252e0c0"
+  },
+  "ALBARQ.Desktop/Views/BackupRestoreView.xaml.cs": {
+    "mtime": 1781604048.4448557,
+    "ast_hash": "0ed50e4fd9f3c65447e7058cb7af20c1",
+    "semantic_hash": "0ed50e4fd9f3c65447e7058cb7af20c1"
+  },
+  "ALBARQ.Desktop/Views/BalanceSheetView.xaml.cs": {
+    "mtime": 1782397402.9400325,
+    "ast_hash": "135729a1abd4b44b52cfe37a62f3dfe6",
+    "semantic_hash": "135729a1abd4b44b52cfe37a62f3dfe6"
+  },
+  "ALBARQ.Desktop/Views/BusinessSelectorWindow.xaml.cs": {
+    "mtime": 1781827977.4793382,
+    "ast_hash": "8113b64fd728f1383ecfa0366bc07ba8",
+    "semantic_hash": "8113b64fd728f1383ecfa0366bc07ba8"
+  },
+  "ALBARQ.Desktop/Views/CustomerDetailView.xaml.cs": {
+    "mtime": 1783548856.6086495,
+    "ast_hash": "ee57598dbfc5950ee7e0684545f92c1a",
+    "semantic_hash": "ee57598dbfc5950ee7e0684545f92c1a"
+  },
+  "ALBARQ.Desktop/Views/DashboardView.xaml.cs": {
+    "mtime": 1781367042.833452,
+    "ast_hash": "a93725b173d3aab476e651706a5a08e8",
+    "semantic_hash": "a93725b173d3aab476e651706a5a08e8"
+  },
+  "ALBARQ.Desktop/Views/ExcelImportView.xaml.cs": {
+    "mtime": 1781045156.6105554,
+    "ast_hash": "92e062bfdade76d90ee4e60ccc39cc89",
+    "semantic_hash": "92e062bfdade76d90ee4e60ccc39cc89"
+  },
+  "ALBARQ.Desktop/Views/ExpensesView.xaml.cs": {
+    "mtime": 1781210599.0169313,
+    "ast_hash": "e5c00493f5cf8614785bfd25ddcdb57a",
+    "semantic_hash": "e5c00493f5cf8614785bfd25ddcdb57a"
+  },
+  "ALBARQ.Desktop/Views/FirstLaunchWindow.xaml.cs": {
+    "mtime": 1781208643.7481892,
+    "ast_hash": "3ab3cf2cedb431c6fe8c94bff7b4a45d",
+    "semantic_hash": "3ab3cf2cedb431c6fe8c94bff7b4a45d"
+  },
+  "ALBARQ.Desktop/Views/ItemFormView.xaml.cs": {
+    "mtime": 1783940398.86763,
+    "ast_hash": "20aeab605eaba155821528dd8d0afc7c",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Views/KhataListView.xaml.cs": {
+    "mtime": 1781470143.5296118,
+    "ast_hash": "29c9c75b311308a7385d20192f239ec4",
+    "semantic_hash": "29c9c75b311308a7385d20192f239ec4"
+  },
+  "ALBARQ.Desktop/Views/LocalModelWindow.xaml.cs": {
+    "mtime": 1782248287.3026316,
+    "ast_hash": "5a5c916dc3212deda16e50547f83bef0",
+    "semantic_hash": "5a5c916dc3212deda16e50547f83bef0"
+  },
+  "ALBARQ.Desktop/Views/NewPurchaseView.xaml.cs": {
+    "mtime": 1781902313.4549913,
+    "ast_hash": "a465334d816032ab4e7dfca2cf15a818",
+    "semantic_hash": "a465334d816032ab4e7dfca2cf15a818"
+  },
+  "ALBARQ.Desktop/Views/NewSaleView.xaml.cs": {
+    "mtime": 1783940407.5909417,
+    "ast_hash": "1d4dd6f6c18317774b78a4c674e4f627",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Views/OcrKhataPartyChooser.xaml.cs": {
+    "mtime": 1782586800.3675916,
+    "ast_hash": "edd8d17aadbec837bb8b867a742fb938",
+    "semantic_hash": "edd8d17aadbec837bb8b867a742fb938"
+  },
+  "ALBARQ.Desktop/Views/OcrScanView.xaml.cs": {
+    "mtime": 1782580767.4812143,
+    "ast_hash": "3c267e080f08bbeda3da32f55efaffa8",
+    "semantic_hash": "3c267e080f08bbeda3da32f55efaffa8"
+  },
+  "ALBARQ.Desktop/Views/PaymentDialog.xaml.cs": {
+    "mtime": 1782586640.4532704,
+    "ast_hash": "e2bee4d8cc73689005019a2187f23fec",
+    "semantic_hash": "e2bee4d8cc73689005019a2187f23fec"
+  },
+  "ALBARQ.Desktop/Views/PurchaseListView.xaml.cs": {
+    "mtime": 1783192783.1293032,
+    "ast_hash": "58b6ad7dff1f5e73dfdf2980e8795b61",
+    "semantic_hash": "58b6ad7dff1f5e73dfdf2980e8795b61"
+  },
+  "ALBARQ.Desktop/Views/QuickReceiveStockView.xaml.cs": {
+    "mtime": 1783940403.557829,
+    "ast_hash": "14cc774e72ed2d8a7612044725ed14ba",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Views/QuickStockView.xaml.cs": {
+    "mtime": 1782586392.017066,
+    "ast_hash": "1d8b326cfb35d2df11e6f5ace115dbfd",
+    "semantic_hash": "1d8b326cfb35d2df11e6f5ace115dbfd"
+  },
+  "ALBARQ.Desktop/Views/ReceiveStockDialog.xaml.cs": {
+    "mtime": 1781954882.194537,
+    "ast_hash": "eaeb9f3ef35b25ae7f0c275945c05f54",
+    "semantic_hash": "eaeb9f3ef35b25ae7f0c275945c05f54"
+  },
+  "ALBARQ.Desktop/Views/ReportsView.xaml.cs": {
+    "mtime": 1782420927.8962734,
+    "ast_hash": "981413949440f718d24bb0ebe3c9266b",
+    "semantic_hash": "981413949440f718d24bb0ebe3c9266b"
+  },
+  "ALBARQ.Desktop/Views/SalesListView.xaml.cs": {
+    "mtime": 1783195566.2480786,
+    "ast_hash": "156f1aaeeca4869be8468e42a585d1de",
+    "semantic_hash": "156f1aaeeca4869be8468e42a585d1de"
+  },
+  "ALBARQ.Desktop/Views/SettingsView.xaml.cs": {
+    "mtime": 1782234177.6241195,
+    "ast_hash": "2124ab2cb98ffb12c180b806ba8438d2",
+    "semantic_hash": "2124ab2cb98ffb12c180b806ba8438d2"
+  },
+  "ALBARQ.Desktop/Views/StockListView.xaml.cs": {
+    "mtime": 1783187858.49719,
+    "ast_hash": "80c1403fc67955e8cf03349a2a7a41d0",
+    "semantic_hash": "80c1403fc67955e8cf03349a2a7a41d0"
+  },
+  "ALBARQ.Desktop/Views/TrashView.xaml.cs": {
+    "mtime": 1781224000.0043356,
+    "ast_hash": "f24c4e50ad702f6f3ac2958ef30017b5",
+    "semantic_hash": "f24c4e50ad702f6f3ac2958ef30017b5"
+  },
+  "ALBARQ.Desktop/Views/TrucksView.xaml.cs": {
+    "mtime": 1781374655.8671572,
+    "ast_hash": "6c3ea4a8e1119e4f03ee37377a116f29",
+    "semantic_hash": "6c3ea4a8e1119e4f03ee37377a116f29"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/ALBARQ.deps.json": {
+    "mtime": 1783941810.0411243,
+    "ast_hash": "8f9b1b89af9b556d8dfcc25750499344",
+    "semantic_hash": "8f9b1b89af9b556d8dfcc25750499344"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/ALBARQ.runtimeconfig.json": {
+    "mtime": 1783941810.117994,
+    "ast_hash": "d720176a229e9d969b40fabeb0baf62e",
+    "semantic_hash": "d720176a229e9d969b40fabeb0baf62e"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Resources/Strings.json": {
+    "mtime": 1783938153.1586401,
+    "ast_hash": "915d1ba23733e97b8a0b011825e004ac",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/ALBARQ.deps.json": {
+    "mtime": 1783941786.4612,
+    "ast_hash": "8f9b1b89af9b556d8dfcc25750499344",
+    "semantic_hash": "8f9b1b89af9b556d8dfcc25750499344"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/ALBARQ.runtimeconfig.json": {
+    "mtime": 1783941786.5169573,
+    "ast_hash": "d94cf983fba9ab1bb8a6cb3ad4a48f50",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Resources/Strings.json": {
+    "mtime": 1783938153.1586401,
+    "ast_hash": "915d1ba23733e97b8a0b011825e004ac",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/ALBARQ.deps.json": {
+    "mtime": 1783940868.4586916,
+    "ast_hash": "2bc02ce9ce250a3b987f704537c22ce3",
+    "semantic_hash": "2bc02ce9ce250a3b987f704537c22ce3"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/ALBARQ.runtimeconfig.json": {
+    "mtime": 1783940868.5092485,
+    "ast_hash": "240d2b0c05811c7f04746af38c0810e2",
+    "semantic_hash": "240d2b0c05811c7f04746af38c0810e2"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Resources/Strings.json": {
+    "mtime": 1783938153.1586401,
+    "ast_hash": "915d1ba23733e97b8a0b011825e004ac",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/ALBARQ.Desktop.csproj.nuget.dgspec.json": {
+    "mtime": 1783941751.9708786,
+    "ast_hash": "23351915b809f07be1a53312597158fa",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1783885286.6215928,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop.AssemblyInfo.cs": {
+    "mtime": 1783885286.6278899,
+    "ast_hash": "946a2f65198e5849fec121054cfa3f45",
+    "semantic_hash": "946a2f65198e5849fec121054cfa3f45"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop.GlobalUsings.g.cs": {
+    "mtime": 1783885274.44655,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_aw30tstb_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783885677.70486,
+    "ast_hash": "946a2f65198e5849fec121054cfa3f45",
+    "semantic_hash": "946a2f65198e5849fec121054cfa3f45"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_aw30tstb_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783885677.7058737,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_lczyewfo_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783885282.753204,
+    "ast_hash": "946a2f65198e5849fec121054cfa3f45",
+    "semantic_hash": "946a2f65198e5849fec121054cfa3f45"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_lczyewfo_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783885282.7547212,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_tdrzcleq_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783886561.0892143,
+    "ast_hash": "946a2f65198e5849fec121054cfa3f45",
+    "semantic_hash": "946a2f65198e5849fec121054cfa3f45"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_tdrzcleq_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783886561.090328,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/App.g.cs": {
+    "mtime": 1783941802.2326424,
+    "ast_hash": "3ca4cf21636db885d7e2d40e14577beb",
+    "semantic_hash": "3ca4cf21636db885d7e2d40e14577beb"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/GeneratedInternalTypeHelper.g.cs": {
+    "mtime": 1783941806.4187589,
+    "ast_hash": "df4ff23b225143a034a2cb7b9efd9637",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/MainWindow.g.cs": {
+    "mtime": 1783941802.3006804,
+    "ast_hash": "8437f15b3e529b369f1eeadc6bf58d93",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/AiAssistView.g.cs": {
+    "mtime": 1783941802.3834867,
+    "ast_hash": "6bea1a1bfb312bad1d616cf0c396b12a",
+    "semantic_hash": "6bea1a1bfb312bad1d616cf0c396b12a"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/BackupRestoreView.g.cs": {
+    "mtime": 1783941802.398189,
+    "ast_hash": "0fc4091c84dc4551e96ab5f8108a1f1b",
+    "semantic_hash": "0fc4091c84dc4551e96ab5f8108a1f1b"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/BalanceSheetView.g.cs": {
+    "mtime": 1783941802.422448,
+    "ast_hash": "1ad511c2f950520143acae088052cc9f",
+    "semantic_hash": "1ad511c2f950520143acae088052cc9f"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/BusinessSelectorWindow.g.cs": {
+    "mtime": 1783941802.4299822,
+    "ast_hash": "a964c3158b1c1897c5a8cf2782b453f9",
+    "semantic_hash": "a964c3158b1c1897c5a8cf2782b453f9"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/CustomerDetailView.g.cs": {
+    "mtime": 1783941802.4608893,
+    "ast_hash": "303e68a602206fec9330c0918130703b",
+    "semantic_hash": "303e68a602206fec9330c0918130703b"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/DashboardView.g.cs": {
+    "mtime": 1783941802.474428,
+    "ast_hash": "2e64701508a8fc86f4a117c483e72428",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/ExcelImportView.g.cs": {
+    "mtime": 1783941802.5033417,
+    "ast_hash": "bcdea6d130955ca4554085afb18c5c6d",
+    "semantic_hash": "bcdea6d130955ca4554085afb18c5c6d"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/ExpensesView.g.cs": {
+    "mtime": 1783941802.5136418,
+    "ast_hash": "2823f3a8bdc04b1b395fe46478abd711",
+    "semantic_hash": "2823f3a8bdc04b1b395fe46478abd711"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/FirstLaunchWindow.g.cs": {
+    "mtime": 1783941802.519092,
+    "ast_hash": "faa092a411c96f0c956a6fddd637da39",
+    "semantic_hash": "faa092a411c96f0c956a6fddd637da39"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/ItemFormView.g.cs": {
+    "mtime": 1783941802.5331707,
+    "ast_hash": "92bd34777a68d30ef51773d1afe2a747",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/KhataListView.g.cs": {
+    "mtime": 1783941802.5734372,
+    "ast_hash": "f550117e2efb8e75775ffd8c16f5e57a",
+    "semantic_hash": "f550117e2efb8e75775ffd8c16f5e57a"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/LocalModelWindow.g.cs": {
+    "mtime": 1783941802.5816047,
+    "ast_hash": "c83986d4ee841f3319669240711033ca",
+    "semantic_hash": "c83986d4ee841f3319669240711033ca"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/NewPurchaseView.g.cs": {
+    "mtime": 1783941802.5982962,
+    "ast_hash": "3c582fbc8e59af59b98974f9bf84d647",
+    "semantic_hash": "3c582fbc8e59af59b98974f9bf84d647"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/NewSaleView.g.cs": {
+    "mtime": 1783941802.6167736,
+    "ast_hash": "5da33025eb56f5c18c7101ea837a1f1a",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/OcrKhataPartyChooser.g.cs": {
+    "mtime": 1783941802.6218488,
+    "ast_hash": "bfada90483614d56fadb59bb7a436f6f",
+    "semantic_hash": "bfada90483614d56fadb59bb7a436f6f"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/OcrScanView.g.cs": {
+    "mtime": 1783941802.6536767,
+    "ast_hash": "805b2dc0db42f31b6448dd743242f8bc",
+    "semantic_hash": "805b2dc0db42f31b6448dd743242f8bc"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/PaymentDialog.g.cs": {
+    "mtime": 1783941802.6565473,
+    "ast_hash": "674bc6c2884084d246169e2bd398f1c1",
+    "semantic_hash": "674bc6c2884084d246169e2bd398f1c1"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/PurchaseListView.g.cs": {
+    "mtime": 1783941802.6610768,
+    "ast_hash": "886c41c35089ef744e328def74ba6d5e",
+    "semantic_hash": "886c41c35089ef744e328def74ba6d5e"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/QuickReceiveStockView.g.cs": {
+    "mtime": 1783941802.6717489,
+    "ast_hash": "3df15f8e5f8dc416787f68141705f44b",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/QuickStockView.g.cs": {
+    "mtime": 1783941802.6769235,
+    "ast_hash": "f820d771aa076c897e15aa64c9ab8140",
+    "semantic_hash": "f820d771aa076c897e15aa64c9ab8140"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/ReceiveStockDialog.g.cs": {
+    "mtime": 1783941802.678835,
+    "ast_hash": "a9667cea8cf4744b1070d127267b3a74",
+    "semantic_hash": "a9667cea8cf4744b1070d127267b3a74"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/ReportsView.g.cs": {
+    "mtime": 1783941802.703185,
+    "ast_hash": "ca1432caeacacc900b3e90719fef7178",
+    "semantic_hash": "ca1432caeacacc900b3e90719fef7178"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/SalesListView.g.cs": {
+    "mtime": 1783941802.7094772,
+    "ast_hash": "67b17376da47fdc93c9220fc6ea1808e",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/SettingsView.g.cs": {
+    "mtime": 1783941802.7216246,
+    "ast_hash": "462b3e6e9d3781f2c5271614bc745fbc",
+    "semantic_hash": "462b3e6e9d3781f2c5271614bc745fbc"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/StockListView.g.cs": {
+    "mtime": 1783941802.7383876,
+    "ast_hash": "a73eee42ace4ff621f262bd83561320a",
+    "semantic_hash": "a73eee42ace4ff621f262bd83561320a"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/TrashView.g.cs": {
+    "mtime": 1783941802.74269,
+    "ast_hash": "33dc74042289c8cc1bc8570b9fa63f4e",
+    "semantic_hash": "33dc74042289c8cc1bc8570b9fa63f4e"
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/TrucksView.g.cs": {
+    "mtime": 1783941802.7531796,
+    "ast_hash": "66054ff79240788edbe504ef97347016",
+    "semantic_hash": "66054ff79240788edbe504ef97347016"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1783548066.331061,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop.AssemblyInfo.cs": {
+    "mtime": 1783548066.3330562,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop.GlobalUsings.g.cs": {
+    "mtime": 1783548060.3769505,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_bu4iqnto_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783548063.873971,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_bu4iqnto_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783548063.8750105,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/App.g.cs": {
+    "mtime": 1783941777.373773,
+    "ast_hash": "3ca4cf21636db885d7e2d40e14577beb",
+    "semantic_hash": "3ca4cf21636db885d7e2d40e14577beb"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/GeneratedInternalTypeHelper.g.cs": {
+    "mtime": 1783941783.496182,
+    "ast_hash": "df4ff23b225143a034a2cb7b9efd9637",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/MainWindow.g.cs": {
+    "mtime": 1783941777.4658473,
+    "ast_hash": "8437f15b3e529b369f1eeadc6bf58d93",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/AiAssistView.g.cs": {
+    "mtime": 1783941777.5493774,
+    "ast_hash": "6bea1a1bfb312bad1d616cf0c396b12a",
+    "semantic_hash": "6bea1a1bfb312bad1d616cf0c396b12a"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/BackupRestoreView.g.cs": {
+    "mtime": 1783941777.570421,
+    "ast_hash": "0fc4091c84dc4551e96ab5f8108a1f1b",
+    "semantic_hash": "0fc4091c84dc4551e96ab5f8108a1f1b"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/BalanceSheetView.g.cs": {
+    "mtime": 1783941777.5944097,
+    "ast_hash": "1ad511c2f950520143acae088052cc9f",
+    "semantic_hash": "1ad511c2f950520143acae088052cc9f"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/BusinessSelectorWindow.g.cs": {
+    "mtime": 1783941777.6024132,
+    "ast_hash": "a964c3158b1c1897c5a8cf2782b453f9",
+    "semantic_hash": "a964c3158b1c1897c5a8cf2782b453f9"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/CustomerDetailView.g.cs": {
+    "mtime": 1783941777.6286924,
+    "ast_hash": "303e68a602206fec9330c0918130703b",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/DashboardView.g.cs": {
+    "mtime": 1783941777.6436794,
+    "ast_hash": "2e64701508a8fc86f4a117c483e72428",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/ExcelImportView.g.cs": {
+    "mtime": 1783941777.6721306,
+    "ast_hash": "bcdea6d130955ca4554085afb18c5c6d",
+    "semantic_hash": "bcdea6d130955ca4554085afb18c5c6d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/ExpensesView.g.cs": {
+    "mtime": 1783941777.6875737,
+    "ast_hash": "2823f3a8bdc04b1b395fe46478abd711",
+    "semantic_hash": "2823f3a8bdc04b1b395fe46478abd711"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/FirstLaunchWindow.g.cs": {
+    "mtime": 1783941777.691567,
+    "ast_hash": "faa092a411c96f0c956a6fddd637da39",
+    "semantic_hash": "faa092a411c96f0c956a6fddd637da39"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/ItemFormView.g.cs": {
+    "mtime": 1783941777.707869,
+    "ast_hash": "92bd34777a68d30ef51773d1afe2a747",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/KhataListView.g.cs": {
+    "mtime": 1783941777.7260866,
+    "ast_hash": "f550117e2efb8e75775ffd8c16f5e57a",
+    "semantic_hash": "f550117e2efb8e75775ffd8c16f5e57a"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/LocalModelWindow.g.cs": {
+    "mtime": 1783941777.7401543,
+    "ast_hash": "c83986d4ee841f3319669240711033ca",
+    "semantic_hash": "c83986d4ee841f3319669240711033ca"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/NewPurchaseView.g.cs": {
+    "mtime": 1783941777.772204,
+    "ast_hash": "3c582fbc8e59af59b98974f9bf84d647",
+    "semantic_hash": "3c582fbc8e59af59b98974f9bf84d647"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/NewSaleView.g.cs": {
+    "mtime": 1783941777.7906692,
+    "ast_hash": "5da33025eb56f5c18c7101ea837a1f1a",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/OcrKhataPartyChooser.g.cs": {
+    "mtime": 1783941777.793877,
+    "ast_hash": "bfada90483614d56fadb59bb7a436f6f",
+    "semantic_hash": "bfada90483614d56fadb59bb7a436f6f"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/OcrScanView.g.cs": {
+    "mtime": 1783941777.8170164,
+    "ast_hash": "805b2dc0db42f31b6448dd743242f8bc",
+    "semantic_hash": "805b2dc0db42f31b6448dd743242f8bc"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/PaymentDialog.g.cs": {
+    "mtime": 1783941777.8223414,
+    "ast_hash": "674bc6c2884084d246169e2bd398f1c1",
+    "semantic_hash": "674bc6c2884084d246169e2bd398f1c1"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/PurchaseListView.g.cs": {
+    "mtime": 1783941777.8310187,
+    "ast_hash": "886c41c35089ef744e328def74ba6d5e",
+    "semantic_hash": "886c41c35089ef744e328def74ba6d5e"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/QuickReceiveStockView.g.cs": {
+    "mtime": 1783941777.8422153,
+    "ast_hash": "3df15f8e5f8dc416787f68141705f44b",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/QuickStockView.g.cs": {
+    "mtime": 1783941777.846955,
+    "ast_hash": "f820d771aa076c897e15aa64c9ab8140",
+    "semantic_hash": "f820d771aa076c897e15aa64c9ab8140"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/ReceiveStockDialog.g.cs": {
+    "mtime": 1783941777.8480067,
+    "ast_hash": "a9667cea8cf4744b1070d127267b3a74",
+    "semantic_hash": "a9667cea8cf4744b1070d127267b3a74"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/ReportsView.g.cs": {
+    "mtime": 1783941777.8652453,
+    "ast_hash": "ca1432caeacacc900b3e90719fef7178",
+    "semantic_hash": "ca1432caeacacc900b3e90719fef7178"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/SalesListView.g.cs": {
+    "mtime": 1783941777.871804,
+    "ast_hash": "67b17376da47fdc93c9220fc6ea1808e",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/SettingsView.g.cs": {
+    "mtime": 1783941777.8865232,
+    "ast_hash": "462b3e6e9d3781f2c5271614bc745fbc",
+    "semantic_hash": "462b3e6e9d3781f2c5271614bc745fbc"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/StockListView.g.cs": {
+    "mtime": 1783941777.9068124,
+    "ast_hash": "a73eee42ace4ff621f262bd83561320a",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/TrashView.g.cs": {
+    "mtime": 1783941777.911042,
+    "ast_hash": "33dc74042289c8cc1bc8570b9fa63f4e",
+    "semantic_hash": "33dc74042289c8cc1bc8570b9fa63f4e"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/TrucksView.g.cs": {
+    "mtime": 1783941777.9168174,
+    "ast_hash": "66054ff79240788edbe504ef97347016",
+    "semantic_hash": "66054ff79240788edbe504ef97347016"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1783548087.493109,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop.AssemblyInfo.cs": {
+    "mtime": 1783548087.4974,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop.GlobalUsings.g.cs": {
+    "mtime": 1783548082.6614892,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_a5e4mwew_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783548982.86965,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_a5e4mwew_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783548982.8706064,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_byj1zxnn_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783885946.4478219,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_byj1zxnn_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783885946.4518478,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_cjmdkyfy_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783886603.3689456,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_cjmdkyfy_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783886603.3689456,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_dwymilfi_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783548928.3887746,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_dwymilfi_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783548928.3912818,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_en3w40z3_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783548084.56151,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_en3w40z3_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783548084.5628595,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_kmzfpicm_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783598309.0474484,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_kmzfpicm_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783598309.0484922,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_mnaunaji_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783549597.2994592,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_mnaunaji_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783549597.3006413,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_ypcmyhw3_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783598169.820616,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": "077afe14eb1fe29a048bab3148cf1d30"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_ypcmyhw3_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783598169.8256013,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": "4fbed6aaa1f15b8c17aad7964dc1454d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.deps.json": {
+    "mtime": 1783598185.8754766,
+    "ast_hash": "2ca43d6b5446185c74b3b276c0ff31f1",
+    "semantic_hash": "2ca43d6b5446185c74b3b276c0ff31f1"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/App.g.cs": {
+    "mtime": 1783940859.3279564,
+    "ast_hash": "1e5fd8f33a1160b2a4a2dc33afa0485f",
+    "semantic_hash": "1e5fd8f33a1160b2a4a2dc33afa0485f"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/GeneratedInternalTypeHelper.g.cs": {
+    "mtime": 1783940859.3315117,
+    "ast_hash": "e90bb4ffcbd290431bac301152bdcb41",
+    "semantic_hash": "e90bb4ffcbd290431bac301152bdcb41"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/MainWindow.g.cs": {
+    "mtime": 1783940859.4029634,
+    "ast_hash": "02a26aaf38e3add83c145185cad73870",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/AiAssistView.g.cs": {
+    "mtime": 1783885945.8468008,
+    "ast_hash": "82c869b82f75b99217c8863c2aefa02c",
+    "semantic_hash": "82c869b82f75b99217c8863c2aefa02c"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/BackupRestoreView.g.cs": {
+    "mtime": 1783885945.8569024,
+    "ast_hash": "4fdeba0a1b9bdd4c91ed6420ffc2300f",
+    "semantic_hash": "4fdeba0a1b9bdd4c91ed6420ffc2300f"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/BalanceSheetView.g.cs": {
+    "mtime": 1783885945.8819435,
+    "ast_hash": "bd01bc55437cf94f79acfdfcaee640c6",
+    "semantic_hash": "bd01bc55437cf94f79acfdfcaee640c6"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/BusinessSelectorWindow.g.cs": {
+    "mtime": 1783885945.888294,
+    "ast_hash": "9abbc99eb9baec5a1dffe5efdbe145fc",
+    "semantic_hash": "9abbc99eb9baec5a1dffe5efdbe145fc"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/CustomerDetailView.g.cs": {
+    "mtime": 1783885945.9147668,
+    "ast_hash": "8d92762f7b1ac18df66463d97a082293",
+    "semantic_hash": "8d92762f7b1ac18df66463d97a082293"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/DashboardView.g.cs": {
+    "mtime": 1783940859.4217155,
+    "ast_hash": "07399e99c8f0fa7c89824345374d8207",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/ExcelImportView.g.cs": {
+    "mtime": 1783885945.935539,
+    "ast_hash": "22b7fb907e068623264bc87370c00f6c",
+    "semantic_hash": "22b7fb907e068623264bc87370c00f6c"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/ExpensesView.g.cs": {
+    "mtime": 1783885945.9456625,
+    "ast_hash": "c85e26b4320349dd482bee976f5c585b",
+    "semantic_hash": "c85e26b4320349dd482bee976f5c585b"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/FirstLaunchWindow.g.cs": {
+    "mtime": 1783885945.949751,
+    "ast_hash": "619b1b3eae2d4ec853945c16fc2a1d3d",
+    "semantic_hash": "619b1b3eae2d4ec853945c16fc2a1d3d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/ItemFormView.g.cs": {
+    "mtime": 1783940859.533314,
+    "ast_hash": "34a8f49309eec41b30a79b9e8e76b861",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/KhataListView.g.cs": {
+    "mtime": 1783885945.9760525,
+    "ast_hash": "1c05a0b09d872216dcf5c33e618f47d5",
+    "semantic_hash": "1c05a0b09d872216dcf5c33e618f47d5"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/LocalModelWindow.g.cs": {
+    "mtime": 1783885945.9843156,
+    "ast_hash": "591b0dc5aeed55c41886f9c4e9aec2df",
+    "semantic_hash": "591b0dc5aeed55c41886f9c4e9aec2df"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/NewPurchaseView.g.cs": {
+    "mtime": 1783885946.0007586,
+    "ast_hash": "4035a1ed090a69fba7bfa2ac4c7bcc61",
+    "semantic_hash": "4035a1ed090a69fba7bfa2ac4c7bcc61"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/NewSaleView.g.cs": {
+    "mtime": 1783940859.5612264,
+    "ast_hash": "3f2c5941703071a2cfe72cdfea5ee647",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/OcrKhataPartyChooser.g.cs": {
+    "mtime": 1783885946.0269537,
+    "ast_hash": "a0a9678ee1f9c80babd0d8a346fd9f43",
+    "semantic_hash": "a0a9678ee1f9c80babd0d8a346fd9f43"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/OcrScanView.g.cs": {
+    "mtime": 1783940859.470689,
+    "ast_hash": "30ccd303d3343ccc20e9c3c5c227ee40",
+    "semantic_hash": "30ccd303d3343ccc20e9c3c5c227ee40"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/PaymentDialog.g.cs": {
+    "mtime": 1783885946.0523143,
+    "ast_hash": "c944e8faea06b36d721c29c871404870",
+    "semantic_hash": "c944e8faea06b36d721c29c871404870"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/PurchaseListView.g.cs": {
+    "mtime": 1783885946.060766,
+    "ast_hash": "5a4e520e4a6ae1008b6af5a04856faf6",
+    "semantic_hash": "5a4e520e4a6ae1008b6af5a04856faf6"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/QuickReceiveStockView.g.cs": {
+    "mtime": 1783940859.4852526,
+    "ast_hash": "ed8d0176602161a52224ea9551771feb",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/QuickStockView.g.cs": {
+    "mtime": 1783885946.0764701,
+    "ast_hash": "11c2b8954d3aa798c6d0f62cc8a64250",
+    "semantic_hash": "11c2b8954d3aa798c6d0f62cc8a64250"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/ReceiveStockDialog.g.cs": {
+    "mtime": 1783885946.07869,
+    "ast_hash": "ca4f3a73e0cdd1bc2d2d0a7284525002",
+    "semantic_hash": "ca4f3a73e0cdd1bc2d2d0a7284525002"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/ReportsView.g.cs": {
+    "mtime": 1783940859.500833,
+    "ast_hash": "03d38fe74ba7a90750d173e96ce26080",
+    "semantic_hash": "03d38fe74ba7a90750d173e96ce26080"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/SalesListView.g.cs": {
+    "mtime": 1783939059.8435018,
+    "ast_hash": "50a451f8aeb5258c9a2c379236ca8088",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/SettingsView.g.cs": {
+    "mtime": 1783885946.1124845,
+    "ast_hash": "c400d27ddfa60277be707136da90cc04",
+    "semantic_hash": "c400d27ddfa60277be707136da90cc04"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/StockListView.g.cs": {
+    "mtime": 1783886603.0659168,
+    "ast_hash": "889ee6608b8056c382b3e9655fcf0b0b",
+    "semantic_hash": "889ee6608b8056c382b3e9655fcf0b0b"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/TrashView.g.cs": {
+    "mtime": 1783885946.140705,
+    "ast_hash": "f20b12fa24dd460d4da31a8e2b084c9d",
+    "semantic_hash": "f20b12fa24dd460d4da31a8e2b084c9d"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/Views/TrucksView.g.cs": {
+    "mtime": 1783885946.1462586,
+    "ast_hash": "bf1122ad1be845e6d572baba1f7d1d87",
+    "semantic_hash": "bf1122ad1be845e6d572baba1f7d1d87"
+  },
+  "ALBARQ.Desktop/obj/project.assets.json": {
+    "mtime": 1783941751.966875,
+    "ast_hash": "87f2056163022d14da0fc0fad03fb4c0",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/ALBARQ.IntegrationTest.csproj": {
+    "mtime": 1782581007.4156294,
+    "ast_hash": "cc3ed9b1914db66a41f86e1fac6d8f09",
+    "semantic_hash": "cc3ed9b1914db66a41f86e1fac6d8f09"
+  },
+  "ALBARQ.IntegrationTest/Program.cs": {
+    "mtime": 1783885732.1509418,
+    "ast_hash": "e7f67ecd340e152a08b5a5250291f176",
+    "semantic_hash": "e7f67ecd340e152a08b5a5250291f176"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/ALBARQ.IntegrationTest.deps.json": {
+    "mtime": 1783885294.7593088,
+    "ast_hash": "4140a91343420dae5e069ac057cfd76e",
+    "semantic_hash": "4140a91343420dae5e069ac057cfd76e"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/ALBARQ.IntegrationTest.runtimeconfig.json": {
+    "mtime": 1783885294.8118167,
+    "ast_hash": "d720176a229e9d969b40fabeb0baf62e",
+    "semantic_hash": "d720176a229e9d969b40fabeb0baf62e"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/ALBARQ.deps.json": {
+    "mtime": 1783941810.0411243,
+    "ast_hash": "8f9b1b89af9b556d8dfcc25750499344",
+    "semantic_hash": "8f9b1b89af9b556d8dfcc25750499344"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/ALBARQ.runtimeconfig.json": {
+    "mtime": 1783941810.117994,
+    "ast_hash": "d720176a229e9d969b40fabeb0baf62e",
+    "semantic_hash": "d720176a229e9d969b40fabeb0baf62e"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Resources/Strings.json": {
+    "mtime": 1783938153.1586401,
+    "ast_hash": "915d1ba23733e97b8a0b011825e004ac",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/ALBARQ.IntegrationTest.deps.json": {
+    "mtime": 1782393378.6070375,
+    "ast_hash": "a50015c63d561a42679e31dbe594e069",
+    "semantic_hash": "a50015c63d561a42679e31dbe594e069"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/ALBARQ.IntegrationTest.runtimeconfig.json": {
+    "mtime": 1782393378.7886763,
+    "ast_hash": "accb867d1022208b6244a1504ad61c6e",
+    "semantic_hash": "accb867d1022208b6244a1504ad61c6e"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/ALBARQ.IntegrationTest.deps.json": {
+    "mtime": 1782581104.102162,
+    "ast_hash": "4140a91343420dae5e069ac057cfd76e",
+    "semantic_hash": "4140a91343420dae5e069ac057cfd76e"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/ALBARQ.IntegrationTest.runtimeconfig.json": {
+    "mtime": 1782581104.178202,
+    "ast_hash": "d94cf983fba9ab1bb8a6cb3ad4a48f50",
+    "semantic_hash": "d94cf983fba9ab1bb8a6cb3ad4a48f50"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/ALBARQ.deps.json": {
+    "mtime": 1783941786.4612,
+    "ast_hash": "8f9b1b89af9b556d8dfcc25750499344",
+    "semantic_hash": "8f9b1b89af9b556d8dfcc25750499344"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/ALBARQ.runtimeconfig.json": {
+    "mtime": 1783941786.5169573,
+    "ast_hash": "d94cf983fba9ab1bb8a6cb3ad4a48f50",
+    "semantic_hash": "d94cf983fba9ab1bb8a6cb3ad4a48f50"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Resources/Strings.json": {
+    "mtime": 1783938153.1586401,
+    "ast_hash": "915d1ba23733e97b8a0b011825e004ac",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/ALBARQ.IntegrationTest.deps.json": {
+    "mtime": 1782418992.4746685,
+    "ast_hash": "a50015c63d561a42679e31dbe594e069",
+    "semantic_hash": "a50015c63d561a42679e31dbe594e069"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/ALBARQ.IntegrationTest.runtimeconfig.json": {
+    "mtime": 1782418992.556078,
+    "ast_hash": "24e4653829de1022d01cd7ddd26e2f22",
+    "semantic_hash": "24e4653829de1022d01cd7ddd26e2f22"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/coreml_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "a5386aee5bfb9e41fecfa20d07007f71",
+    "semantic_hash": "a5386aee5bfb9e41fecfa20d07007f71"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/cpu_provider_factory.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "3288627c07664d7cf06298681678521b",
+    "semantic_hash": "3288627c07664d7cf06298681678521b"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_c_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "ae822dd6d515a07a831c67b3504415cd",
+    "semantic_hash": "ae822dd6d515a07a831c67b3504415cd"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_api.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "80e16b5af0a72ab486b22944a989b009",
+    "semantic_hash": "80e16b5af0a72ab486b22944a989b009"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_cxx_inline.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "88c35a696ce947da72a5857507b4d1bd",
+    "semantic_hash": "88c35a696ce947da72a5857507b4d1bd"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_float16.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "939a17e5fcdd302afda0d8400d8609a4",
+    "semantic_hash": "939a17e5fcdd302afda0d8400d8609a4"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_run_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "0623430b92f89f22dd4b3a516d47875f",
+    "semantic_hash": "0623430b92f89f22dd4b3a516d47875f"
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0/runtimes/ios/native/onnxruntime.xcframework/ios-arm64_x86_64-simulator/onnxruntime.framework/Headers/onnxruntime_session_options_config_keys.h": {
+    "mtime": 1708739738.0,
+    "ast_hash": "6f353700ad464d79d99ecfb6a8c79d18",
+    "semantic_hash": "6f353700ad464d79d99ecfb6a8c79d18"
+  },
+  "ALBARQ.IntegrationTest/obj/ALBARQ.IntegrationTest.csproj.nuget.dgspec.json": {
+    "mtime": 1782581016.390185,
+    "ast_hash": "c6631c68b87a0efcaa90f012f3165b95",
+    "semantic_hash": "c6631c68b87a0efcaa90f012f3165b95"
+  },
+  "ALBARQ.IntegrationTest/obj/Debug/net6.0-windows/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1783885291.4630537,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.IntegrationTest/obj/Debug/net6.0-windows/ALBARQ.IntegrationTest.AssemblyInfo.cs": {
+    "mtime": 1783885291.474167,
+    "ast_hash": "115279c2e27a5fa06d3633f95d5bb28e",
+    "semantic_hash": "115279c2e27a5fa06d3633f95d5bb28e"
+  },
+  "ALBARQ.IntegrationTest/obj/Debug/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1781110035.1054845,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.IntegrationTest/obj/Debug/net6.0/ALBARQ.IntegrationTest.AssemblyInfo.cs": {
+    "mtime": 1781110035.1280127,
+    "ast_hash": "24392fbde2f41f1b44ef7f73e88d54f3",
+    "semantic_hash": "24392fbde2f41f1b44ef7f73e88d54f3"
+  },
+  "ALBARQ.IntegrationTest/obj/Release/net6.0-windows/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1782581020.184987,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.IntegrationTest/obj/Release/net6.0-windows/ALBARQ.IntegrationTest.AssemblyInfo.cs": {
+    "mtime": 1782581020.2010536,
+    "ast_hash": "c42f5c130c32bc25abafb1272b01dd3c",
+    "semantic_hash": "c42f5c130c32bc25abafb1272b01dd3c"
+  },
+  "ALBARQ.IntegrationTest/obj/Release/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1781603791.71016,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.IntegrationTest/obj/Release/net6.0/ALBARQ.IntegrationTest.AssemblyInfo.cs": {
+    "mtime": 1782418989.578656,
+    "ast_hash": "28f7e3dd9e7c63c3cc8f2aa5a112830a",
+    "semantic_hash": "28f7e3dd9e7c63c3cc8f2aa5a112830a"
+  },
+  "ALBARQ.IntegrationTest/obj/project.assets.json": {
+    "mtime": 1782581016.3772366,
+    "ast_hash": "fc4972b4a47de64875beda78f5e334f1",
+    "semantic_hash": "fc4972b4a47de64875beda78f5e334f1"
+  },
+  "ALBARQ.Reports/ALBARQ.Reports.csproj": {
+    "mtime": 1781044191.166831,
+    "ast_hash": "5628f14da4c4f41bdc9ca40842bba776",
+    "semantic_hash": "5628f14da4c4f41bdc9ca40842bba776"
+  },
+  "ALBARQ.Reports/Excel/ExcelReportService.cs": {
+    "mtime": 1781122641.4092226,
+    "ast_hash": "b0c6582575bb68765d890a07d730f1f3",
+    "semantic_hash": "b0c6582575bb68765d890a07d730f1f3"
+  },
+  "ALBARQ.Reports/Pdf/PdfReportService.cs": {
+    "mtime": 1782415981.006709,
+    "ast_hash": "c68740b3bda3024cc7c368243479377d",
+    "semantic_hash": "c68740b3bda3024cc7c368243479377d"
+  },
+  "ALBARQ.Reports/bin/Debug/net6.0/ALBARQ.Reports.deps.json": {
+    "mtime": 1783941801.4408033,
+    "ast_hash": "6ee1070b7c5ea6fa87f6fbacec0e8e8d",
+    "semantic_hash": "6ee1070b7c5ea6fa87f6fbacec0e8e8d"
+  },
+  "ALBARQ.Reports/bin/Release/net6.0/ALBARQ.Reports.deps.json": {
+    "mtime": 1783941758.3476315,
+    "ast_hash": "6ee1070b7c5ea6fa87f6fbacec0e8e8d",
+    "semantic_hash": "6ee1070b7c5ea6fa87f6fbacec0e8e8d"
+  },
+  "ALBARQ.Reports/obj/ALBARQ.Reports.csproj.nuget.dgspec.json": {
+    "mtime": 1783941751.8666878,
+    "ast_hash": "2ac68d4e774f1d1653992f4be922b857",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Reports/obj/Debug/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1782392061.2769477,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Reports/obj/Debug/net6.0/ALBARQ.Reports.AssemblyInfo.cs": {
+    "mtime": 1782392061.279783,
+    "ast_hash": "2f34a8a3fd36607342b8ab1802dc3de2",
+    "semantic_hash": "2f34a8a3fd36607342b8ab1802dc3de2"
+  },
+  "ALBARQ.Reports/obj/Debug/net6.0/ALBARQ.Reports.GlobalUsings.g.cs": {
+    "mtime": 1782392060.7620246,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "ALBARQ.Reports/obj/Release/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1782392058.318614,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Reports/obj/Release/net6.0/ALBARQ.Reports.AssemblyInfo.cs": {
+    "mtime": 1783548062.3955781,
+    "ast_hash": "35507dd92aac2d4606de2fa0356615af",
+    "semantic_hash": "35507dd92aac2d4606de2fa0356615af"
+  },
+  "ALBARQ.Reports/obj/Release/net6.0/ALBARQ.Reports.GlobalUsings.g.cs": {
+    "mtime": 1782392057.518774,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "ALBARQ.Reports/obj/project.assets.json": {
+    "mtime": 1783941751.8630605,
+    "ast_hash": "a6f9f965bcf0e01db480333231c2853a",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Services/ALBARQ.Services.csproj": {
+    "mtime": 1782335555.7718933,
+    "ast_hash": "cc49509000f4cde98c29fb0ec6786be3",
+    "semantic_hash": "cc49509000f4cde98c29fb0ec6786be3"
+  },
+  "ALBARQ.Services/AgentService.cs": {
+    "mtime": 1783528720.9777832,
+    "ast_hash": "31ec896873579df8600e0dd3a166d8a7",
+    "semantic_hash": "31ec896873579df8600e0dd3a166d8a7"
+  },
+  "ALBARQ.Services/AgentTools.cs": {
+    "mtime": 1781640076.5304544,
+    "ast_hash": "76f89e46840e83b585001bc1a5fba455",
+    "semantic_hash": "76f89e46840e83b585001bc1a5fba455"
+  },
+  "ALBARQ.Services/AiServiceStub.cs": {
+    "mtime": 1783197504.0575979,
+    "ast_hash": "7fb45cb1c6af21fd2729005463e9f466",
+    "semantic_hash": "7fb45cb1c6af21fd2729005463e9f466"
+  },
+  "ALBARQ.Services/BackupService.cs": {
+    "mtime": 1781898552.919362,
+    "ast_hash": "0ec9b05436b7730629f6ac86f6dbcdf6",
+    "semantic_hash": "0ec9b05436b7730629f6ac86f6dbcdf6"
+  },
+  "ALBARQ.Services/BalanceSheet/BalanceSheetService.cs": {
+    "mtime": 1782398706.622622,
+    "ast_hash": "35cf2cb35e35c9203b49baf30034bc61",
+    "semantic_hash": "35cf2cb35e35c9203b49baf30034bc61"
+  },
+  "ALBARQ.Services/ExcelImportService.cs": {
+    "mtime": 1781470490.1538846,
+    "ast_hash": "e78e0c6d20bf59d820500a5d997b39f6",
+    "semantic_hash": "e78e0c6d20bf59d820500a5d997b39f6"
+  },
+  "ALBARQ.Services/FbrServiceStub.cs": {
+    "mtime": 1781124825.1072876,
+    "ast_hash": "13e4cd49d256e16b26b6280eb6097cb3",
+    "semantic_hash": "13e4cd49d256e16b26b6280eb6097cb3"
+  },
+  "ALBARQ.Services/InsightsService.cs": {
+    "mtime": 1781341997.791531,
+    "ast_hash": "916103f90e70cd0b5140ba99751a3293",
+    "semantic_hash": "916103f90e70cd0b5140ba99751a3293"
+  },
+  "ALBARQ.Services/Khata/KhataService.cs": {
+    "mtime": 1781044628.1433525,
+    "ast_hash": "92bb95dc4fb0786fc0fc5e549d4db7f4",
+    "semantic_hash": "92bb95dc4fb0786fc0fc5e549d4db7f4"
+  },
+  "ALBARQ.Services/LastSaleContext.cs": {
+    "mtime": 1781898420.87429,
+    "ast_hash": "fe455d1453bef9bbad37169a21b81dad",
+    "semantic_hash": "fe455d1453bef9bbad37169a21b81dad"
+  },
+  "ALBARQ.Services/LocalAiService.cs": {
+    "mtime": 1782467007.908552,
+    "ast_hash": "9266832ed85064e3b0e9f716e22d07b6",
+    "semantic_hash": "9266832ed85064e3b0e9f716e22d07b6"
+  },
+  "ALBARQ.Services/OcrServiceStub.cs": {
+    "mtime": 1782587506.958654,
+    "ast_hash": "b4b1ac9c3b4636bc1ecb9a75a04eb11b",
+    "semantic_hash": "b4b1ac9c3b4636bc1ecb9a75a04eb11b"
+  },
+  "ALBARQ.Services/Onnx/ModelDownloader.cs": {
+    "mtime": 1782248273.569394,
+    "ast_hash": "91cc047be881e9b5dbd54143b7e45ba3",
+    "semantic_hash": "91cc047be881e9b5dbd54143b7e45ba3"
+  },
+  "ALBARQ.Services/Onnx/OcrTypes.cs": {
+    "mtime": 1782065934.7361362,
+    "ast_hash": "4dda86c3551e0a36586c6841e1f8fa4a",
+    "semantic_hash": "4dda86c3551e0a36586c6841e1f8fa4a"
+  },
+  "ALBARQ.Services/Onnx/OnnxModelPaths.cs": {
+    "mtime": 1782753010.364602,
+    "ast_hash": "41d2b33730129f7f75dae9b99f9451c7",
+    "semantic_hash": "41d2b33730129f7f75dae9b99f9451c7"
+  },
+  "ALBARQ.Services/Onnx/OnnxModelService.cs": {
+    "mtime": 1782431749.1612525,
+    "ast_hash": "54effbdccb6d0015c33073dcb50d2d36",
+    "semantic_hash": "54effbdccb6d0015c33073dcb50d2d36"
+  },
+  "ALBARQ.Services/Onnx/OnnxStartupValidator.cs": {
+    "mtime": 1782304490.1122904,
+    "ast_hash": "1f20cb829ad2b69e09543bfd97866712",
+    "semantic_hash": "1f20cb829ad2b69e09543bfd97866712"
+  },
+  "ALBARQ.Services/Onnx/PaddleOcrService.cs": {
+    "mtime": 1782305600.30387,
+    "ast_hash": "df98229a448041e2f05f7da39095164a",
+    "semantic_hash": "df98229a448041e2f05f7da39095164a"
+  },
+  "ALBARQ.Services/Onnx/QwenBpeTokenizer.cs": {
+    "mtime": 1782235106.6566734,
+    "ast_hash": "719c03e84db5b2c43b4587f070699dc7",
+    "semantic_hash": "719c03e84db5b2c43b4587f070699dc7"
+  },
+  "ALBARQ.Services/Onnx/QwenTextService.cs": {
+    "mtime": 1782319473.399814,
+    "ast_hash": "c30caf5c440fbfef221fe723f3df72ae",
+    "semantic_hash": "c30caf5c440fbfef221fe723f3df72ae"
+  },
+  "ALBARQ.Services/RecurringExpenseService.cs": {
+    "mtime": 1781247762.9781458,
+    "ast_hash": "68a993912335ddd6ffa9bd246489412c",
+    "semantic_hash": "68a993912335ddd6ffa9bd246489412c"
+  },
+  "ALBARQ.Services/Seed/SampleDataSeeder.cs": {
+    "mtime": 1781224416.1075099,
+    "ast_hash": "a71fdf59edbaf647665e24b238a13992",
+    "semantic_hash": "a71fdf59edbaf647665e24b238a13992"
+  },
+  "ALBARQ.Services/TrueCost/TrueCostEngine.cs": {
+    "mtime": 1781865456.4319146,
+    "ast_hash": "c3e07d4056c719237264bfcb22f90e2e",
+    "semantic_hash": "c3e07d4056c719237264bfcb22f90e2e"
+  },
+  "ALBARQ.Services/UpdateChecker.cs": {
+    "mtime": 1781344804.3435028,
+    "ast_hash": "75d3ab5d9f3ff44607e472351dad11a7",
+    "semantic_hash": "75d3ab5d9f3ff44607e472351dad11a7"
+  },
+  "ALBARQ.Services/UrduInvoiceTerms.cs": {
+    "mtime": 1782432955.3026004,
+    "ast_hash": "d9fc35fd9fd184d7c06b6d21dc9f7033",
+    "semantic_hash": "d9fc35fd9fd184d7c06b6d21dc9f7033"
+  },
+  "ALBARQ.Services/WaterTanksService.cs": {
+    "mtime": 1781827930.30297,
+    "ast_hash": "0f07d46d38f55bf6dee9264be44e2dd6",
+    "semantic_hash": "0f07d46d38f55bf6dee9264be44e2dd6"
+  },
+  "ALBARQ.Services/bin/Debug/net6.0/ALBARQ.Services.deps.json": {
+    "mtime": 1783941800.4140046,
+    "ast_hash": "76f8a671fc1d433fb5802cd6980f485b",
+    "semantic_hash": "76f8a671fc1d433fb5802cd6980f485b"
+  },
+  "ALBARQ.Services/bin/Release/net6.0/ALBARQ.Services.deps.json": {
+    "mtime": 1783941757.2371159,
+    "ast_hash": "76f8a671fc1d433fb5802cd6980f485b",
+    "semantic_hash": "76f8a671fc1d433fb5802cd6980f485b"
+  },
+  "ALBARQ.Services/obj/ALBARQ.Services.csproj.nuget.dgspec.json": {
+    "mtime": 1783941751.7668004,
+    "ast_hash": "213d9096f13cffd286895f2d3a352da5",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Services/obj/Debug/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1783885278.719657,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Services/obj/Debug/net6.0/ALBARQ.Services.AssemblyInfo.cs": {
+    "mtime": 1783885278.7366138,
+    "ast_hash": "13cc7066c4971730838f54f48545e7db",
+    "semantic_hash": "13cc7066c4971730838f54f48545e7db"
+  },
+  "ALBARQ.Services/obj/Debug/net6.0/ALBARQ.Services.GlobalUsings.g.cs": {
+    "mtime": 1783885274.4280736,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "ALBARQ.Services/obj/Release/net6.0/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1783528743.8280158,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "ALBARQ.Services/obj/Release/net6.0/ALBARQ.Services.AssemblyInfo.cs": {
+    "mtime": 1783548061.1462314,
+    "ast_hash": "3c5242ba6c22bf0b9ee2908eec71865e",
+    "semantic_hash": "3c5242ba6c22bf0b9ee2908eec71865e"
+  },
+  "ALBARQ.Services/obj/Release/net6.0/ALBARQ.Services.GlobalUsings.g.cs": {
+    "mtime": 1783528742.7202792,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "ALBARQ.Services/obj/project.assets.json": {
+    "mtime": 1783941751.7625942,
+    "ast_hash": "c069fdb7cb7699dc1a50e6e94fbb325d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.sln": {
+    "mtime": 1781110019.9353025,
+    "ast_hash": "0a15da927f4699a2c32464feddcf4be1",
+    "semantic_hash": "0a15da927f4699a2c32464feddcf4be1"
+  },
+  "Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782663730.8487537,
+    "ast_hash": "3b9d2cfbbb6bbe0fba4d97b3cf322ab8",
+    "semantic_hash": "3b9d2cfbbb6bbe0fba4d97b3cf322ab8"
+  },
+  "Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "Models/qwen2.5-0.5b-instruct-config.json": {
+    "mtime": 1782242284.778898,
+    "ast_hash": "8accc352a199623ed8e0e4a116d867fc",
+    "semantic_hash": "8accc352a199623ed8e0e4a116d867fc"
+  },
+  "Models/qwen2.5-0.5b-instruct-vocab.json": {
+    "mtime": 1782241485.1798036,
+    "ast_hash": "613b8e4a622c4a2c90e9e1245fc540d6",
+    "semantic_hash": "613b8e4a622c4a2c90e9e1245fc540d6"
+  },
+  "Resources/Strings.json": {
+    "mtime": 1783938153.1586401,
+    "ast_hash": "915d1ba23733e97b8a0b011825e004ac",
+    "semantic_hash": ""
+  },
+  "publish-v20-balfix-multi/ALBARQ.deps.json": {
+    "mtime": 1783940868.4586916,
+    "ast_hash": "2bc02ce9ce250a3b987f704537c22ce3",
+    "semantic_hash": "2bc02ce9ce250a3b987f704537c22ce3"
+  },
+  "publish-v20-balfix-multi/ALBARQ.runtimeconfig.json": {
+    "mtime": 1783940868.5092485,
+    "ast_hash": "240d2b0c05811c7f04746af38c0810e2",
+    "semantic_hash": "240d2b0c05811c7f04746af38c0810e2"
+  },
+  "publish-v20-balfix-multi/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "publish-v20-balfix-multi/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "publish-v20-balfix-multi/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "publish-v20-balfix-multi/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "publish-v20-balfix-multi/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "publish-v20-balfix-multi/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "publish-v20-balfix-multi/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "publish-v20-balfix-multi/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "publish-v20-balfix-multi/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "publish-v20-balfix-multi/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "publish-v20-balfix-multi/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "publish-v20-balfix-multi/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "publish-v20-balfix-multi/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "publish-v20-balfix-multi/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "publish-v20-balfix-multi/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "publish-v20-balfix-multi/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "publish-v20-balfix-multi/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "publish-v20-balfix-multi/Resources/Strings.json": {
+    "mtime": 1783938153.1586401,
+    "ast_hash": "915d1ba23733e97b8a0b011825e004ac",
+    "semantic_hash": ""
+  },
+  "publish-v20-balfix/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "publish-v20-balfix/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "publish-v20-balfix/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "publish-v20-balfix/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "publish-v20-balfix/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "publish-v20-balfix/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "publish-v20-balfix/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "publish-v20-balfix/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "publish-v20-balfix/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "publish-v20-balfix/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "publish-v20-balfix/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "publish-v20-balfix/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "publish-v20-balfix/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "publish-v20-balfix/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "publish-v20-balfix/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "publish-v20-balfix/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "publish-v20-balfix/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "publish-v20-balfix/Resources/Strings.json": {
+    "mtime": 1781123797.2320383,
+    "ast_hash": "3acdb8b1b61b662a2e6155c598c7ce61",
+    "semantic_hash": "3acdb8b1b61b662a2e6155c598c7ce61"
+  },
+  "publish-v20-clickfix-multi/ALBARQ.deps.json": {
+    "mtime": 1783548092.1326559,
+    "ast_hash": "2bc02ce9ce250a3b987f704537c22ce3",
+    "semantic_hash": "2bc02ce9ce250a3b987f704537c22ce3"
+  },
+  "publish-v20-clickfix-multi/ALBARQ.runtimeconfig.json": {
+    "mtime": 1783548092.1347332,
+    "ast_hash": "240d2b0c05811c7f04746af38c0810e2",
+    "semantic_hash": "240d2b0c05811c7f04746af38c0810e2"
+  },
+  "publish-v20-clickfix-multi/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "publish-v20-clickfix-multi/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "publish-v20-clickfix-multi/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "publish-v20-clickfix-multi/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "publish-v20-clickfix-multi/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "publish-v20-clickfix-multi/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "publish-v20-clickfix-multi/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "publish-v20-clickfix-multi/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "publish-v20-clickfix-multi/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "publish-v20-clickfix-multi/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "publish-v20-clickfix-multi/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "publish-v20-clickfix-multi/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "publish-v20-clickfix-multi/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "publish-v20-clickfix-multi/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "publish-v20-clickfix-multi/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "publish-v20-clickfix-multi/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "publish-v20-clickfix-multi/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "publish-v20-clickfix-multi/Resources/Strings.json": {
+    "mtime": 1781123797.2320383,
+    "ast_hash": "3acdb8b1b61b662a2e6155c598c7ce61",
+    "semantic_hash": "3acdb8b1b61b662a2e6155c598c7ce61"
+  },
+  "publish-v20-clickfix/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "publish-v20-clickfix/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "publish-v20-clickfix/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "publish-v20-clickfix/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "publish-v20-clickfix/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "publish-v20-clickfix/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "publish-v20-clickfix/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "publish-v20-clickfix/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "publish-v20-clickfix/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "publish-v20-clickfix/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "publish-v20-clickfix/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "publish-v20-clickfix/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "publish-v20-clickfix/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "publish-v20-clickfix/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "publish-v20-clickfix/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "publish-v20-clickfix/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "publish-v20-clickfix/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "publish-v20-clickfix/Resources/Strings.json": {
+    "mtime": 1781123797.2320383,
+    "ast_hash": "3acdb8b1b61b662a2e6155c598c7ce61",
+    "semantic_hash": "3acdb8b1b61b662a2e6155c598c7ce61"
+  },
+  "publish-v20-uxfix/ALBARQ.deps.json": {
+    "mtime": 1783548092.1326559,
+    "ast_hash": "2bc02ce9ce250a3b987f704537c22ce3",
+    "semantic_hash": "2bc02ce9ce250a3b987f704537c22ce3"
+  },
+  "publish-v20-uxfix/ALBARQ.runtimeconfig.json": {
+    "mtime": 1783548092.1347332,
+    "ast_hash": "240d2b0c05811c7f04746af38c0810e2",
+    "semantic_hash": "240d2b0c05811c7f04746af38c0810e2"
+  },
+  "publish-v20-uxfix/Migrations/V10__Add_Purchase_Billty_Number.sql": {
+    "mtime": 1781902073.992452,
+    "ast_hash": "5b2cd0700cc974cc69dd1dbcefd53982",
+    "semantic_hash": "5b2cd0700cc974cc69dd1dbcefd53982"
+  },
+  "publish-v20-uxfix/Migrations/V11__Add_GST_Invoice_Fields.sql": {
+    "mtime": 1782393091.5928175,
+    "ast_hash": "c82711e942a8c2650141aa36655ee620",
+    "semantic_hash": "c82711e942a8c2650141aa36655ee620"
+  },
+  "publish-v20-uxfix/Migrations/V12__Add_Cash_Ledger_For_Balance_Sheet.sql": {
+    "mtime": 1782396912.3384562,
+    "ast_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf",
+    "semantic_hash": "46624ef7e3ce1c3c0ce40da9c8a1dacf"
+  },
+  "publish-v20-uxfix/Migrations/V13__Add_Opening_Capital_For_Balance_Sheet.sql": {
+    "mtime": 1782398596.8108704,
+    "ast_hash": "d21a52d7b6bb7e687df166d2dfc3d2af",
+    "semantic_hash": "d21a52d7b6bb7e687df166d2dfc3d2af"
+  },
+  "publish-v20-uxfix/Migrations/V14__Add_BusinessUnit_To_Customers_Suppliers.sql": {
+    "mtime": 1782924263.4075813,
+    "ast_hash": "f69be108b124a2a51bb2438fe67fb52d",
+    "semantic_hash": "f69be108b124a2a51bb2438fe67fb52d"
+  },
+  "publish-v20-uxfix/Migrations/V15__Add_DamagedQty_To_PurchaseItems.sql": {
+    "mtime": 1783187305.7517028,
+    "ast_hash": "d43a8398da1958e2425542cd4563c509",
+    "semantic_hash": "d43a8398da1958e2425542cd4563c509"
+  },
+  "publish-v20-uxfix/Migrations/V16__Add_Customer_ShopName.sql": {
+    "mtime": 1783429314.612604,
+    "ast_hash": "9fe8fc2b8969b1ac8dfc7f551b245851",
+    "semantic_hash": "9fe8fc2b8969b1ac8dfc7f551b245851"
+  },
+  "publish-v20-uxfix/Migrations/V17__Add_Customer_Khata_Items.sql": {
+    "mtime": 1783430004.9413745,
+    "ast_hash": "2c1ebf2ed19365051a6863230c8ba96f",
+    "semantic_hash": "2c1ebf2ed19365051a6863230c8ba96f"
+  },
+  "publish-v20-uxfix/Migrations/V1__Initial_Schema.sql": {
+    "mtime": 1781047489.6672518,
+    "ast_hash": "d20927d93160b2c7f9702d374349c4ca",
+    "semantic_hash": "d20927d93160b2c7f9702d374349c4ca"
+  },
+  "publish-v20-uxfix/Migrations/V2__Add_Expense_IsDeleted.sql": {
+    "mtime": 1781223693.633183,
+    "ast_hash": "b516df1c3a625853299d528a8eb7f37a",
+    "semantic_hash": "b516df1c3a625853299d528a8eb7f37a"
+  },
+  "publish-v20-uxfix/Migrations/V3__Add_Expense_Recurring_Tracking.sql": {
+    "mtime": 1781247306.1134448,
+    "ast_hash": "b2c30c8ae22c6e81f4a7472528141575",
+    "semantic_hash": "b2c30c8ae22c6e81f4a7472528141575"
+  },
+  "publish-v20-uxfix/Migrations/V4__Add_Stock_History.sql": {
+    "mtime": 1781259202.115275,
+    "ast_hash": "4355c8f26f4a0c088aba1bcc3b8473df",
+    "semantic_hash": "4355c8f26f4a0c088aba1bcc3b8473df"
+  },
+  "publish-v20-uxfix/Migrations/V5__Add_Price_History.sql": {
+    "mtime": 1781260045.6119194,
+    "ast_hash": "379052a98ec2005781a8c6fa3d771eb2",
+    "semantic_hash": "379052a98ec2005781a8c6fa3d771eb2"
+  },
+  "publish-v20-uxfix/Migrations/V6__Add_Customer_Manual_Status.sql": {
+    "mtime": 1781371076.3984833,
+    "ast_hash": "49ee654416f9ec109b0116206765c1da",
+    "semantic_hash": "49ee654416f9ec109b0116206765c1da"
+  },
+  "publish-v20-uxfix/Migrations/V7__Remap_Combined_To_Ceramics.sql": {
+    "mtime": 1781827789.8812032,
+    "ast_hash": "6bc115ebd666fc1e25f8d5c41337b45c",
+    "semantic_hash": "6bc115ebd666fc1e25f8d5c41337b45c"
+  },
+  "publish-v20-uxfix/Migrations/V8__Drop_Dead_Settings.sql": {
+    "mtime": 1781864155.9765348,
+    "ast_hash": "56d9838b8f2c167fac85822f6a538aa5",
+    "semantic_hash": "56d9838b8f2c167fac85822f6a538aa5"
+  },
+  "publish-v20-uxfix/Migrations/V9__Drop_Stock_Transfers.sql": {
+    "mtime": 1781865774.6780844,
+    "ast_hash": "e4e4629fe76bcfa7de2e619e0fad8a84",
+    "semantic_hash": "e4e4629fe76bcfa7de2e619e0fad8a84"
+  },
+  "publish-v20-uxfix/Resources/Strings.json": {
+    "mtime": 1781123797.2320383,
+    "ast_hash": "3acdb8b1b61b662a2e6155c598c7ce61",
+    "semantic_hash": "3acdb8b1b61b662a2e6155c598c7ce61"
+  },
+  "tools/ReadItems/Program.cs": {
+    "mtime": 1783597988.1890657,
+    "ast_hash": "6aebaf1ea491cbf1c73afc61ca010d14",
+    "semantic_hash": "6aebaf1ea491cbf1c73afc61ca010d14"
+  },
+  "tools/ReadItems/ReadItems.csproj": {
+    "mtime": 1783506123.0200543,
+    "ast_hash": "4c707cd8f97bf666a76494d6987462da",
+    "semantic_hash": "4c707cd8f97bf666a76494d6987462da"
+  },
+  "tools/ReadItems/bin/Release/net6.0-windows/ReadItems.deps.json": {
+    "mtime": 1783506135.6756163,
+    "ast_hash": "4d552b74eb4a3e7b94be63abf3cb3028",
+    "semantic_hash": "4d552b74eb4a3e7b94be63abf3cb3028"
+  },
+  "tools/ReadItems/bin/Release/net6.0-windows/ReadItems.runtimeconfig.json": {
+    "mtime": 1783506135.7524228,
+    "ast_hash": "24e4653829de1022d01cd7ddd26e2f22",
+    "semantic_hash": "24e4653829de1022d01cd7ddd26e2f22"
+  },
+  "tools/ReadItems/obj/ReadItems.csproj.nuget.dgspec.json": {
+    "mtime": 1783506130.9902332,
+    "ast_hash": "beea91fda8393c7cbc1eefe8a356bdaf",
+    "semantic_hash": "beea91fda8393c7cbc1eefe8a356bdaf"
+  },
+  "tools/ReadItems/obj/Release/net6.0-windows/.NETCoreApp,Version=v6.0.AssemblyAttributes.cs": {
+    "mtime": 1783506132.0073802,
+    "ast_hash": "5f025074aaff4f8eb1f132baa484d2df",
+    "semantic_hash": "5f025074aaff4f8eb1f132baa484d2df"
+  },
+  "tools/ReadItems/obj/Release/net6.0-windows/ReadItems.AssemblyInfo.cs": {
+    "mtime": 1783506132.0395331,
+    "ast_hash": "89fd8a82f6abb1928d16dcc34719d247",
+    "semantic_hash": "89fd8a82f6abb1928d16dcc34719d247"
+  },
+  "tools/ReadItems/obj/Release/net6.0-windows/ReadItems.GlobalUsings.g.cs": {
+    "mtime": 1783506131.2135239,
+    "ast_hash": "0ca42cbc4f22da0578a209aaeb544bf8",
+    "semantic_hash": "0ca42cbc4f22da0578a209aaeb544bf8"
+  },
+  "tools/ReadItems/obj/project.assets.json": {
+    "mtime": 1783506130.9529445,
+    "ast_hash": "2e8411ca758201af9e1584957af07ca5",
+    "semantic_hash": "2e8411ca758201af9e1584957af07ca5"
+  },
+  "tools/check-manual-items.cs": {
+    "mtime": 1783548668.4719996,
+    "ast_hash": "88d0db8e40865b0fbf61fc30d9653a9f",
+    "semantic_hash": "88d0db8e40865b0fbf61fc30d9653a9f"
+  },
+  "tools/fix-logo-bg.py": {
+    "mtime": 1783252970.951146,
+    "ast_hash": "6c874b64cdb6043480c7a6a0ced8bc98",
+    "semantic_hash": "6c874b64cdb6043480c7a6a0ced8bc98"
+  },
+  "tools/fix-mojibake.py": {
+    "mtime": 1783193416.8654406,
+    "ast_hash": "a724b72b7669e26d30959f4a5446c1b0",
+    "semantic_hash": "a724b72b7669e26d30959f4a5446c1b0"
+  },
+  "tools/inspect-logo.py": {
+    "mtime": 1783253447.0038016,
+    "ast_hash": "ed7e719eb7085b86af141c38a765ef04",
+    "semantic_hash": "ed7e719eb7085b86af141c38a765ef04"
+  },
+  "tools/read_items.py": {
+    "mtime": 1783506098.4133892,
+    "ast_hash": "c7640e175d8a2f7828826fd5f64ba2cc",
+    "semantic_hash": "c7640e175d8a2f7828826fd5f64ba2cc"
+  },
+  "tools/remove_supplier_vms.py": {
+    "mtime": 1783433022.9282215,
+    "ast_hash": "01302c8b6f3d4e96ec221db4bfeb75d8",
+    "semantic_hash": "01302c8b6f3d4e96ec221db4bfeb75d8"
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_necstug4_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783938168.316449,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_necstug4_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783938168.3187385,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  ".agents/rules/graphify.md": {
+    "mtime": 1783887475.6211066,
+    "ast_hash": "a0e4d192b9e2e17256124dbfc8e24e6a",
+    "semantic_hash": ""
+  },
+  ".agents/workflows/graphify.md": {
+    "mtime": 1783887475.6224966,
+    "ast_hash": "637776aa6f7496d069afe7520c845c8a",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/albarq_legacy_1006dacaa38e48baa05a9a45317999a6.db.migration-note.txt": {
+    "mtime": 1781453951.1123922,
+    "ast_hash": "98832f98b3b2a27f0d7615597acca059",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/albarq_legacy_fe072f46494e4a60beb1f27b97b512f9.db.migration-note.txt": {
+    "mtime": 1781454093.49045,
+    "ast_hash": "1c2d59b65dd932edfd9f2ff012066b3a",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/integration_test_output.txt": {
+    "mtime": 1781641244.012097,
+    "ast_hash": "b0ab29b3b07df4f5e1592bf40a8e5c66",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Core/obj/Debug/net6.0/ALBARQ.Core.csproj.FileListAbsolute.txt": {
+    "mtime": 1782397173.9875019,
+    "ast_hash": "cfbc8a957bb9de003c461eab8765cebc",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Core/obj/Release/net6.0/ALBARQ.Core.csproj.FileListAbsolute.txt": {
+    "mtime": 1783598304.259979,
+    "ast_hash": "82fb47677c15f4827e005121bf6a5e85",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Data/obj/Debug/net6.0/ALBARQ.Data.csproj.FileListAbsolute.txt": {
+    "mtime": 1782397174.0007856,
+    "ast_hash": "20eecdae75b44714e46e4121b0ec58e4",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Data/obj/Release/net6.0/ALBARQ.Data.csproj.FileListAbsolute.txt": {
+    "mtime": 1783598304.7836425,
+    "ast_hash": "b835185747f1952acd20999ebc87d071",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/win-x64/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop.csproj.FileListAbsolute.txt": {
+    "mtime": 1783941810.1362019,
+    "ast_hash": "d6871194566705416a19ee2e2a5c88c4",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop.csproj.FileListAbsolute.txt": {
+    "mtime": 1783941786.5304635,
+    "ast_hash": "d70392f94135e3a947d116a015f95e17",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop.csproj.FileListAbsolute.txt": {
+    "mtime": 1783598315.6101053,
+    "ast_hash": "c3506c3fdf28640d3bcfcccc7195190e",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/PublishOutputs.73d97f410a.txt": {
+    "mtime": 1783549605.1398034,
+    "ast_hash": "922ad6d5644be269a72d2b785eb306d5",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/PublishOutputs.abe94725d3.txt": {
+    "mtime": 1783598195.1322963,
+    "ast_hash": "85ccdab92517f4ef9f620ce07baa09bc",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/PublishOutputs.c1d9beb583.txt": {
+    "mtime": 1783548092.666349,
+    "ast_hash": "161a0b1714320f1509ad5ce1cdd6563d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/PublishOutputs.cf0113b9dc.txt": {
+    "mtime": 1783548992.8699288,
+    "ast_hash": "2820c830ab84f31153725daa796276b9",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/PublishOutputs.d4f0d13327.txt": {
+    "mtime": 1783940869.165794,
+    "ast_hash": "b7a0e93c7b877cfbf141044167a57466",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/obj/Debug/net6.0-windows/ALBARQ.IntegrationTest.csproj.FileListAbsolute.txt": {
+    "mtime": 1783941811.9329493,
+    "ast_hash": "551bb339e5ca03926687a63ff5a353cc",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/obj/Debug/net6.0/ALBARQ.IntegrationTest.csproj.FileListAbsolute.txt": {
+    "mtime": 1782399060.67336,
+    "ast_hash": "18b4b698a90627dea7946993a897871f",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/obj/Release/net6.0-windows/ALBARQ.IntegrationTest.csproj.FileListAbsolute.txt": {
+    "mtime": 1783941788.695102,
+    "ast_hash": "6ee82cf40a339d24fa9a428abf396015",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/obj/Release/net6.0/ALBARQ.IntegrationTest.csproj.FileListAbsolute.txt": {
+    "mtime": 1782580940.322266,
+    "ast_hash": "ec1d5cca079556a3d2f4ec07e11ba2db",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Reports/obj/Debug/net6.0/ALBARQ.Reports.csproj.FileListAbsolute.txt": {
+    "mtime": 1782399060.6568408,
+    "ast_hash": "d95d2521027682575cae1620d62533cc",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Reports/obj/Release/net6.0/ALBARQ.Reports.csproj.FileListAbsolute.txt": {
+    "mtime": 1783598307.2432952,
+    "ast_hash": "df3e8d50d2e2342df77c03a809a24321",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Services/Onnx/Models-README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Services/Onnx/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Services/obj/Debug/net6.0/ALBARQ.Services.csproj.FileListAbsolute.txt": {
+    "mtime": 1783885279.8285525,
+    "ast_hash": "411ff35a38b11fb17a69b533e8b7b15b",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Services/obj/Release/net6.0/ALBARQ.Services.csproj.FileListAbsolute.txt": {
+    "mtime": 1783598306.0309312,
+    "ast_hash": "c3a076aad1b9abaf1da8329c2674fb02",
+    "semantic_hash": ""
+  },
+  "Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "Models/qwen2.5-0.5b-instruct-merges.txt": {
+    "mtime": 1782241485.3664727,
+    "ast_hash": "72dacf1de43bc354dc3c521e44ed0b24",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1781045278.180294,
+    "ast_hash": "0b5aa18e589b39bd5f2078d881b61b8f",
+    "semantic_hash": ""
+  },
+  "manual/albarq-manual.html": {
+    "mtime": 1783877140.7644663,
+    "ast_hash": "595d34599a452ac0b6f95c0f6e7a9089",
+    "semantic_hash": ""
+  },
+  "product_brief.md": {
+    "mtime": 1780948782.4009764,
+    "ast_hash": "93c889008a79bf1127c2f37860f1a012",
+    "semantic_hash": ""
+  },
+  "publish-v20-balfix-multi/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "publish-v20-balfix-multi/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "publish-v20-balfix/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "publish-v20-balfix/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "publish-v20-clickfix-multi/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "publish-v20-clickfix-multi/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "publish-v20-clickfix/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "publish-v20-clickfix/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "publish-v20-uxfix/Models/README.md": {
+    "mtime": 1782305574.9500642,
+    "ast_hash": "cd6f0ca9984448d99c485ff221c16df7",
+    "semantic_hash": ""
+  },
+  "publish-v20-uxfix/Models/ppocr_keys_v1.txt": {
+    "mtime": 1782304308.1430268,
+    "ast_hash": "20f0a8621876de5c6550ddd7f41edc68",
+    "semantic_hash": ""
+  },
+  "tools/ReadItems/obj/Release/net6.0-windows/ReadItems.csproj.FileListAbsolute.txt": {
+    "mtime": 1783597881.4377868,
+    "ast_hash": "8438b0b8da02325c2ff8f55a40178a74",
+    "semantic_hash": ""
+  },
+  "tools/build-sfx-config-v19.txt": {
+    "mtime": 1783430685.5259378,
+    "ast_hash": "fdf281b1d673b1b27d90851d3ed55978",
+    "semantic_hash": ""
+  },
+  "tools/build-sfx-config.txt": {
+    "mtime": 1783431913.9971688,
+    "ast_hash": "fdf281b1d673b1b27d90851d3ed55978",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/albarq-fbr-invoice-20260614-211901.pdf": {
+    "mtime": 1781453942.1756363,
+    "ast_hash": "1c5b9e37205085e6c4e151e380849704",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/albarq-fbr-invoice-20260614-212123.pdf": {
+    "mtime": 1781454084.4718783,
+    "ast_hash": "989745c5119931d53e93068658139ee4",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/albarq-fbr-invoice-20260614-212124.pdf": {
+    "mtime": 1781454084.6849875,
+    "ast_hash": "b98efb13eb1e0dea9489f79b290f8840",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/albarq-statement-20260614-211915.pdf": {
+    "mtime": 1781453955.888878,
+    "ast_hash": "78128f889ecb49628106c6e6990f6f68",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/albarq-statement-20260614-212138.pdf": {
+    "mtime": 1781454098.262914,
+    "ast_hash": "0cc28901eee6a81edf3c12552c4f6f48",
+    "semantic_hash": ""
+  },
+  ".opencode/tmp/albarq_test_statement_1.pdf": {
+    "mtime": 1781828034.4083636,
+    "ast_hash": "98f3cd6826de6a9c77dea7a2930b0b84",
+    "semantic_hash": ""
+  },
+  "manual/albarq-manual.pdf": {
+    "mtime": 1783877188.5180292,
+    "ast_hash": "ba765dcae76ac6f085eeb048128b8383",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Resources/albarq-logo-400.png": {
+    "mtime": 1783252979.738837,
+    "ast_hash": "ed58fb492126e55d8b4dcfa026247c64",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Resources/albarq-logo-source.png": {
+    "mtime": 1783252980.0469112,
+    "ast_hash": "402fc7c6876d2882ba9feb91ea8915de",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Resources/albarq-logo.png": {
+    "mtime": 1783252979.669453,
+    "ast_hash": "402fc7c6876d2882ba9feb91ea8915de",
+    "semantic_hash": ""
+  },
+  "Resources/albarq-logo-source.png": {
+    "mtime": 1780935589.3559344,
+    "ast_hash": "16dfe97919e2f7c6ed08b88e0b6cb81d",
+    "semantic_hash": ""
+  },
+  "Resources/albarq-logo.png": {
+    "mtime": 1780935589.3559344,
+    "ast_hash": "16dfe97919e2f7c6ed08b88e0b6cb81d",
+    "semantic_hash": ""
+  },
+  "tools/logo-bottom.png": {
+    "mtime": 1783253456.3837714,
+    "ast_hash": "988fdac13359f51ad38ce1a42e56931f",
+    "semantic_hash": ""
+  },
+  "tools/logo-middle.png": {
+    "mtime": 1783253456.3671439,
+    "ast_hash": "1414ee1b93d6360b81cdb7e59ccb1a93",
+    "semantic_hash": ""
+  },
+  "tools/logo-preview.png": {
+    "mtime": 1783253456.3267763,
+    "ast_hash": "ae25deb9174638742c91482980f736f6",
+    "semantic_hash": ""
+  },
+  "tools/logo-top.png": {
+    "mtime": 1783253456.3453858,
+    "ast_hash": "f6e4d25696a777af9964ee1c3cecdb51",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_tqs3fsfq_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783939492.1758218,
+    "ast_hash": "946a2f65198e5849fec121054cfa3f45",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_tqs3fsfq_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783939492.1771667,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_00shc1eb_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783939039.864212,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_00shc1eb_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783939039.8668487,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_skyupggn_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783939471.3426423,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_skyupggn_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783939471.3426423,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_v1lbob4t_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783939060.1167977,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_v1lbob4t_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783939060.1188602,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_xxoq1yla_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783939520.3976998,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_xxoq1yla_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783939520.3976998,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_a5cvl5uj_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783940093.813359,
+    "ast_hash": "946a2f65198e5849fec121054cfa3f45",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_a5cvl5uj_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783940093.814865,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_ma0fyhsf_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783940074.9135804,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_ma0fyhsf_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783940074.925092,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_2ao0tg4v_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783940118.3517456,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_2ao0tg4v_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783940118.3517456,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_a2pgythf_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783940442.8312428,
+    "ast_hash": "946a2f65198e5849fec121054cfa3f45",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_a2pgythf_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783940442.832862,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_bhpzefz5_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783940421.4100637,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_bhpzefz5_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783940421.4111266,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_52evzlh2_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783940468.7510593,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_52evzlh2_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783940468.754771,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_mmgacdma_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783940839.4795384,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_mmgacdma_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783940839.4805367,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_uvjvp4bj_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783940859.8282688,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/win-x64/ALBARQ.Desktop_uvjvp4bj_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783940859.8308082,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Core/Models/DocumentImage.cs": {
+    "mtime": 1783941650.9468975,
+    "ast_hash": "ffacf4ff20b877488091d614b402719e",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Data/Migrations/V18__Add_Document_Images.sql": {
+    "mtime": 1783941646.437894,
+    "ast_hash": "0f42ae7f9f3d28f0e01fe26ea68e16f8",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Data/Repositories/DocumentImageRepository.cs": {
+    "mtime": 1783941669.3648143,
+    "ast_hash": "36306f70a63d22b2b7957de6dd2abe01",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/ViewModels/DocumentCenterViewModel.cs": {
+    "mtime": 1783941691.3067293,
+    "ast_hash": "c186aaff24371cfb0355a3cb0fa69399",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/Views/DocumentCenterView.xaml.cs": {
+    "mtime": 1783941696.2927182,
+    "ast_hash": "8768409370595bd90351ec6f163a5131",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Debug/net6.0-windows/Migrations/V18__Add_Document_Images.sql": {
+    "mtime": 1783941646.437894,
+    "ast_hash": "0f42ae7f9f3d28f0e01fe26ea68e16f8",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/bin/Release/net6.0-windows/Migrations/V18__Add_Document_Images.sql": {
+    "mtime": 1783941646.437894,
+    "ast_hash": "0f42ae7f9f3d28f0e01fe26ea68e16f8",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_rehikq3y_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783941803.0202386,
+    "ast_hash": "946a2f65198e5849fec121054cfa3f45",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/ALBARQ.Desktop_rehikq3y_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783941803.0212452,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Debug/net6.0-windows/Views/DocumentCenterView.g.cs": {
+    "mtime": 1783941802.4969513,
+    "ast_hash": "086d351784087f4d6d9d64fdae175363",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_qr5eqamz_wpftmp.AssemblyInfo.cs": {
+    "mtime": 1783941778.2039993,
+    "ast_hash": "077afe14eb1fe29a048bab3148cf1d30",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/ALBARQ.Desktop_qr5eqamz_wpftmp.GlobalUsings.g.cs": {
+    "mtime": 1783941778.2039993,
+    "ast_hash": "4fbed6aaa1f15b8c17aad7964dc1454d",
+    "semantic_hash": ""
+  },
+  "ALBARQ.Desktop/obj/Release/net6.0-windows/Views/DocumentCenterView.g.cs": {
+    "mtime": 1783941777.6639895,
+    "ast_hash": "086d351784087f4d6d9d64fdae175363",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/bin/Debug/net6.0-windows/Migrations/V18__Add_Document_Images.sql": {
+    "mtime": 1783941646.437894,
+    "ast_hash": "0f42ae7f9f3d28f0e01fe26ea68e16f8",
+    "semantic_hash": ""
+  },
+  "ALBARQ.IntegrationTest/bin/Release/net6.0-windows/Migrations/V18__Add_Document_Images.sql": {
+    "mtime": 1783941646.437894,
+    "ast_hash": "0f42ae7f9f3d28f0e01fe26ea68e16f8",
+    "semantic_hash": ""
+  }
+}

@@ -1,0 +1,205 @@
+<UserControl x:Class="ALBARQ.Desktop.Views.DocumentCenterView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource PageBgBrush}">
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis" />
+    </UserControl.Resources>
+
+    <Grid>
+        <!-- Main Content Area -->
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <Grid Grid.Row="0" Margin="0,0,0,15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Document Vault (تصویری ریکارڈ)" Style="{StaticResource H1}" />
+                    <TextBlock Text="Store, index, and organize images of invoices, receipts, slips, and vouchers for quick access." Foreground="#64748B" FontSize="14" />
+                </StackPanel>
+                <Button Grid.Column="1" Content="➕ Add New Document" Style="{StaticResource PrimaryButton}" 
+                        Command="{Binding OpenAddModalCommand}" VerticalAlignment="Center" Padding="16,10" />
+            </Grid>
+
+            <!-- Search and Filters -->
+            <Border Grid.Row="1" Style="{StaticResource Card}" Padding="15" Margin="0,0,0,15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="200" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0" Margin="0,0,12,0">
+                        <TextBlock Text="Search Title / Notes" Style="{StaticResource Caption}" />
+                        <TextBox Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}" Height="38" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="1" Margin="0,0,12,0">
+                        <TextBlock Text="Document Category" Style="{StaticResource Caption}" />
+                        <ComboBox ItemsSource="{Binding Categories}" SelectedItem="{Binding SelectedCategory}" Height="38" />
+                    </StackPanel>
+                    <Button Grid.Column="2" Content="🔍 Search" Style="{StaticResource SecondaryButton}" 
+                            Command="{Binding LoadDocumentsCommand}" VerticalAlignment="Bottom" Height="38" Width="100" />
+                </Grid>
+            </Border>
+
+            <!-- Empty State -->
+            <Grid Grid.Row="2" Panel.ZIndex="1" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,40,0,0">
+                <Grid.Style>
+                    <Style TargetType="Grid">
+                        <Setter Property="Visibility" Value="Collapsed" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding Documents.Count}" Value="0">
+                                <Setter Property="Visibility" Value="Visible" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Grid.Style>
+                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <TextBlock Text="📂" FontSize="64" HorizontalAlignment="Center" Foreground="#94A3B8" />
+                    <TextBlock Text="No documents stored yet" FontSize="18" FontWeight="SemiBold" Foreground="#475569" HorizontalAlignment="Center" Margin="0,8,0,4" />
+                    <TextBlock Text="Click the 'Add New Document' button at the top to upload your first image." FontSize="14" Foreground="#64748B" HorizontalAlignment="Center" />
+                </StackPanel>
+            </Grid>
+
+            <!-- Image Card Grid -->
+            <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto">
+                <ItemsControl ItemsSource="{Binding Documents}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel Orientation="Horizontal" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Width="250" Margin="0,0,15,15" Padding="12" BorderThickness="1">
+                                <Border.Style>
+                                    <Style TargetType="Border" BasedOn="{StaticResource Card}">
+                                        <Setter Property="BorderBrush" Value="#E2E8F0" />
+                                        <Style.Triggers>
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter Property="BorderBrush" Value="#0F766E" />
+                                            </Trigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </Border.Style>
+                                <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="120" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="45" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+                                    
+                                    <!-- Document icon / preview placeholder -->
+                                    <Border Grid.Row="0" Background="#F1F5F9" CornerRadius="6" Margin="0,0,0,8" ClipToBounds="True">
+                                        <Grid>
+                                            <TextBlock Text="📄" FontSize="48" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#94A3B8" />
+                                            <Border CornerRadius="4" VerticalAlignment="Bottom" HorizontalAlignment="Center" Background="#0F766E" Padding="8,3" Margin="0,0,0,8">
+                                                <TextBlock Text="{Binding Model.Category}" Foreground="White" FontSize="11" FontWeight="Bold" />
+                                            </Border>
+                                        </Grid>
+                                    </Border>
+
+                                    <TextBlock Grid.Row="1" Text="{Binding Model.Title}" FontSize="15" FontWeight="Bold" Foreground="#1E293B" TextTrimming="CharacterEllipsis" Margin="0,0,0,4" />
+                                    <TextBlock Grid.Row="2" Text="{Binding Model.DocumentDate, StringFormat=yyyy-MM-dd}" FontSize="12" Foreground="#64748B" Margin="0,0,0,4" />
+                                    <TextBlock Grid.Row="3" Text="{Binding Model.Notes}" FontSize="12" Foreground="#475569" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" Margin="0,0,0,8" />
+
+                                    <Grid Grid.Row="4" Margin="0,4,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Button Grid.Column="0" Content="👁 Open Image" Style="{StaticResource PrimaryButton}" 
+                                                Command="{Binding DataContext.OpenFileCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" Height="34" Margin="0,0,3,0" />
+                                        <Button Grid.Column="1" Content="Delete" Style="{StaticResource SecondaryButton}" Background="#FEE2E2" BorderBrush="#F87171" Foreground="#991B1B"
+                                                Command="{Binding DataContext.DeleteDocumentCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" Height="34" Margin="3,0,0,0" />
+                                    </Grid>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+
+            <!-- Status Bar -->
+            <TextBlock Grid.Row="3" Text="{Binding StatusMessage}" Foreground="#64748B" FontStyle="Italic" Margin="0,8,0,0" />
+        </Grid>
+
+        <!-- Overlay Dialog Modal (Modern UI overlay, no floating windows) -->
+        <Grid Background="#55000000" Visibility="{Binding IsAddModalOpen, Converter={StaticResource BoolToVis}}" Panel.ZIndex="100">
+            <Border Background="White" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="12" Padding="25" Width="460" Height="Auto" VerticalAlignment="Center" HorizontalAlignment="Center">
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="15" Direction="270" RenderingBias="Quality" ShadowDepth="3" Color="Black" Opacity="0.15" />
+                </Border.Effect>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Text="Store New Document" Style="{StaticResource H2}" Margin="0,0,0,15" />
+
+                    <StackPanel Grid.Row="1" Margin="0,0,0,12">
+                        <TextBlock Text="Document Title" Style="{StaticResource Caption}" />
+                        <TextBox Text="{Binding NewTitle, UpdateSourceTrigger=PropertyChanged}" Height="38" />
+                    </StackPanel>
+
+                    <Grid Grid.Row="2" Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0" Margin="0,0,8,0">
+                            <TextBlock Text="Category" Style="{StaticResource Caption}" />
+                            <ComboBox ItemsSource="{Binding FormCategories}" SelectedItem="{Binding NewCategory}" Height="38" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="1">
+                            <TextBlock Text="Document Date" Style="{StaticResource Caption}" />
+                            <DatePicker SelectedDate="{Binding NewDate}" Height="38" VerticalContentAlignment="Center" />
+                        </StackPanel>
+                    </Grid>
+
+                    <StackPanel Grid.Row="3" Margin="0,0,0,12">
+                        <TextBlock Text="Select Document File (Image or PDF)" Style="{StaticResource Caption}" />
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBox Grid.Column="0" Text="{Binding NewFilePath}" Height="38" IsReadOnly="True" />
+                            <Button Grid.Column="1" Content="📁 Browse..." Style="{StaticResource SecondaryButton}" Command="{Binding BrowseFileCommand}" Height="38" Margin="8,0,0,0" Padding="12,0" />
+                        </Grid>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="4" Margin="0,0,0,20">
+                        <TextBlock Text="Notes" Style="{StaticResource Caption}" />
+                        <TextBox Text="{Binding NewNotes, UpdateSourceTrigger=PropertyChanged}" Height="60" TextWrapping="Wrap" AcceptsReturn="True" />
+                    </StackPanel>
+
+                    <Grid Grid.Row="5">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Button Grid.Column="0" Content="Cancel" Style="{StaticResource SecondaryButton}" Command="{Binding CloseAddModalCommand}" Margin="0,0,6,0" Height="40" />
+                        <Button Grid.Column="1" Content="💾 Save Document" Style="{StaticResource PrimaryButton}" Command="{Binding SaveDocumentCommand}" Height="40" />
+                    </Grid>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

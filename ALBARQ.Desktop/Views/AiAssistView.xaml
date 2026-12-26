@@ -1,0 +1,135 @@
+﻿<UserControl x:Class="ALBARQ.Desktop.Views.AiAssistView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ALBARQ.Core.Interfaces;assembly=ALBARQ.Core"
+             Background="{StaticResource PageBgBrush}">
+    <UserControl.Resources>
+        <!-- Phase BE: assistant messages LEFT (default), user messages RIGHT (blue).
+             WhatsApp/iMessage convention. DataTrigger swaps alignment + background by Role.
+             IMPORTANT: defaults go INSIDE the Style (not as direct properties) so the
+             triggers can override them — in WPF direct values beat Style setters. -->
+        <DataTemplate x:Key="ChatMsgTemplate" DataType="{x:Type vm:AgentMessage}">
+            <Border CornerRadius="8" Padding="10,8" Margin="0,4" MaxWidth="700">
+                <Border.Style>
+                    <Style TargetType="Border">
+                        <!-- Defaults (any role that doesn't match a trigger below) -->
+                        <Setter Property="HorizontalAlignment" Value="Left" />
+                        <Setter Property="Background" Value="#F1F5F9" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding Role}" Value="user">
+                                <Setter Property="HorizontalAlignment" Value="Right" />
+                                <Setter Property="Background" Value="#DBEAFE" />
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding Role}" Value="assistant">
+                                <Setter Property="HorizontalAlignment" Value="Left" />
+                                <Setter Property="Background" Value="#F1F5F9" />
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding Role}" Value="tool">
+                                <Setter Property="HorizontalAlignment" Value="Left" />
+                                <Setter Property="Background" Value="#E2E8F0" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+                <StackPanel>
+                    <TextBlock Text="{Binding Role, StringFormat={}{0}:}" FontSize="10" Foreground="#64748B" />
+                    <TextBlock Text="{Binding Text, FallbackValue='', TargetNullValue=''}" TextWrapping="Wrap" />
+                </StackPanel>
+            </Border>
+        </DataTemplate>
+        <DataTemplate x:Key="ActionCardTemplate" DataType="{x:Type vm:AgentAction}">
+            <Border Background="#FEF3C7" BorderBrush="#F59E0B" BorderThickness="2" CornerRadius="6" Padding="12" Margin="0,4">
+                <StackPanel>
+                    <TextBlock FontWeight="Bold" Foreground="#92400E" Text="⚠ AI wants to make a change — click Confirm to commit" />
+                    <TextBlock Text="{Binding Title, FallbackValue=''}" FontWeight="SemiBold" Margin="0,6,0,2" />
+                    <TextBlock Text="{Binding Summary, FallbackValue=''}" Foreground="#475569" FontSize="12" TextWrapping="Wrap" />
+                    <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                        <Button Content="✅ Confirm" Padding="12,4" Margin="0,0,8,0"
+                                Style="{StaticResource PrimaryButton}"
+                                Click="ConfirmAction_Click" Tag="{Binding}" />
+                        <Button Content="❌ Cancel" Padding="12,4"
+                                Style="{StaticResource SecondaryButton}"
+                                Click="CancelAction_Click" Tag="{Binding}" />
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </DataTemplate>
+    </UserControl.Resources>
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Header: title + status + model name + Local Model Manager link -->
+        <Grid Grid.Row="0" Margin="0,0,0,8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel>
+                <TextBlock Text="AI Assist (ذہین مدد — Zeheen Madad)" Style="{StaticResource H1}" />
+                <TextBlock x:Name="StatusLabel" Text="Ready." Foreground="#475569" FontSize="12" Margin="0,4,0,0" TextWrapping="Wrap" />
+                <!-- Phase AU: PROMINENT mode banner. Color-coded so the user can
+                     SEE the current AI mode at a glance — green = fully local
+                     (no internet needed), amber = cloud (Groq), red = error. -->
+                <Border x:Name="ModeBanner" Background="#065F46" CornerRadius="4" Padding="10,6" Margin="0,8,0,0">
+                    <TextBlock x:Name="ModeBannerText" Foreground="White" FontWeight="SemiBold" FontSize="13"
+                               Text="● AI Mode: ..." />
+                </Border>
+            </StackPanel>
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top">
+                <Button Content="📥 Local Model" Padding="8,3" Margin="0,0,8,0"
+                        Style="{StaticResource SecondaryButton}"
+                        Click="OpenLocalModelManager_Click"
+                        ToolTip="Download the on-device Qwen2.5-0.5B model for offline AI" />
+                <Border Background="#0F172A" CornerRadius="4" Padding="8,4">
+                    <StackPanel>
+                        <TextBlock x:Name="ModelLabel" Foreground="#A7F3D0" FontSize="11" Text="model: ..." />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+
+        <!-- Quick-reply buttons (single-line, common actions) -->
+        <WrapPanel Grid.Row="1" Margin="0,0,0,4">
+            <Button Content="📊 Today" Margin="0,0,6,0" Padding="8,3" Style="{StaticResource SecondaryButton}" Click="QuickAsk_Click" Tag="show me today's dashboard" />
+            <Button Content="💰 Sale" Margin="0,0,6,0" Padding="8,3" Style="{StaticResource SecondaryButton}" Click="QuickAsk_Click" Tag="add a new sale" />
+            <Button Content="📦 Purchase" Margin="0,0,6,0" Padding="8,3" Style="{StaticResource SecondaryButton}" Click="QuickAsk_Click" Tag="add a new purchase" />
+            <Button Content="🧾 Customer paid" Margin="0,0,6,0" Padding="8,3" Style="{StaticResource SecondaryButton}" Click="QuickAsk_Click" Tag="customer paid: name and amount" />
+            <Button Content="📋 Recent sales" Margin="0,0,6,0" Padding="8,3" Style="{StaticResource SecondaryButton}" Click="QuickAsk_Click" Tag="show me recent sales" />
+            <Button Content="⚠️ Low stock" Margin="0,0,6,0" Padding="8,3" Style="{StaticResource SecondaryButton}" Click="QuickAsk_Click" Tag="which items are low on stock?" />
+            <Button Content="🔍 Help" Margin="0,0,6,0" Padding="8,3" Style="{StaticResource SecondaryButton}" Click="QuickAsk_Click" Tag="what can you do?" />
+        </WrapPanel>
+
+        <!-- Pending action cards (yellow with Confirm/Cancel) -->
+        <ItemsControl Grid.Row="2" x:Name="ActionList" ItemTemplate="{StaticResource ActionCardTemplate}" Margin="0,4,0,4" />
+
+        <!-- Chat messages -->
+        <Border Grid.Row="3" Style="{StaticResource Card}" Margin="0,8,0,0">
+            <ScrollViewer x:Name="ChatScroll" VerticalScrollBarVisibility="Auto">
+                <ItemsControl x:Name="ChatList" ItemTemplate="{StaticResource ChatMsgTemplate}" />
+            </ScrollViewer>
+        </Border>
+
+        <!-- Input bar -->
+        <Grid Grid.Row="4" Margin="0,8,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <TextBox Grid.Column="0" x:Name="InputBox" Padding="8" KeyDown="InputBox_KeyDown" />
+            <!-- Phase F: language toggle. "UR" = Roman Urdu (default), "EN" = English. -->
+            <ComboBox Grid.Column="1" Width="70" Margin="8,0,0,0" SelectedIndex="0"
+                      ToolTip="AI reply language" SelectionChanged="LangCombo_Changed">
+                <ComboBoxItem Content="UR" Tag="ur" />
+                <ComboBoxItem Content="EN" Tag="en" />
+            </ComboBox>
+            <Button Grid.Column="2" Content="Send (بھیجیں)" Style="{StaticResource PrimaryButton}" Margin="4,0,0,0" Click="Send_Click" />
+        </Grid>
+    </Grid>
+</UserControl>

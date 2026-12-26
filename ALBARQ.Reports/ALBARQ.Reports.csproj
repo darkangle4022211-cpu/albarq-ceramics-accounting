@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>ALBARQ.Reports</RootNamespace>
+    <AssemblyName>ALBARQ.Reports</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="QuestPDF" Version="2023.10.2" />
+    <PackageReference Include="ClosedXML" Version="0.102.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ALBARQ.Core\ALBARQ.Core.csproj" />
+    <ProjectReference Include="..\ALBARQ.Data\ALBARQ.Data.csproj" />
+    <ProjectReference Include="..\ALBARQ.Services\ALBARQ.Services.csproj" />
+  </ItemGroup>
+
+</Project>

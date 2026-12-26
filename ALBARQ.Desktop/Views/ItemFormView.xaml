@@ -1,0 +1,135 @@
+<UserControl x:Class="ALBARQ.Desktop.Views.ItemFormView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ALBARQ.Desktop.ViewModels;assembly=ALBARQ.Desktop"
+             d:DesignWidth="320"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel>
+            <TextBlock Text="Item Form" Style="{StaticResource H2}" Margin="0,0,0,12" />
+            <Grid Margin="0,0,0,6">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="SKU (auto-generated — read-only)" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding EditSku, UpdateSourceTrigger=PropertyChanged, Mode=OneWay}"
+                             IsReadOnly="True" Background="#F1F5F9" FontWeight="SemiBold"
+                             Padding="6,4" ToolTip="Auto-generated from the item name. Click the refresh button to regenerate." />
+                </StackPanel>
+                <Button Grid.Column="1" Content="Refresh SKU" Style="{StaticResource SecondaryButton}"
+                        Command="{Binding RegenerateSkuCommand}" Margin="6,16,0,0" Padding="8,4"
+                        ToolTip="Regenerate SKU (e.g. if you changed the name and want the code to update)." />
+            </Grid>
+            <TextBlock Text="Name *" Style="{StaticResource Caption}" />
+            <TextBox x:Name="NameBox" Text="{Binding EditName, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,6" Padding="6,4" KeyDown="TextBox_KeyDown" />
+            <Grid Margin="0,0,0,6">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="8" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Color" Style="{StaticResource Caption}" />
+                    <!-- Phase BI Plus v11: Color dropdown with standard preset colors.
+                         IsEditable=True so the user can still type a custom value
+                         (e.g. "beige", "maroon") if needed - but the common cases
+                         are one click away. Modeled after the Category ComboBox. -->
+                    <ComboBox IsEditable="True"
+                              Text="{Binding EditColor, UpdateSourceTrigger=PropertyChanged}"
+                              StaysOpenOnEdit="True"
+                              Padding="6,4">
+                        <ComboBoxItem Content="black" />
+                        <ComboBoxItem Content="white" />
+                        <ComboBoxItem Content="grey" />
+                        <ComboBoxItem Content="green" />
+                        <ComboBoxItem Content="red" />
+                        <ComboBoxItem Content="blue" />
+                    </ComboBox>
+                </StackPanel>
+                <StackPanel Grid.Column="2">
+                    <TextBlock Text="Unit" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding EditUnit, UpdateSourceTrigger=PropertyChanged}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                </StackPanel>
+            </Grid>
+            <TextBlock Text="Category (type to add new)" Style="{StaticResource Caption}" />
+            <ComboBox ItemsSource="{Binding AvailableCategories}"
+                      SelectedValuePath="Id"
+                      DisplayMemberPath="Name"
+                      SelectedValue="{Binding EditCategoryId, UpdateSourceTrigger=PropertyChanged}"
+                      Text="{Binding EditCategoryText, UpdateSourceTrigger=PropertyChanged}"
+                      IsEditable="True"
+                      StaysOpenOnEdit="True"
+                      Margin="0,0,0,6" Padding="6,4" />
+            <TextBlock Text="HSN Code (printed on invoice line)" Style="{StaticResource Caption}" FontWeight="Bold" />
+            <TextBox Text="{Binding EditHsnCode, UpdateSourceTrigger=PropertyChanged}" Padding="6,4" Margin="0,0,0,6" KeyDown="TextBox_KeyDown" />
+            <!-- Phase BI Plus v20: helper text + placeholder on the stock fields.
+                 The user kept reporting "save purchase not working" because they
+                 didn't realise they had to TYPE a stock quantity. The default
+                 0s look like the form is filled, so they click Save Purchase
+                 and nothing happens (or a MessageBox flashes briefly). Now:
+                 (1) Each stock box shows a placeholder "e.g. 4500"
+                 (2) The A-Grade row has a REQUIRED marker
+                 (3) UpdateSourceTrigger=PropertyChanged so values commit
+                 on every keystroke (not LostFocus — which can lose the value
+                 if the user clicks Save Purchase without first tabbing out). -->
+            <TextBlock Text="A-Grade Stock / Cost / Sale / MRP  *  (Stock is REQUIRED)"
+                       Style="{StaticResource Caption}" FontWeight="Bold" Foreground="#B91C1C" Margin="0,8,0,4" />
+            <Grid Margin="0,0,0,6">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="4" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="4" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="4" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <TextBox Grid.Column="0" Text="{Binding EditStockA, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" Padding="6,4" KeyDown="TextBox_KeyDown"
+                         x:Name="StockABox" Tag="e.g. 4500" FontWeight="SemiBold"
+                         ToolTip="Type the QUANTITY you received (e.g. 4500). This is REQUIRED to save a purchase." />
+                <TextBox Grid.Column="2" Text="{Binding EditCostA, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" Padding="6,4" KeyDown="TextBox_KeyDown"
+                         Tag="cost / unit" ToolTip="Purchase cost per unit in PKR (e.g. 250). Optional but recommended for true-cost." />
+                <TextBox Grid.Column="4" Text="{Binding EditSaleA, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" Padding="6,4" KeyDown="TextBox_KeyDown"
+                         Tag="sale price" ToolTip="Sale price per unit in PKR. Optional." />
+                <TextBox Grid.Column="6" Text="{Binding EditMrpA, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" Padding="6,4" KeyDown="TextBox_KeyDown"
+                         Tag="MRP" ToolTip="Maximum retail price (printed on the box). Optional." />
+            </Grid>
+            <TextBlock Text="B-Grade Stock / Cost / Sale / MRP  (optional — fill only if you also received B-grade)"
+                       Style="{StaticResource Caption}" FontWeight="Bold" Margin="0,8,0,4" />
+            <Grid Margin="0,0,0,6">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="4" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="4" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="4" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <TextBox Grid.Column="0" Text="{Binding EditStockB, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" Padding="6,4" KeyDown="TextBox_KeyDown"
+                         Tag="B stock" ToolTip="B-grade quantity (if you received a second-grade batch)." />
+                <TextBox Grid.Column="2" Text="{Binding EditCostB, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" Padding="6,4" KeyDown="TextBox_KeyDown"
+                         Tag="B cost" />
+                <TextBox Grid.Column="4" Text="{Binding EditSaleB, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" Padding="6,4" KeyDown="TextBox_KeyDown"
+                         Tag="B sale" />
+                <TextBox Grid.Column="6" Text="{Binding EditMrpB, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" Padding="6,4" KeyDown="TextBox_KeyDown"
+                         Tag="B MRP" />
+            </Grid>
+            <TextBlock Text="Reorder Level" Style="{StaticResource Caption}" />
+            <TextBox Text="{Binding EditReorderLevel, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,12" Padding="6,4" KeyDown="TextBox_KeyDown" />
+            <Border Background="#F1F5F9" BorderBrush="#E2E8F0" BorderThickness="0,1,0,0" Padding="0,8,0,8" Margin="0,8,0,-12">
+                <StackPanel>
+                    <!-- Phase BI Plus v20 (save-purchase-bug-hunt): direct Click handler
+                         because the RelayCommand source generator did NOT generate
+                         the SaveCommand property — the binding was silently failing. -->
+                    <Button x:Name="SaveItemButton" Content="💾  Save Item (F5)" Style="{StaticResource PrimaryButton}" Click="SaveItemButton_Click" HorizontalAlignment="Stretch" />
+                    <Button x:Name="DeleteItemButton" Content="Delete (with backup)" Click="DeleteItemButton_Click" HorizontalAlignment="Stretch" Margin="0,4,0,0" Background="#FEE2E2" />
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

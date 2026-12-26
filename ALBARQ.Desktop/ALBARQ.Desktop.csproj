@@ -1,0 +1,80 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>ALBARQ.Desktop</RootNamespace>
+    <AssemblyName>ALBARQ</AssemblyName>
+    <ApplicationIcon>Resources\albarq.ico</ApplicationIcon>
+    <StartupObject>ALBARQ.Desktop.App</StartupObject>
+    <!-- Phase I fix: removed PublishSingleFile/SelfContained from the csproj.
+         Adding them here broke DiagTest build (NETSDK1151: self-contained
+         executable can't be referenced by non-self-contained project).
+         The single-file .exe is now built via publish-time args:
+         dotnet publish -c Release -r win-x64 -p:PublishSingleFile=true -p:SelfContained=true
+         (See the publish-singlefile build step in the QA workflow.) -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+    <PackageReference Include="LiveChartsCore.SkiaSharpView.WPF" Version="2.0.0-rc2.3" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="7.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="7.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="7.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="7.0.0" />
+    <PackageReference Include="Serilog" Version="3.0.1" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.0" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="7.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ALBARQ.Core\ALBARQ.Core.csproj" />
+    <ProjectReference Include="..\ALBARQ.Data\ALBARQ.Data.csproj" />
+    <ProjectReference Include="..\ALBARQ.Services\ALBARQ.Services.csproj" />
+    <ProjectReference Include="..\ALBARQ.Reports\ALBARQ.Reports.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\albarq.ico" Condition="Exists('Resources\albarq.ico')" />
+    <Resource Include="Resources\albarq-logo.png" Condition="Exists('Resources\albarq-logo.png')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Localization: Strings.json is copied to output for runtime language switching -->
+    <None Include="Resources\Strings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Copy migration SQL files to output for DbContext.RunMigrations() to find them -->
+    <None Include="..\ALBARQ.Data\Migrations\*.sql" LinkBase="Migrations">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Migrations\%(Filename)%(Extension)</Link>
+    </None>
+  </ItemGroup>
+
+  <!-- Step 2 (Phase Q): offline ONNX models. Copy whatever's in
+       ./ALBARQ.Services/Onnx/ (excluding the .cs source files) into
+       ./Models/ next to the .exe. If the operator hasn't dropped in
+       weights yet, OnnxStartupValidator logs the missing files at
+       runtime — the build itself still succeeds. -->
+  <ItemGroup>
+    <None Include="..\ALBARQ.Services\Onnx\Models-README.md" Link="Models\README.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\ALBARQ.Services\Onnx\*.json" Link="Models\%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\ALBARQ.Services\Onnx\*.txt" Link="Models\%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\ALBARQ.Services\Onnx\*.onnx" Link="Models\%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

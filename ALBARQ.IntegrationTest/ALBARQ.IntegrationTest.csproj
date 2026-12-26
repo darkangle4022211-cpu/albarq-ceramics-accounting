@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>ALBARQ.IntegrationTest</RootNamespace>
+    <AssemblyName>ALBARQ.IntegrationTest</AssemblyName>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ALBARQ.Core\ALBARQ.Core.csproj" />
+    <ProjectReference Include="..\ALBARQ.Data\ALBARQ.Data.csproj" />
+    <ProjectReference Include="..\ALBARQ.Services\ALBARQ.Services.csproj" />
+    <ProjectReference Include="..\ALBARQ.Reports\ALBARQ.Reports.csproj" />
+    <ProjectReference Include="..\ALBARQ.Desktop\ALBARQ.Desktop.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="7.0.0" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,134 @@
+﻿<UserControl x:Class="ALBARQ.Desktop.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:conv="clr-namespace:ALBARQ.Desktop.Converters"
+             xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.WPF;assembly=LiveChartsCore.SkiaSharpView.WPF"
+             Background="{StaticResource PageBgBrush}">
+
+    <UserControl.Resources>
+        <conv:KhataStatusToColorConverter x:Key="StatusColor" />
+    </UserControl.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="24">
+            <TextBlock Text="Dashboard (ڈیش بورڈ)" Style="{StaticResource H1}" Margin="0,0,0,4" />
+            <TextBlock Text="Aaj ka Hisaab-Kitab — Today's Snapshot" Style="{StaticResource Caption}" Margin="0,0,0,16" />
+
+            <Button Content="🔄 Refresh" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Right" Margin="0,-40,0,12"
+                    Command="{Binding RefreshCommand}" />
+
+            <!-- 4 metric cards -->
+            <Grid Margin="0,0,0,16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Border Style="{StaticResource Card}" Grid.Column="0" Margin="0,0,8,0" BorderThickness="3,1,1,1" BorderBrush="{StaticResource PrimaryRedBrush}">
+                    <StackPanel>
+                        <TextBlock Text="Today's Sales (Aaj ki Bikri)" Style="{StaticResource Caption}" />
+                        <TextBlock Text="{Binding Summary.TodaySales, Converter={StaticResource Currency}}" Foreground="{StaticResource PrimaryRedBrush}" Style="{StaticResource MetricNumber}" Margin="0,4,0,0" />
+                        <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,0">
+                            <Run Text="vs yesterday: " />
+                            <Run Text="{Binding Summary.YesterdaySales, Converter={StaticResource Currency}}" />
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <Border Style="{StaticResource Card}" Grid.Column="1" Margin="4,0" BorderThickness="3,1,1,1" BorderBrush="{StaticResource SecondaryBlueBrush}">
+                    <StackPanel>
+                        <TextBlock Text="Khata Receivable (Baqi Udhaar)" Style="{StaticResource Caption}" />
+                        <TextBlock Text="{Binding Summary.TotalKhataReceivable, Converter={StaticResource Currency}}" Foreground="{StaticResource SecondaryBlueBrush}" Style="{StaticResource MetricNumber}" Margin="0,4,0,0" />
+                        <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,0">
+                            <Run Text="Overdue: " Foreground="{StaticResource ErrorRedBrush}" />
+                            <Run Text="{Binding Summary.OverdueAmount, Converter={StaticResource Currency}}" Foreground="{StaticResource ErrorRedBrush}" />
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <Border Style="{StaticResource Card}" Grid.Column="2" Margin="4,0" BorderThickness="3,1,1,1" BorderBrush="{StaticResource EmeraldBrush}">
+                    <StackPanel>
+                        <TextBlock Text="Cash in Hand (Naqad)" Style="{StaticResource Caption}" />
+                        <TextBlock Text="{Binding Summary.CashInHand, Converter={StaticResource Currency}}" Foreground="{StaticResource EmeraldBrush}" Style="{StaticResource MetricNumber}" Margin="0,4,0,0" />
+                    </StackPanel>
+                </Border>
+
+                <Border Style="{StaticResource Card}" Grid.Column="3" Margin="8,0,0,0" BorderThickness="3,1,1,1" BorderBrush="{StaticResource AmberBrush}">
+                    <StackPanel>
+                        <TextBlock Text="Low Stock Items (Kam Stock)" Style="{StaticResource Caption}" />
+                        <TextBlock Text="{Binding Summary.LowStockItemCount}" Foreground="{StaticResource AmberBrush}" Style="{StaticResource MetricNumber}" Margin="0,4,0,0" />
+                        <TextBlock Text="items" Style="{StaticResource Caption}" Margin="0,4,0,0" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- Quick action buttons — wired to MainWindow navigation.
+                 Phase BI Plus v13: removed "+ New Purchase" button (client request).
+                 Purchase workflow is accessible via sidebar "Receive Stock (Purchase)"
+                 (position #3 per Phase BI Plus v12). Dashboard now shows just
+                 New Sale + Payment Received. -->
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,16">
+                <Button Content="+ New Sale (نئی فروخت)" Style="{StaticResource PrimaryButton}" Margin="0,0,8,0"
+                        Click="QuickAction_Click" Tag="newsale" />
+                <Button Content="+ Payment Received" Style="{StaticResource EmeraldButton}" Margin="0,0,8,0"
+                        Click="QuickAction_Click" Tag="khata"
+                        ToolTip="Open Khata to record a customer payment" />
+            </StackPanel>
+
+            <!-- Bottom: Top customers (Phase BA: Expense breakdown column removed) -->
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Top Customers by Balance" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                    <lvc:CartesianChart
+                        Series="{Binding CustomersSeries}"
+                        XAxes="{Binding lvc:AxisBuilder.New().WithLabels(CustomersXAxisLabels).Build()}"
+                        MinHeight="240"
+                        LegendPosition="Hidden"
+                        ZoomMode="X" />
+                    <DataGrid ItemsSource="{Binding TopCustomers}" MaxHeight="160" Margin="0,8,0,0">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Customer" Binding="{Binding CustomerName}" Width="*" />
+                            <DataGridTextColumn Header="Balance" Binding="{Binding Balance, Converter={StaticResource Currency}}" Width="120" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </StackPanel>
+            </Border>
+
+            <!-- Sales trend line chart (30 days) -->
+            <Border Style="{StaticResource Card}" Margin="0,16,0,0">
+                <StackPanel>
+                    <TextBlock Text="30-Day Sales Trend (Bikri ka Graph)" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                    <lvc:CartesianChart
+                        Series="{Binding SalesSeries}"
+                        XAxes="{Binding lvc:AxisBuilder.New().WithLabels(SalesXAxisLabels).Build()}"
+                        MinHeight="220"
+                        LegendPosition="Top" />
+                </StackPanel>
+            </Border>
+
+            <TextBlock Text="{Binding ChartStatus}" Style="{StaticResource Caption}" Margin="0,8,0,0" Foreground="{StaticResource TextMutedBrush}" />
+
+            <!-- Today's secondary metrics (Phase BA: Expenses card removed) -->
+            <Grid Margin="0,16,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Border Style="{StaticResource Card}" Grid.Column="0" Margin="0,0,8,0">
+                    <StackPanel>
+                        <TextBlock Text="Today: Purchases" Style="{StaticResource Caption}" />
+                        <TextBlock Text="{Binding Summary.TodayPurchases, Converter={StaticResource Currency}}" Style="{StaticResource MetricNumber}" />
+                    </StackPanel>
+                </Border>
+                <Border Style="{StaticResource Card}" Grid.Column="1" Margin="8,0,0,0">
+                    <StackPanel>
+                        <TextBlock Text="Today: Profit (snapshotted)" Style="{StaticResource Caption}" />
+                        <TextBlock Text="{Binding Summary.TodayProfit, Converter={StaticResource Currency}}" Foreground="{StaticResource EmeraldBrush}" Style="{StaticResource MetricNumber}" />
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

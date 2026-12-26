@@ -1,0 +1,3 @@
+Legacy plain-text DB preserved at: D:\albarq ciramics accounting software\.opencode\tmp\albarq_legacy_fe072f46494e4a60beb1f27b97b512f9.db.legacy-plain-20260614162133
+The active database is now AES-256 encrypted (SQLCipher).
+If you need to recover data from the plain version, use the SQLCipher CLI with the same passphrase to open the .legacy-plain-* file.

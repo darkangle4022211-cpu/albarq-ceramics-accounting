@@ -1,0 +1,178 @@
+﻿<UserControl x:Class="ALBARQ.Desktop.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource PageBgBrush}">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="24" MaxWidth="700" HorizontalAlignment="Left">
+            <TextBlock Text="Settings (ترتیب — Tarteeb)" Style="{StaticResource H1}" Margin="0,0,0,16" />
+
+        <Border Style="{StaticResource Card}" Margin="0,0,0,12">
+            <StackPanel>
+                <TextBlock Text="Business Profile" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                <TextBlock Text="Business Name" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BusinessName, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="Address" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BusinessAddress, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="Phone" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BusinessPhone, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="NTN" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BusinessNTN, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <!-- Phase AV: GST-style invoice header fields. NTN stays for Pakistan;
+                     GSTIN + State mirror the myBillBook-style invoice template. -->
+                <TextBlock Text="GSTIN (15-char, optional)" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BusinessGSTIN, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="Business State (printed on invoice header)" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BusinessState, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="Currency symbol (Rs., $, €, د.إ…)" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding CurrencySymbol, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="Language (en or ur)" Style="{StaticResource Caption}" />
+                <!-- SelectedValue + SelectedValuePath="Tag" — the only correct way to bind
+                     a ComboBoxItem-backed list to a primitive (string/int/bool) property.
+                     SelectedItem is the ComboBoxItem object reference, which can never equal
+                     a string "en" — that bug silently broke language persistence. -->
+                <ComboBox SelectedValue="{Binding Language, UpdateSourceTrigger=PropertyChanged}" SelectedValuePath="Tag" Margin="0,4,0,8">
+                    <ComboBoxItem Content="English (en)" Tag="en"/>
+                    <ComboBoxItem Content="Roman Urdu (ur)" Tag="ur"/>
+                </ComboBox>
+                <TextBlock Text="Default business unit" Style="{StaticResource Caption}" />
+                <!-- Phase B4 cleanup: "Combined" was a v1.0 meta-row meaning "applies to both".
+                     Phase B1 removed the Combined business, so this dropdown now offers
+                     only the two real businesses. The launcher picks the same value at
+                     first launch; Settings updates it via Switch Business in the sidebar.
+                     SelectedValuePath=Tag so the binding writes "1" or "2" (string) into
+                     DefaultBusinessUnitId — int conversion happens at the binding boundary. -->
+                <ComboBox SelectedValue="{Binding DefaultBusinessUnitId, UpdateSourceTrigger=PropertyChanged, ConverterCulture=en-US}" SelectedValuePath="Tag" Margin="0,4,0,8">
+                    <ComboBoxItem Content="Ceramics (سرامکس)" Tag="1"/>
+                    <ComboBoxItem Content="Water Tanks (پانی کے ٹینک)" Tag="2"/>
+                </ComboBox>
+            </StackPanel>
+        </Border>
+
+        <Border Style="{StaticResource Card}" Margin="0,0,0,12">
+            <StackPanel>
+                <TextBlock Text="Khata Rules (Q11)" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                <TextBlock Text="Overdue threshold (days):" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding OverdueDaysThreshold, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+            </StackPanel>
+        </Border>
+
+        <Border Style="{StaticResource Card}" Margin="0,0,0,12" BorderThickness="3,1,1,1" BorderBrush="{StaticResource AmberBrush}">
+            <StackPanel>
+                <TextBlock Text="FBR Mode" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                <CheckBox Content="Enable FBR-compliant invoices" IsChecked="{Binding FbrMode}" />
+                <TextBlock Text="Default Tax Rate %" Style="{StaticResource Caption}" Margin="0,8,0,0" />
+                <TextBox Text="{Binding DefaultTaxRate, StringFormat=N2, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="Seller NTN (FBR header)" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding SellerNtn, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="Seller STRN (FBR header)" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding SellerStrn, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+            </StackPanel>
+        </Border>
+
+        <!-- Phase AV: Bank Details block (printed at bottom of every GST invoice). -->
+        <Border Style="{StaticResource Card}" Margin="0,0,0,12" BorderThickness="3,1,1,1" BorderBrush="{StaticResource SecondaryBlueBrush}">
+            <StackPanel>
+                <TextBlock Text="Bank Details (printed on invoice footer)" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                <TextBlock Text="Account Name" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BankAccountName, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="Account Number" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BankAccountNumber, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+                <TextBlock Text="IFSC Code (or Bank Branch identifier)" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding BankIfscCode, UpdateSourceTrigger=PropertyChanged}" Margin="0,4,0,8" />
+            </StackPanel>
+        </Border>
+
+        <!-- Phase AW+: Owner's Capital — equity line on the formal vertical Balance Sheet.
+             One-time setup. Owner can change later to reflect corrections. -->
+        <Border Style="{StaticResource Card}" Margin="0,0,0,12" BorderThickness="3,1,1,1" BorderBrush="{StaticResource AmberBrush}">
+            <StackPanel>
+                <TextBlock Text="Owner's Capital (Balance Sheet equity)" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                <TextBlock Style="{StaticResource Caption}" Margin="0,0,0,4" TextWrapping="Wrap">
+                    Used as the "Owner's Capital" / "Common Stock" line on the formal Balance Sheet PDF (Assets = Equity + Liabilities).
+                    Set this once at first launch — represents the cash the owner invested to start the business.
+                </TextBlock>
+                <TextBlock Text="Opening Capital (Rs.)" Style="{StaticResource Caption}" />
+                <TextBox Text="{Binding OpeningCapital, UpdateSourceTrigger=LostFocus, StringFormat=N2}" Margin="0,4,0,8" />
+            </StackPanel>
+        </Border>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,12" BorderThickness="3,1,1,1" BorderBrush="{StaticResource SecondaryBlueBrush}">
+                <StackPanel>
+                    <TextBlock Text="AI Configuration" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                    <CheckBox Content="Enable AI features (opt-in per session)" IsChecked="{Binding AiEnabled}" />
+                    <TextBlock Text="AI Provider" Style="{StaticResource Caption}" Margin="0,8,0,0" />
+                    <ComboBox SelectedValue="{Binding AiProviderMode, UpdateSourceTrigger=PropertyChanged}" SelectedValuePath="Tag" HorizontalAlignment="Stretch">
+                        <ComboBoxItem Content="Auto (cloud first, local fallback)" Tag="auto" />
+                        <ComboBoxItem Content="Local only (offline ONNX — no cloud calls)" Tag="local" />
+                        <ComboBoxItem Content="Cloud only (Groq — fail if no key)" Tag="groq" />
+                    </ComboBox>
+                    <TextBlock Text="Groq API Key" Style="{StaticResource Caption}" Margin="0,8,0,0" />
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox Grid.Column="0" Text="{Binding GroqApiKey, UpdateSourceTrigger=PropertyChanged}" />
+                        <Button Grid.Column="1" Content="Test Connection" Margin="6,0,0,0" Padding="10,4"
+                                Style="{StaticResource SecondaryButton}"
+                                Command="{Binding TestGroqCommand}"
+                                ToolTip="Send a tiny test request to Groq to verify the API key + internet + TLS work. Result appears in the status bar." />
+                    </Grid>
+                    <TextBlock Text="Custom Instructions (Phase BC)" Style="{StaticResource Caption}" Margin="0,12,0,0" />
+                    <TextBox Text="{Binding AiCustomInstructions, UpdateSourceTrigger=PropertyChanged}"
+                             AcceptsReturn="True" TextWrapping="Wrap" MinHeight="80" MaxHeight="160"
+                             VerticalScrollBarVisibility="Auto"
+                             ToolTip="Free-form text. Injected into the AI's system prompt on every chat. Use this to tell the AI how you want it to behave: language, currency format, shop name, common phrasing, etc." />
+                    <Grid Margin="0,12,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Style="{StaticResource Caption}" Foreground="#64748B" TextWrapping="Wrap"
+                                   Text="Tip: pick 'Local only' to skip Groq entirely. Requires PaddleOCR + Qwen ONNX weights in ./Models/. Click the button to download them with one click." />
+                        <Button Grid.Column="1" Content="📥 Local Model Manager" Padding="10,4" Margin="12,0,0,0"
+                                Style="{StaticResource PrimaryButton}"
+                                Click="OpenLocalModelManager_Click"
+                                ToolTip="Download the on-device Qwen2.5-0.5B model + PaddleOCR weights" />
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}" Margin="0,0,0,12">
+                <StackPanel>
+                    <TextBlock Text="Backup" Style="{StaticResource H2}" Margin="0,0,0,8" />
+                    <TextBlock Text="Backup Folder" Style="{StaticResource Caption}" />
+                    <TextBox Text="{Binding BackupFolder, UpdateSourceTrigger=PropertyChanged}" />
+                    <TextBlock Text="USB Drive Label" Style="{StaticResource Caption}" Margin="0,8,0,0" />
+                    <TextBox Text="{Binding UsbLabel, UpdateSourceTrigger=PropertyChanged}" />
+                    <TextBlock Text="Auto-backup time" Style="{StaticResource Caption}" Margin="0,8,0,0" />
+                    <TextBox Text="{Binding AutoBackupTime, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+            </Border>
+
+            <Grid Margin="0,8,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <!-- Status footer: shows the last validation message or save confirmation.
+                     On save it shows "✅ Saved at HH:mm:ss"; on validation failure it shows
+                     the specific ⚠ reason. The "Last saved" pill on the right is purely
+                     informational — it confirms the last successful write time. -->
+                <TextBlock Grid.Column="0" Text="{Binding StatusMessage}" Style="{StaticResource Caption}"
+                           VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                <Border Grid.Column="1" Background="#DCFCE7" CornerRadius="4" Padding="8,4"
+                        Visibility="{Binding LastSavedAt, Converter={StaticResource NullToVisibilityConverter}}">
+                    <TextBlock Style="{StaticResource Caption}" Foreground="#166534">
+                        <Run Text="✓ Last saved " /><Run Text="{Binding LastSavedAt, StringFormat=HH:mm:ss}" />
+                    </TextBlock>
+                </Border>
+            </Grid>
+            <Button Content="{Binding IsSaving, Converter={StaticResource SaveButtonContentConverter}}"
+                    IsEnabled="{Binding IsSaving, Converter={StaticResource InverseBoolConverter}}"
+                    Style="{StaticResource PrimaryButton}"
+                    Command="{Binding SaveCommand}"
+                    Margin="0,12,0,0" />
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

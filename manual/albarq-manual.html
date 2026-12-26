@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>AL-BARQ Desktop — مکمل صارف گائیڈ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 18mm 16mm 22mm 16mm; }
+@page :first { margin: 0; }
+* { box-sizing: border-box; }
+html, body {
+  font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+  font-size: 11pt; line-height: 1.9; color: #1F2937;
+  direction: rtl; text-align: right; margin: 0; padding: 0; background: white;
+}
+.ltr, code, kbd, .latin, .num { direction: ltr; unicode-bidi: embed; }
+code, kbd { font-family: 'Consolas', 'Courier New', monospace; background: #F3F4F6; border: 1px solid #E5E7EB; border-radius: 4px; padding: 1px 6px; font-size: 0.9em; color: #B91C1C; }
+.cover { width: 210mm; height: 297mm; margin: 0; padding: 0; page-break-after: always; position: relative; background: linear-gradient(155deg, #0F766E 0%, #134E4A 60%, #0C4A6E 100%); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
+.cover::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 80% 20%, rgba(255,255,255,0.10), transparent 40%), radial-gradient(circle at 20% 80%, rgba(255,255,255,0.08), transparent 40%); pointer-events: none; }
+.cover-decor { position: absolute; font-size: 200pt; opacity: 0.06; top: 50%; left: 50%; transform: translate(-50%, -50%); pointer-events: none; }
+.cover-inner { position: relative; z-index: 2; padding: 0 30mm; }
+.cover-badge { display: inline-block; background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.35); padding: 6pt 20pt; border-radius: 30pt; font-size: 11pt; margin-bottom: 30pt; letter-spacing: 1px; }
+.cover-title { font-size: 56pt; font-weight: 700; line-height: 1.3; margin: 0 0 14pt 0; text-shadow: 0 4px 20px rgba(0,0,0,0.3); }
+.cover-title-en { font-family: 'Inter', sans-serif; direction: ltr; display: block; font-size: 18pt; font-weight: 500; letter-spacing: 3px; margin-bottom: 8pt; opacity: 0.85; }
+.cover-subtitle { font-size: 22pt; font-weight: 400; margin: 18pt 0; opacity: 0.95; }
+.cover-tagline { font-size: 13pt; opacity: 0.85; margin-top: 30pt; line-height: 2; }
+.cover-meta { position: absolute; bottom: 25mm; left: 0; right: 0; text-align: center; font-size: 10pt; opacity: 0.75; z-index: 2; }
+.cover-meta strong { display: block; font-size: 12pt; margin-bottom: 4pt; }
+h1.chapter { font-size: 26pt; color: #0F766E; margin: 0 0 18pt 0; padding: 14pt 0 10pt 0; border-bottom: 3px solid #0F766E; page-break-before: always; page-break-after: avoid; font-weight: 700; }
+h1.chapter.no-break { page-break-before: auto; }
+h1.chapter .num { display: inline-block; background: #0F766E; color: white; width: 38pt; height: 38pt; line-height: 38pt; text-align: center; border-radius: 8pt; margin-left: 10pt; font-family: 'Inter', sans-serif; font-size: 16pt; font-weight: 600; vertical-align: middle; }
+h2 { font-size: 18pt; color: #134E4A; margin: 22pt 0 10pt 0; padding-bottom: 6pt; border-bottom: 1px solid #D1D5DB; page-break-after: avoid; font-weight: 700; }
+h3 { font-size: 14pt; color: #0F766E; margin: 18pt 0 8pt 0; page-break-after: avoid; font-weight: 700; }
+h4 { font-size: 12pt; color: #374151; margin: 12pt 0 6pt 0; font-weight: 700; }
+p { margin: 0 0 10pt 0; text-align: justify; }
+ul, ol { margin: 8pt 0 14pt 0; padding-right: 24pt; padding-left: 0; }
+li { margin-bottom: 6pt; line-height: 1.85; }
+ul li::marker { color: #0F766E; font-weight: 700; }
+ol li::marker { color: #0F766E; font-weight: 700; }
+.lead { font-size: 12pt; color: #4B5563; background: #F0FDFA; border-right: 4px solid #0F766E; padding: 12pt 16pt; margin: 12pt 0 18pt 0; border-radius: 0 6pt 6pt 0; line-height: 2; }
+.tip { background: #FEF3C7; border-right: 4px solid #F59E0B; padding: 10pt 14pt; margin: 12pt 0; border-radius: 0 6pt 6pt 0; font-size: 10.5pt; }
+.tip::before { content: "💡  "; }
+.tip strong { color: #92400E; }
+.warn { background: #FEE2E2; border-right: 4px solid #DC2626; padding: 10pt 14pt; margin: 12pt 0; border-radius: 0 6pt 6pt 0; font-size: 10.5pt; }
+.warn::before { content: "⚠  "; }
+.warn strong { color: #991B1B; }
+.note { background: #DBEAFE; border-right: 4px solid #2563EB; padding: 10pt 14pt; margin: 12pt 0; border-radius: 0 6pt 6pt 0; font-size: 10.5pt; }
+.note::before { content: "📌  "; }
+.note strong { color: #1E40AF; }
+.ok { background: #D1FAE5; border-right: 4px solid #059669; padding: 10pt 14pt; margin: 12pt 0; border-radius: 0 6pt 6pt 0; font-size: 10.5pt; }
+.ok::before { content: "✓  "; }
+.ok strong { color: #065F46; }
+.steps { counter-reset: step; list-style: none; padding-right: 0; margin: 12pt 0 18pt 0; }
+.steps > li { counter-increment: step; position: relative; padding-right: 40pt; margin-bottom: 14pt; line-height: 1.95; }
+.steps > li::before { content: counter(step); position: absolute; right: 0; top: 2pt; width: 28pt; height: 28pt; background: #0F766E; color: white; border-radius: 50%; text-align: center; line-height: 28pt; font-family: 'Inter', sans-serif; font-size: 12pt; font-weight: 600; }
+table { width: 100%; border-collapse: collapse; margin: 12pt 0 18pt 0; font-size: 10.5pt; page-break-inside: avoid; }
+th { background: #0F766E; color: white; padding: 8pt 10pt; text-align: right; font-weight: 600; border: 1px solid #0F766E; }
+td { padding: 7pt 10pt; border: 1px solid #E5E7EB; text-align: right; vertical-align: top; }
+tr:nth-child(even) td { background: #F9FAFB; }
+.kbd-path { display: inline-block; background: #1F2937; color: #FBBF24; font-family: 'Consolas', monospace; direction: ltr; unicode-bidi: embed; padding: 2pt 8pt; border-radius: 4pt; font-size: 9.5pt; font-weight: 500; }
+.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin: 14pt 0 18pt 0; }
+.feature { background: #F9FAFB; border: 1px solid #E5E7EB; border-right: 4px solid #0F766E; padding: 10pt 12pt; border-radius: 0 6pt 6pt 0; }
+.feature .ico { font-size: 18pt; margin-left: 6pt; vertical-align: middle; }
+.feature h4 { margin: 0 0 4pt 0; font-size: 12pt; color: #0F766E; display: inline-block; vertical-align: middle; }
+.feature p { font-size: 9.5pt; margin: 4pt 0 0 0; color: #4B5563; line-height: 1.7; }
+.screenshot-placeholder { display: block; background: linear-gradient(135deg, #F3F4F6 0%, #E5E7EB 100%); border: 2px dashed #9CA3AF; border-radius: 8pt; padding: 30pt 20pt; margin: 14pt auto; text-align: center; color: #6B7280; font-size: 11pt; }
+.screenshot-placeholder .ico { font-size: 36pt; display: block; margin-bottom: 8pt; color: #9CA3AF; }
+.toc { page-break-after: always; }
+.toc h1 { font-size: 28pt; color: #0F766E; margin: 0 0 20pt 0; padding-bottom: 10pt; border-bottom: 3px solid #0F766E; text-align: center; font-weight: 700; }
+.toc-list { list-style: none; padding: 0; margin: 0; }
+.toc-list li { display: flex; align-items: baseline; padding: 8pt 0; border-bottom: 1px dotted #D1D5DB; font-size: 11.5pt; }
+.toc-list .num { display: inline-block; width: 30pt; height: 30pt; line-height: 30pt; text-align: center; background: #0F766E; color: white; border-radius: 6pt; font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 600; margin-left: 10pt; flex-shrink: 0; }
+.toc-list .title { flex: 1; }
+.toc-list .pageref { font-family: 'Inter', sans-serif; font-size: 10pt; color: #6B7280; direction: ltr; unicode-bidi: embed; }
+.faq { margin: 10pt 0; }
+.faq-item { background: #F9FAFB; border-right: 4px solid #0F766E; border-radius: 0 6pt 6pt 0; padding: 10pt 14pt; margin-bottom: 10pt; page-break-inside: avoid; }
+.faq-q { font-weight: 700; color: #0F766E; font-size: 11.5pt; margin-bottom: 6pt; }
+.faq-q::before { content: "سوال:  "; color: #F59E0B; }
+.faq-a::before { content: "جواب:  "; color: #059669; font-weight: 700; margin-left: 4pt; }
+.faq-a { color: #374151; font-size: 10.5pt; line-height: 1.85; }
+strong { color: #0F766E; font-weight: 700; }
+em { color: #6B7280; }
+a { color: #0F766E; text-decoration: none; border-bottom: 1px dotted #0F766E; }
+</style>
+</head>
+<body>
+
+<!-- COVER PAGE -->
+<div class="cover">
+  <div class="cover-decor">📊</div>
+  <div class="cover-inner">
+    <span class="cover-badge">صارف گائیڈ ۱.۰</span>
+    <h1 class="cover-title">البارق ڈیسک ٹاپ</h1>
+    <span class="cover-title-en">AL-BARQ DESKTOP</span>
+    <p class="cover-subtitle">مکمل صارف گائیڈ</p>
+    <p class="cover-tagline">
+      سرامکس اور سینیٹری کی دوکان کے لیے بنایا گیا<br>
+      آف لائن، سنگل یوزر، اردو سپورٹ کے ساتھ
+    </p>
+  </div>
+  <div class="cover-meta">
+    <strong>Y-Coding</strong>
+    albarq.pk &nbsp;·&nbsp; v1.0.0 — Phase BI Plus v20 (Balance Fix)<br>
+    جولائی ۲۰۲۶
+  </div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <h1>فہرست</h1>
+  <ul class="toc-list">
+    <li><span class="num">۱</span><span class="title">تعارف — البارق ڈیسک ٹاپ کیا ہے؟</span><span class="pageref">صفحہ ۴</span></li>
+    <li><span class="num">۲</span><span class="title">سافٹ ویئر کی خصوصیات</span><span class="pageref">صفحہ ۵</span></li>
+    <li><span class="num">۳</span><span class="title">انسٹالیشن — پہلی بار سافٹ ویئر چلانا</span><span class="pageref">صفحہ ۶</span></li>
+    <li><span class="num">۴</span><span class="title">فرسٹ لانچ اور سیٹ اپ</span><span class="pageref">صفحہ ۷</span></li>
+    <li><span class="num">۵</span><span class="title">ترتیبات (سیٹنگز)</span><span class="pageref">صفحہ ۸</span></li>
+    <li><span class="num">۶</span><span class="title">ڈیش بورڈ</span><span class="pageref">صفحہ ۹</span></li>
+    <li><span class="num">۷</span><span class="title">کھاتہ (کسٹمر لسٹ)</span><span class="pageref">صفحہ ۱۰</span></li>
+    <li><span class="num">۸</span><span class="title">کسٹمر تفصیلات</span><span class="pageref">صفحہ ۱۲</span></li>
+    <li><span class="num">۹</span><span class="title">نئی بیچنے کا عمل (نئی بیچری)</span><span class="pageref">صفحہ ۱۴</span></li>
+    <li><span class="num">۱۰</span><span class="title">سیلز رجسٹر</span><span class="pageref">صفحہ ۱۶</span></li>
+    <li><span class="num">۱۱</span><span class="title">خریداری (نیا مال لانا)</span><span class="pageref">صفحہ ۱۷</span></li>
+    <li><span class="num">۱۲</span><span class="title">اسٹاک لسٹ</span><span class="pageref">صفحہ ۱۹</span></li>
+    <li><span class="num">۱۳</span><span class="title">OCR اسکینر</span><span class="pageref">صفحہ ۲۰</span></li>
+    <li><span class="num">۱۴</span><span class="title">AI مدد</span><span class="pageref">صفحہ ۲۱</span></li>
+    <li><span class="num">۱۵</span><span class="title">رپورٹس اور بیلنس شیٹ</span><span class="pageref">صفحہ ۲۲</span></li>
+    <li><span class="num">۱۶</span><span class="title">اخراجات، ٹرکس، ایکسسل امپورٹ</span><span class="pageref">صفحہ ۲۳</span></li>
+    <li><span class="num">۱۷</span><span class="title">بیک اپ اور بحال</span><span class="pageref">صفحہ ۲۴</span></li>
+    <li><span class="num">۱۸</span><span class="title">مسائل کا حل (ٹربل شوٹنگ)</span><span class="pageref">صفحہ ۲۵</span></li>
+    <li><span class="num">۱۹</span><span class="title">اکثر پوچھے گئے سوالات (ایف اے کیو)</span><span class="pageref">صفحہ ۲۶</span></li>
+  </ul>
+</div>
+
+<!-- 1. تعارف -->
+<div class="page">
+  <h1 class="chapter no-break"><span class="num">۱</span>تعارف — البارق ڈیسک ٹاپ کیا ہے؟</h1>
+
+  <p class="lead">
+    <strong>البارق ڈیسک ٹاپ</strong> ایک مکمل آف لائن کاروباری اکاؤنٹنگ سافٹ ویئر ہے جو خاص طور پر پاکستانی سرامکس اور سینیٹری کی دوکانوں کے لیے بنایا گیا ہے۔ یہ آپ کا <strong>کھاتہ</strong> (credit ledger)، <strong>اسٹاک</strong> (انوینٹری)، <strong>خریداری</strong>، <strong>بیچنے کا ریکارڈ</strong> اور <strong>روزانہ/ماہانہ حساب کتاب</strong> ایک ہی جگہ رکھتا ہے۔
+  </p>
+
+  <h2>یہ سافٹ ویئر کس کے لیے ہے؟</h2>
+  <p>یہ سافٹ ویئر ان دوکانداروں کے لیے بنایا گیا ہے جو:</p>
+  <ul>
+    <li>سیرامک ٹائلز، سینیٹری فکسچر، پلاسٹک کے سامان، گیزر، شاور سیٹ اور واٹر ٹینک بیچتے ہیں۔</li>
+    <li>گاہکوں کو <strong>ادھار (کھاتہ/کریڈٹ)</strong> پر سامان دیتے ہیں اور بعد میں رقم وصول کرتے ہیں۔</li>
+    <li>ہفتہ وار یا ماہانہ بنیاد پر <strong>لیجر (کھاتہ)</strong> کا ریکارڈ رکھنا چاہتے ہیں۔</li>
+    <li>ہر بیچنے اور خریدنے پر <strong>ٹریک ریکارڈ</strong> رکھنا چاہتے ہیں۔</li>
+    <li>روزانہ / ماہانہ <strong>منافع اور نقصان</strong> جاننا چاہتے ہیں۔</li>
+    <li>اپنے <strong>کاروبار کا مکمل حساب</strong> ایک ہی جگہ رکھنا چاہتے ہیں۔</li>
+  </ul>
+
+  <h2>اہم باتیں</h2>
+  <div class="tip">
+    <strong>آف لائن:</strong> یہ سافٹ ویئر انٹرنیٹ کے بغیر چلتا ہے۔ آپ کا ڈیٹا آپ کے کمپیوٹر پر محفوظ رہتا ہے۔ کوئی بھی چیز کلاؤڈ پر نہیں جاتی۔
+  </div>
+  <div class="tip">
+    <strong>سنگل یوزر:</strong> یہ سافٹ ویئر ایک وقت میں ایک ہی شخص چلا سکتا ہے۔ اگر آپ کے پاس دو دکانیں ہیں تو دونوں کا الگ الگ ریکارڈ رکھ سکتے ہیں۔
+  </div>
+  <div class="tip">
+    <strong>اردو سپورٹ:</strong> تمام بٹن اور مینو اردو میں بھی دکھائے جاتے ہیں۔ سائیڈ بار میں <strong>EN / اردو</strong> کا بٹن دبا کر زبان تبدیل کریں۔
+  </div>
+  <div class="warn">
+    <strong>صرف ایک کمپیوٹر:</strong> یہ سافٹ ویئر ایک ہی کمپیوٹر پر چلتا ہے۔ اگر آپ دوسرے کمپیوٹر پر لے جانا چاہیں تو <strong>بیک اپ</strong> بنائیں اور دوسرے کمپیوٹر پر <strong>بحال (Restore)</strong> کریں۔
+  </div>
+</div>
+
+<!-- 2. خصوصیات -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۲</span>سافٹ ویئر کی خصوصیات</h1>
+
+  <h2>اہم فیچرز</h2>
+  <div class="feature-grid">
+    <div class="feature"><span class="ico">📒</span><h4>کھاتہ (کسٹمر لیجر)</h4><p>ہر گاہک کا الگ الگ کھاتہ، خریداری، ادائیگی، بقایا</p></div>
+    <div class="feature"><span class="ico">📦</span><h4>اسٹاک مینجمنٹ</h4><p>A گریڈ اور B گریڈ اسٹاک الگ الگ، کم سامان کی خبر</p></div>
+    <div class="feature"><span class="ico">📥</span><h4>خریداری</h4><p>سپلائر سے مال خریدنا، ٹرک، بِلٹی نمبر، اخراجات</p></div>
+    <div class="feature"><span class="ico">💰</span><h4>نئی بیچنے کا عمل</h4><p>گاہک کو بل بنانا، ڈسکاؤنٹ، ٹیکس، PDF پرنٹ</p></div>
+    <div class="feature"><span class="ico">📷</span><h4>OCR بل اسکینر</h4><p>تصویر کھینچیں، سافٹ ویئر خود پڑھ لے گا</p></div>
+    <div class="feature"><span class="ico">🤖</span><h4>AI مدد</h4><p>مصنوعی ذہانت سے سوال پوچھیں، جواب لیں</p></div>
+    <div class="feature"><span class="ico">📈</span><h4>روزانہ/ماہانہ رپورٹس</h4><p>کتنا بکا، کتنا خریدا، کتنا کمایا</p></div>
+    <div class="feature"><span class="ico">📊</span><h4>بیلنس شیٹ</h4><p>کاروبار کی مکمل تصویر: اثاثے، واجبات، سرمایہ</p></div>
+    <div class="feature"><span class="ico">💾</span><h4>خودکار بیک اپ</h4><p>ہر روز کا ڈیٹا بیک اپ، غلطی سے محفوظ</p></div>
+    <div class="feature"><span class="ico">📥</span><h4>ایکسسل امپورٹ</h4><p>پرانے ایکسسل کا ڈیٹا سافٹ ویئر میں لائیں</p></div>
+    <div class="feature"><span class="ico">🌐</span><h4>دو لسانی</h4><p>انگریزی اور اردو دونوں میں دستیاب</p></div>
+    <div class="feature"><span class="ico">🗑</span><h4>کچرا دان</h4><p>حذف شدہ ریکارڈ ۳۰ دن تک محفوظ، بحالی ممکن</p></div>
+  </div>
+
+  <h2>سافٹ ویئر کے اندر کیا کیا رکھا جاتا ہے؟</h2>
+  <table>
+    <thead><tr><th>ڈیٹا کی قسم</th><th>مثال</th></tr></thead>
+    <tbody>
+      <tr><td>گاہک (Customer)</td><td>نام، فون نمبر، پتہ، دکان کا نام، NTN</td></tr>
+      <tr><td>سامان (Item)</td><td>سرامک ٹائل، واٹر ٹینک، شاور سیٹ — A/B گریڈ، قیمت</td></tr>
+      <tr><td>سپلائر (Supplier)</td><td>وہ لوگ جن سے آپ خریدتے ہیں</td></tr>
+      <tr><td>بیچنے کا بل (Sale)</td><td>گاہک کو بیچا، کیا بیچا، کتنے میں</td></tr>
+      <tr><td>خریداری (Purchase)</td><td>سپلائر سے خریدا، ٹرک نمبر، بِلٹی</td></tr>
+      <tr><td>ادائیگی (Payment)</td><td>گاہک سے رقم ملی، چیک، نقد</td></tr>
+      <tr><td>اخراجات (Expense)</td><td>دکان کا کرایہ، بجلی، مزدوری</td></tr>
+      <tr><td>ٹرک (Truck/Mazda)</td><td>گاڑی نمبر، ڈرائیور کا نام</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- 3. انسٹالیشن -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۳</span>انسٹالیشن — پہلی بار سافٹ ویئر چلانا</h1>
+
+  <h2>کمپیوٹر کی ضروریات</h2>
+  <table>
+    <tbody>
+      <tr><th>آپریٹنگ سسٹم</th><td>ونڈوز ۱۰ یا اس سے اوپر (۶۴ بٹ)</td></tr>
+      <tr><th>ریم (RAM)</th><td>کم از کم ۴ گیگا بائٹ (۸ گیگا بائٹ بہتر)</td></tr>
+      <tr><th>ڈسک کی جگہ</th><td>کم از کم ۲ گیگا بائٹ خالی</td></tr>
+      <tr><th>اسکرین</th><td>۱۳۶۶ x ۷۶۸ یا اس سے زیادہ</td></tr>
+      <tr><th>انٹرنیٹ</th><td>ضروری نہیں (صرف AI مدد اور OCR کے لیے)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>انسٹال کرنے کا طریقہ</h2>
+  <ol class="steps">
+    <li>Y-Coding سے موصولہ <span class="kbd-path">AL-BARQ-Setup-v1.0.0-PhaseBIplus20-BalanceFix.exe</span> فائل ڈیسک ٹاپ پر رکھیں۔</li>
+    <li>اس فائل پر <strong>دو بار کلک</strong> (double-click) کریں۔</li>
+    <li>ونڈوز کا ایڈمنسٹریٹر پرامپٹ آئے گا — <strong>Yes</strong> دبائیں۔</li>
+    <li>البارق کا انسٹال ویزارد کھلے گا۔ <strong>Next</strong> دبائیں۔</li>
+    <li>انسٹال کی جگہ سے متفق ہوں (<span class="kbd-path">C:\Program Files\AL-BARQ</span>) — <strong>Next</strong>۔</li>
+    <li><strong>"Create a desktop shortcut"</strong> چیک باکس آن رہنے دیں — <strong>Next</strong>۔</li>
+    <li><strong>Install</strong> دبائیں اور ۳۰ سیکنڈ انتظار کریں۔</li>
+    <li>انسٹال مکمل — <strong>Finish</strong> دبائیں۔</li>
+  </ol>
+
+  <div class="ok">
+    <strong>انسٹال مکمل!</strong> ڈیسک ٹاپ پر <strong>"AL-BARQ Desktop"</strong> آئیکن آ جائے گا۔ اسے دوبار کلک کر کے سافٹ ویئر کھولیں۔
+  </div>
+
+  <h2>اگر ونڈوز SmartScreen خبردار کرے</h2>
+  <p>پہلی بار انسٹال کرتے وقت ونڈوز ایک پیغام دکھا سکتا ہے:</p>
+  <div class="warn">
+    <strong>"Windows protected your PC"</strong> — یہ عام بات ہے۔ <strong>"More info"</strong> پر کلک کریں، پھر <strong>"Run anyway"</strong> دبائیں۔ ہمارا سافٹ ویئر مکمل محفوظ ہے۔
+  </div>
+</div>
+
+<!-- 4. First Launch -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۴</span>فرسٹ لانچ — ابتدائی سیٹ اپ</h1>
+
+  <p>پہلی بار سافٹ ویئر کھولیں گے تو ایک خوبصورت <strong>"Welcome"</strong> ونڈو آئے گی۔</p>
+
+  <div class="screenshot-placeholder">
+    <span class="ico">🪟</span>
+    [First Launch Window — Welcome to AL-BARQ Desktop]
+  </div>
+
+  <h2>آپ کے پاس دو اختیارات ہیں</h2>
+
+  <h3>آپشن الف: نمونہ ڈیٹا لوڈ کریں (تجربے کے لیے بہترین)</h3>
+  <p>اگر آپ پہلی بار استعمال کر رہے ہیں اور دیکھنا چاہتے ہیں کہ سافٹ ویئر کیسے کام کرتا ہے:</p>
+  <ol class="steps">
+    <li><strong>"Load Sample Data"</strong> کا بٹن دبائیں۔</li>
+    <li>۳ سے ۵ سیکنڈ انتظار کریں — ۵ گاہک، ۳ سپلائر، ۱۰ سامان، ۳ ٹرک شامل ہو جائیں گے۔</li>
+    <li><strong>"Get Started"</strong> دبائیں۔</li>
+  </ol>
+
+  <div class="tip">
+    <strong>نمونہ ڈیٹا محفوظ ہے۔</strong> آپ بعد میں کسی بھی ریکارڈ کو حذف کر سکتے ہیں۔ اصل ڈیٹا متاثر نہیں ہوگا۔
+  </div>
+
+  <h3>آپشن ب: خالی شروع کریں (اصل ڈیٹا کے لیے)</h3>
+  <p>اگر آپ اصل کاروباری ڈیٹا کے ساتھ شروع کرنا چاہتے ہیں:</p>
+  <ol class="steps">
+    <li><strong>"Skip — Start Empty"</strong> دبائیں۔</li>
+    <li>سافٹ ویئر خالی کھلے گا — آپ نیا گاہک، سامان وغیرہ خود شامل کریں گے۔</li>
+  </ol>
+
+  <h2>پہلی بار کھلنے پر سافٹ ویئر خود بخود</h2>
+  <ul>
+    <li>✅ ڈیٹا بیس بنائے گا (محفوظ، خفیہ کردہ)</li>
+    <li>✅ ڈیفالٹ کیٹیگریز شامل کرے گا (سرامکس، پلاسٹک، گیزر، وغیرہ)</li>
+    <li>✅ ترتیبات کے لیے رہنمائی دے گا</li>
+  </ul>
+
+  <h2>اب اگلا قدم: ترتیبات</h2>
+  <p>سائیڈ بار میں نیچے <strong>"⚙ ترتیبات (Settings)"</strong> پر کلک کریں اور اپنے کاروبار کی تفصیلات بھریں۔</p>
+</div>
+
+<!-- 5. Settings -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۵</span>ترتیبات (سیٹنگز) — کاروبار کی تفصیلات</h1>
+
+  <p>سائیڈ بار میں <strong>"⚙ ترتیبات"</strong> پر کلک کریں۔ یہاں آپ اپنے کاروبار کی تمام بنیادی معلومات بھریں گے۔</p>
+
+  <h2>کاروباری پروفائل (Business Profile)</h2>
+  <p>یہ تفصیلات ہر بِل اور PDF پر چھپی ہوں گی۔</p>
+
+  <table>
+    <thead><tr><th>فیلڈ</th><th>کیا لکھنا ہے</th><th>مثال</th></tr></thead>
+    <tbody>
+      <tr><td>کاروبار کا نام</td><td>آپ کی دکان / کمپنی کا نام</td><td>البارق سرامکس اینڈ سینیٹری</td></tr>
+      <tr><td>پتہ</td><td>مکمل پتہ</td><td>لیاقت آباد، کراچی</td></tr>
+      <tr><td>فون</td><td>دکان / آپ کا نمبر</td><td>0300-1234567</td></tr>
+      <tr><td>NTN</td><td>ٹیکس نمبر</td><td>1234567-8</td></tr>
+      <tr><td>STRN</td><td>سیلز ٹیکس نمبر</td><td>0323456789012</td></tr>
+    </tbody>
+  </table>
+
+  <div class="warn">
+    <strong>ضروری:</strong> یہ تفصیلات ایک بار درست لکھیں کیونکہ یہ ہر بِل پر چھپتی ہیں۔ غلطی ہو تو <strong>"Save"</strong> سے پہلے ٹھیک کریں۔
+  </div>
+
+  <h2>AI سیٹ اپ (اختیاری)</h2>
+  <p>AI مدد استعمال کرنے کے لیے:</p>
+  <ol class="steps">
+    <li>ایڈمن سے <strong>Groq API key</strong> حاصل کریں۔</li>
+    <li>ترتیبات میں <strong>"AI Configuration"</strong> سیکشن کھولیں۔</li>
+    <li>API key پیسٹ کریں۔</li>
+    <li><strong>"Test Connection"</strong> دبائیں — سبز ہو تو ٹھیک ہے۔</li>
+    <li><strong>Save</strong> دبائیں۔</li>
+  </ol>
+
+  <h2>بیک اپ سیٹنگز</h2>
+  <p>ڈیٹا کا بیک اپ کہاں رکھنا ہے:</p>
+  <ul>
+    <li>پہلے سے ڈیفالٹ <span class="kbd-path">D:\ALBARQ-Backups</span> پر سیٹ ہے۔</li>
+    <li>تبدیل کرنا ہو تو <strong>Browse</strong> دبائیں۔</li>
+    <li><strong>"Auto backup daily"</strong> آن رکھیں — ہر روز خود بیک اپ بنے گا۔</li>
+  </ul>
+
+  <h2>زبان تبدیل کرنا</h2>
+  <p>سائیڈ بار کے اوپر <strong>"🌐 EN / اردو"</strong> کا بٹن ہے۔ ایک کلک پر انگریزی سے اردو اور اردو سے انگریزی ہو جاتا ہے۔</p>
+
+  <h2>"میرا کاروبار" تبدیل کرنا</h2>
+  <p>اگر آپ کے پاس ایک سے زیادہ کاروبار ہیں (مثلاً سرامکس + واٹر ٹینک) تو سائیڈ بار کے اوپر <strong>"🔀 Switch Business"</strong> دبا کر تبدیل کریں۔</p>
+</div>
+
+<!-- 6. Dashboard -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۶</span>ڈیش بورڈ</h1>
+
+  <p>سافٹ ویئر کھلتے ہی آپ <strong>"🏠 ڈیش بورڈ"</strong> پر آتے ہیں۔ یہ آپ کے کاروبار کا خلاصہ ہے۔</p>
+
+  <div class="screenshot-placeholder">
+    <span class="ico">📊</span>
+    [Dashboard — Daily snapshot of business]
+  </div>
+
+  <h2>ڈیش بورڈ پر کیا دکھتا ہے؟</h2>
+
+  <h3>آج کی بیچنے کا خلاصہ</h3>
+  <ul>
+    <li><strong>آج کا ٹوٹل:</strong> آج کتنے روپے کا سامان بکا</li>
+    <li><strong>آج کے بل:</strong> آج کتنے بل بنے</li>
+    <li><strong>آج کی ادائیگی:</strong> آج کتنی رقم ملی</li>
+  </ul>
+
+  <h3>اس ہفتے کا خلاصہ</h3>
+  <ul>
+    <li>ہفتے کا ٹوٹل بیچنے</li>
+    <li>ہفتے کی خریداری</li>
+    <li>ہفتے کا تخمینی منافع</li>
+  </ul>
+
+  <h3>اسٹاک الرٹ</h3>
+  <div class="warn">
+    <strong>کم سامان:</strong> اگر کسی سامان کا اسٹاک <strong>Reorder Level</strong> سے نیچے چلا جائے تو یہاں سرخ نشانی آ جاتی ہے۔ فوراً خریداری کریں۔
+  </div>
+
+  <h3>بھاری بقایا (Top Debtors)</h3>
+  <p>وہ ۵ گاہک جن پر سب سے زیادہ بقایا ہے — آپ کو پتہ چلے کہ کس سے رقم لینی ہے۔</p>
+
+  <h3>آج کی سرگرمی</h3>
+  <p>دن بھر کی ہر بیچنے، خریداری، ادائیگی کی ٹائم لائن۔</p>
+</div>
+
+<!-- 7. Khata / Customer List -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۷</span>کھاتہ (کسٹمر لسٹ) — گاہکوں کی فہرست</h1>
+
+  <p>سائیڈ بار میں <strong>"📒 کھاتہ"</strong> پر کلک کریں۔ یہاں آپ کے سارے گاہک دکھائے جاتے ہیں۔</p>
+
+  <div class="screenshot-placeholder">
+    <span class="ico">📒</span>
+    [Khata List — All customers with status colors]
+  </div>
+
+  <h2>فہرست میں ہر گاہک کے ساتھ کیا دکھتا ہے؟</h2>
+  <table>
+    <thead><tr><th>کالم</th><th>معنی</th></tr></thead>
+    <tbody>
+      <tr><td>گاہک کا نام</td><td>دکاندار یا شخص کا نام</td></tr>
+      <tr><td>دکان</td><td>دکان کا نام (اگر الگ ہے)</td></tr>
+      <tr><td>بکا (Total Purchased)</td><td>زندگی بھر میں کتنا سامان خریدا</td></tr>
+      <tr><td>ادا کیا (Total Paid)</td><td>کتنی رقم دے دی</td></tr>
+      <tr><td>ایڈوانس (Advance)</td><td>آگے سے زیادہ دیا ہو تو وہ رقم</td></tr>
+      <tr><td>سامان (Items Bought)</td><td>کتنے پیس خریدے</td></tr>
+      <tr><td>بقایا (Balance Left)</td><td>ابھی کتنا پیسہ لینا باقی ہے</td></tr>
+      <tr><td>حالت (Status)</td><td>سبز = چک، نارنج = جلد، سرخ = زیادہ دن</td></tr>
+    </tbody>
+  </table>
+
+  <h2>حالت کے رنگ (Status Colors)</h2>
+  <ul>
+    <li><strong style="color:#059669">سبز (Paid):</strong> بقایا صفر یا گاہک نے زیادہ دے دیا</li>
+    <li><strong style="color:#2563EB">نیلا (Current):</strong> بقایا ہے لیکن وقت پر ادائیگی کرتا ہے</li>
+    <li><strong style="color:#F59E0B">نارنج (Overdue):</strong> ۳۰ دن سے زیادہ بقایا</li>
+    <li><strong style="color:#7C3AED">جامنی (Friday):</strong> ہفتہ وار بنیاد پر چک کرتا ہے</li>
+  </ul>
+
+  <h2>نیا گاہک شامل کرنا</h2>
+  <ol class="steps">
+    <li>اوپر <strong>"+ نیا گاہک"</strong> کا بٹن دبائیں۔</li>
+    <li>فارم میں لکھیں:
+      <ul>
+        <li><strong>نام</strong> (ضروری)</li>
+        <li>دکان کا نام (اختیاری)</li>
+        <li>فون نمبر</li>
+        <li>پتہ اور دکان کا پتہ</li>
+        <li>NTN (ٹیکس نمبر، اختیاری)</li>
+        <li>ادائیگی کا دن (Friday = ہفتہ، Monthly = مہینہ)</li>
+        <li>آغاز کا بقایا (اگر پہلے سے کچھ لینا ہو)</li>
+      </ul>
+    </li>
+    <li><strong>"محفوظ کریں"</strong> دبائیں۔</li>
+  </ol>
+
+  <h2>گاہک تلاش کرنا</h2>
+  <p>اوپر سرچ باکس میں نام، فون، یا دکان کا نام لکھیں — فوراً نتیجہ آ جائے گا۔</p>
+
+  <h2>گاہک کی تفصیل دیکھنا</h2>
+  <p>فہرست میں کسی بھی گاہک پر <strong>ایک کلک</strong> کریں — اس کا مکمل ریکارڈ (بقایا، لیجر، سامان) کھل جائے گا۔</p>
+</div>
+
+<!-- 8. Customer Detail -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۸</span>کسٹمر تفصیلات — ایک گاہک کا مکمل ریکارڈ</h1>
+
+  <p>گاہک کی لسٹ میں کسی نام پر کلک کریں — اس کی مکمل تفصیل کھلے گی۔</p>
+
+  <div class="screenshot-placeholder">
+    <span class="ico">👤</span>
+    [Customer Detail — Summary tiles + Ledger + Add Items to Debt]
+  </div>
+
+  <h2>اوپر خلاصہ (Summary Tiles)</h2>
+  <p>۵ رنگ برنگ ٹائلز میں گاہک کا پورا حساب:</p>
+  <table>
+    <thead><tr><th>ٹائل</th><th>معنی</th></tr></thead>
+    <tbody>
+      <tr><td><strong>کل خریدا (Total Purchased)</strong></td><td>زندگی بھر میں کتنا خریدا</td></tr>
+      <tr><td><strong>کل ادا (Total Paid)</strong></td><td>کتنا پیسہ دے چکا ہے</td></tr>
+      <tr><td><strong>ایڈوانس (Advance)</strong></td><td>آگے سے زیادہ دیا ہو تو وہ رقم</td></tr>
+      <tr><td><strong>سامان (Items Bought)</strong></td><td>کتنے پیس خریدے</td></tr>
+      <tr><td><strong>بقایا (Balance Left)</strong></td><td>ابھی کتنا لینا باقی ہے</td></tr>
+    </tbody>
+  </table>
+
+  <h2>اوپر بٹن — فوری عمل</h2>
+  <p>ہر گاہک کے صفحے پر دو بڑے بٹن ہیں:</p>
+  <ul>
+    <li><strong>💰 رقم وصول کریں (Receive Money):</strong> جب گاہک نقد یا چیک دے</li>
+    <li><strong>📦 قرض میں سامان شامل کریں (Add Items to Debt):</strong> جب گاہک نے بل کے بغیر سامان لیا ہو</li>
+  </ul>
+
+  <h3>💰 رقم وصول کرنا</h3>
+  <ol class="steps">
+    <li><strong>"💰 رقم وصول کریں"</strong> دبائیں۔</li>
+    <li>سکرین نیچے سکرول ہو کر <strong>"ادائیگی"</strong> والے کارڈ پر جائے گی۔</li>
+    <li>رقم لکھیں۔</li>
+    <li>ادائیگی کا طریقہ چنیں (نقد، بینک، چیک)۔</li>
+    <li>چیک ہو تو <strong>چیک نمبر اور تاریخ</strong> بھی لکھیں۔</li>
+    <li><strong>"Receive"</strong> دبائیں — بھاری سبز بٹن۔</li>
+  </ol>
+  <div class="ok">
+    <strong>رسید نمبر خود بنے گا</strong> (مثلاً R-000042) اور بقایا فوراً کم ہو جائے گا۔
+  </div>
+
+  <h3>📦 قرض میں سامان شامل کرنا</h3>
+  <p>یہ تب استعمال کریں جب گاہک نے بل بنا کر نہیں لیا بلکہ ہاتھ سے سامان اٹھا لیا۔ مثلاً ٹوٹا ہوا سامان واپس کیا، یا بغير بل کے اضافی سامان لے لیا۔</p>
+  <ol class="steps">
+    <li><strong>"📦 قرض میں سامان شامل کریں"</strong> دبائیں۔</li>
+    <li>سکرین نیچے جائے گی۔ فارم میں لکھیں:
+      <ul>
+        <li><strong>سامان کا نام</strong> (مثلاً "کموڈ" یا "ٹائل")</li>
+        <li><strong>گریڈ</strong> (A یا B)</li>
+        <li><strong>تعداد</strong></li>
+        <li><strong>ریٹ</strong> (فی عدد)</li>
+        <li>لائن ٹوٹل خود ہو جائے گا</li>
+      </ul>
+    </li>
+    <li><strong>"+ Add Item"</strong> دبائیں — ہلکا نیلا بٹن۔</li>
+  </ol>
+
+  <div class="tip">
+    <strong>یہ بل نہیں ہے۔</strong> یہ صرف گاہک کا قرض بڑھاتا ہے۔ سیلز رجسٹر یا GST رپورٹ میں نظر نہیں آئے گا۔ صرف اس گاہک کے بقایا میں شامل ہوگا۔
+  </div>
+
+  <h2>لیجر (تاریخ وار ریکارڈ)</h2>
+  <p>درمیان میں بڑی سی ٹیبل ہے جس میں گاہک کی پوری تاریخ دکھتی ہے:</p>
+  <ul>
+    <li>کس تاریخ کو کیا ہوا (بیچنا، ادائیگی، قرض میں سامان)</li>
+    <li>ہر لائن پر <strong>ڈیبٹ (خریداری)</strong> اور <strong>کریڈٹ (ادائیگی)</strong></li>
+    <li>چلتا بقایا (Running Balance)</li>
+  </ul>
+
+  <p>کسی بھی سیلز لائن پر کلک کریں تو نیچے اس بِل کی تمام اشیاء دکھائی دیں گی۔</p>
+
+  <h2>دستی سامان کی فہرست (نیچے)</h2>
+  <p>"Manual Items" والی ٹیبل میں وہ سامان دکھتے ہیں جو آپ نے <strong>"📦 قرض میں سامان شامل کریں"</strong> سے شامل کیے۔ ہر آئٹم کے ساتھ <strong>"حذف"</strong> کا بٹن ہے۔</p>
+
+  <h2>بھاری نقصان (Write Off Bad Debt)</h2>
+  <p>اگر کوئی گاہک چھوڑ کر چلا گیا ہے اور آپ کا پیسہ ڈوب گیا:</p>
+  <ol class="steps">
+    <li>نیچے <strong>"Write Off"</strong> بٹن دبائیں۔</li>
+    <li>تصدیقی پیغام آئے گا — <strong>Yes</strong> دبائیں۔</li>
+    <li>گاہک کا بقایا صفر ہو جائے گا اور وہ <strong>"Inactive"</strong> ہو جائے گا۔</li>
+  </ol>
+  <div class="warn">
+    <strong>تبدیل نہیں ہو سکتی:</strong> Write off کے بعد آپ اسے واپس نہیں لا سکتے۔ لہٰذا صرف اسی وقت استعمال کریں جب واقعی چھوڑ گیا ہو۔
+  </div>
+</div>
+
+<!-- 9. New Sale -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۹</span>نئی بیچنے کا عمل (نئی بیچری)</h1>
+
+  <p>سائیڈ بار میں <strong>"💰 نئی بیچنے کا عمل"</strong> پر کلک کریں — نیا بل بنانے کا صفحہ کھلے گا۔</p>
+
+  <div class="screenshot-placeholder">
+    <span class="ico">💰</span>
+    [New Sale — Customer + Items + Totals + Save]
+  </div>
+
+  <h2>مرحلہ نمبر ۱: گاہک چنیں</h2>
+  <ol class="steps">
+    <li>اوپر <strong>"گاہک"</strong> کے ڈراپ ڈاؤن پر کلک کریں۔</li>
+    <li>گاہک کا نام ٹائپ کریں یا لسٹ سے چنیں۔</li>
+    <li>اگر نیا گاہک ہے تو نیچے <strong>"+ نیا گاہک شامل کریں"</strong> دبائیں۔</li>
+  </ol>
+
+  <h2>مرحلہ نمبر ۲: تاریخ اور بل نمبر</h2>
+  <ul>
+    <li><strong>تاریخ</strong> خود آج کی آ جاتی ہے۔ تبدیل کرنا ہو تو کلک کر کے کیلنڈر سے چنیں۔</li>
+    <li><strong>بل نمبر</strong> خود بنتا ہے (مثلاً INV-000123)۔</li>
+  </ul>
+
+  <h2>مرحلہ نمبر ۳: سامان شامل کریں</h2>
+  <ol class="steps">
+    <li><strong>"+ آئٹم شامل کریں"</strong> دبائیں — نئی قطار کھلے گی۔</li>
+    <li>پہلے خانے میں <strong>سامان کا نام</strong> ٹائپ کریں — ڈراپ ڈاؤن سے پہلے سے موجود سامان چن سکتے ہیں۔</li>
+    <li><strong>گریڈ</strong> چنیں: A (بہترین) یا B (سستا/درمیانہ)۔</li>
+    <li><strong>تعداد</strong> لکھیں (مثلاً 10)۔</li>
+    <li><strong>ریٹ</strong> خود آتا ہے (اس سامان کی قیمت)۔ تبدیل کر سکتے ہیں۔</li>
+    <li><strong>لائن ٹوٹل</strong> خود ہو جائے گا (تعداد x ریٹ)۔</li>
+    <li>اگلی قطار کے لیے پھر <strong>"+ آئٹم"</strong> دبائیں۔</li>
+  </ol>
+
+  <h3>اگر سامان ڈھونڈ نہ آئے</h3>
+  <div class="tip">
+    سامان ٹائپ کریں — ڈراپ ڈاؤن نہ آئے تو خود نیا لکھ سکتے ہیں۔ سافٹ ویئر <strong>خود</strong> نیا سامان بنا دے گا اور آپ کی لکھی قیمت محفوظ کر لے گا۔
+  </div>
+
+  <h2>مرحلہ نمبر ۴: ڈسکاؤنٹ اور ٹیکس</h2>
+  <ul>
+    <li><strong>ڈسکاؤنٹ</strong> (فیصد یا رقم) — کاٹنے کے لیے</li>
+    <li><strong>ٹیکس</strong> (GST) — اگر لاگو ہو تو</li>
+  </ul>
+
+  <h2>مرحلہ نمبر ۵: ادائیگی</h2>
+  <ul>
+    <li><strong>نقد:</strong> گاہک ابھی پوری رقم دے رہا ہے</li>
+    <li><strong>ادھار (کھاتہ):</strong> گاہک بعد میں دے گا، بقایا بڑھ جائے گا</li>
+    <li><strong>بینک / چیک:</strong> نمبر اور تاریخ لکھیں</li>
+  </ul>
+
+  <h2>مرحلہ نمبر ۶: محفوظ کریں اور پرنٹ</h2>
+  <ol class="steps">
+    <li><strong>"محفوظ کریں"</strong> بٹن دبائیں۔</li>
+    <li>بِل نمبر اور کامیابی کا پیغام آئے گا۔</li>
+    <li>PDF پرنٹ کرنے کے لیے <strong>"PDF پرنٹ"</strong> دبائیں۔</li>
+    <li>PDF خود بنے گا اور پرنٹ ڈائیلاگ کھلے گا۔</li>
+  </ol>
+
+  <div class="ok">
+    <strong>اسٹاک خود کم ہو جائے گا!</strong> بِل محفوظ کرتے ہی A گریڈ (یا B) والا سامان اسٹاک لسٹ سے خود کم ہو جائے گا۔ آپ کو الگ کچھ کرنے کی ضرورت نہیں۔
+  </div>
+</div>
+
+<!-- 10. Sales Register -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۰</span>سیلز رجسٹر</h1>
+
+  <p>سائیڈ بار میں <strong>"📋 سیلز رجسٹر"</strong> پر کلک کریں — آپ کے سارے بنے ہوئے بل دکھائی دیں گے۔</p>
+
+  <div class="screenshot-placeholder">
+    <span class="ico">📋</span>
+    [Sales Register — All invoices, date filter, search]
+  </div>
+
+  <h2>فہرست میں کیا دکھتا ہے؟</h2>
+  <table>
+    <thead><tr><th>کالم</th><th>معنی</th></tr></thead>
+    <tbody>
+      <tr><td>بل نمبر</td><td>INV-000123 وغیرہ</td></tr>
+      <tr><td>تاریخ</td><td>بِل کب بنا</td></tr>
+      <tr><td>گاہک</td><td>کس کو بیچا</td></tr>
+      <tr><td>سامان</td><td>کتنے پیس بیچے</td></tr>
+      <tr><td>کل رقم</td><td>بِل کی پوری رقم</td></tr>
+      <tr><td>ادا</td><td>کتنا مل گیا</td></tr>
+      <tr><td>بقایا</td><td>کتنا بچا</td></tr>
+      <tr><td>حالت</td><td>ادا / جزوی / نادا</td></tr>
+    </tbody>
+  </table>
+
+  <h2>تاریخ کے حساب سے فلٹر</h2>
+  <p>اوپر دو تاریخ والے خانے ہیں — <strong>"سے"</strong> اور <strong>"تک"</strong>:</p>
+  <ul>
+    <li>پچھلے مہینے کے بل دیکھنے ہوں تو ۱ مہینہ پہلے سے آج تک کی تاریخ لگائیں۔</li>
+    <li>صرف آج کے بل دیکھنے ہوں تو دونوں میں آج کی تاریخ رکھیں۔</li>
+  </ul>
+
+  <h2>بل تلاش کرنا</h2>
+  <p>اوپر سرچ باکس میں بل نمبر، گاہک کا نام، یا سامان ٹائپ کریں۔</p>
+
+  <h2>بل پرنٹ کرنا</h2>
+  <p>کسی بھی بل پر <strong>ایک کلک</strong> کریں — پرنٹ کا بٹن نظر آئے گا۔</p>
+
+  <h2>بل میں ترمیم</h2>
+  <div class="warn">
+    <strong>صرف ۲۴ گھنٹے:</strong> بل بننے کے بعد ۲۴ گھنٹے کے اندر ترمیم ہو سکتی ہے۔ اس کے بعد <strong>"Void"</strong> (کینسل) کر کے نیا بل بنانا پڑتا ہے۔
+  </div>
+
+  <h2>بل کینسل کرنا (Void)</h2>
+  <ol class="steps">
+    <li>بل پر کلک کریں۔</li>
+    <li><strong>"Void / Cancel"</strong> دبائیں۔</li>
+    <li>وجہ لکھیں اور تصدیق کریں۔</li>
+  </ol>
+  <p>کینسل شدہ بل سرخ دکھائے جاتے ہیں لیکن ڈیلیٹ نہیں ہوتے — آڈٹ ٹریل محفوظ رہتی ہے۔</p>
+</div>
+
+<!-- 11. Purchase / Receive Stock -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۱</span>خریداری (نیا مال لانا)</h1>
+
+  <p>جب بھی آپ سپلائر سے نیا سامان خریدیں، یہاں ریکارڈ کریں۔ یہ <strong>سب سے اہم صفحہ</strong> ہے — اس سے آپ کا اسٹاک بڑھتا ہے۔</p>
+
+  <p>سائیڈ بار میں <strong>"📥 خریداری (Receive Stock)"</strong> دبائیں۔</p>
+
+  <div class="screenshot-placeholder">
+    <span class="ico">📥</span>
+    [Receive Stock — Supplier + Truck + Items + Per-item expenses + Save]
+  </div>
+
+  <h2>مرحلہ نمبر ۱: سپلائر چنیں</h2>
+  <ul>
+    <li>اوپر <strong>"سپلائر"</strong> ڈراپ ڈاؤن سے پہلے سے موجود سپلائر چنیں۔</li>
+    <li>نیا ہو تو ٹائپ کریں — خود نیا سپلائر بن جائے گا۔</li>
+  </ul>
+
+  <h2>مرحلہ نمبر ۲: ٹرک اور بِلٹی</h2>
+  <ul>
+    <li><strong>ٹرک نمبر:</strong> گاڑی کا نمبر جس میں مال آیا (مثلاً LEB-1234)</li>
+    <li><strong>بِلٹی نمبر:</strong> ٹرانسپورٹ کا رسید نمبر</li>
+    <li><strong>تاریخ:</strong> آج کی</li>
+  </ul>
+
+  <h2>مرحلہ نمبر ۳: سامان شامل کریں (Item Form)</h2>
+  <p>یہ ایک مکمل فارم ہے جس میں:</p>
+  <table>
+    <thead><tr><th>فیلڈ</th><th>کیا لکھنا ہے</th></tr></thead>
+    <tbody>
+      <tr><td>سامان کا نام (Name)</td><td>مثلاً "سرامک ٹائل 24x24"</td></tr>
+      <tr><td>کیٹیگری</td><td>سرامکس، پلاسٹک، گیزر، شاور، کموڈ، واٹر ٹینک</td></tr>
+      <tr><td>A گریڈ اسٹاک</td><td>کتنے پیس A گریڈ آئے</td></tr>
+      <tr><td>A گریڈ لاگت</td><td>فی پیس خریدنے کا ریٹ</td></tr>
+      <tr><td>A گریڈ بیچنے کا ریٹ</td><td>فی پیس بیچنے کا ریٹ</td></tr>
+      <tr><td>A گریڈ MRP</td><td>(اختیاری) زیادہ سے زیادہ قیمت</td></tr>
+      <tr><td>B گریڈ (اسٹاک، لاگت، قیمت)</td><td>اگر B گریڈ بھی آیا ہو</td></tr>
+      <tr><td>HSN کوڈ</td><td>(اختیاری) ٹیکس کوڈ</td></tr>
+      <tr><td>Reorder Level</td><td>کم از کم — جب اس سے نیچے جائے تو الرٹ</td></tr>
+    </tbody>
+  </table>
+
+  <div class="warn">
+    <strong>A گریڈ اسٹاک ضروری ہے!</strong> اگر 0 رکھیں گے تو سافٹ ویئر خبردار کرے گا — کیونکہ بغیر اسٹاک کے مال کیسے آیا؟
+  </div>
+
+  <h3>فی آئٹم اخراجات (Per-Item Expenses)</h3>
+  <p>ہر سامان پر الگ الگ خرچ ہو سکتے ہیں:</p>
+  <ul>
+    <li>ٹرانسپورٹ کرایہ</li>
+    <li>لیبر (مال اتارنے کی مزدوری)</li>
+    <li>کسٹم ڈیوٹی</li>
+    <li>ٹوٹا ہوا / ٹوٹ پھوٹ (Damaged)</li>
+  </ul>
+  <p>یہ سب <strong>ویٹڈ اوسط لاگت</strong> میں شامل ہو کر اصل قیمت بتاتے ہیں۔</p>
+
+  <h2>مرحلہ نمبر ۴: محفوظ کریں</h2>
+  <ol class="steps">
+    <li>سب ڈیٹا بھرنے کے بعد <strong>"💾 Save Purchase"</strong> بٹن دبائیں۔</li>
+    <li>۳ سے ۵ سیکنڈ انتظار کریں۔</li>
+    <li>کامیابی کا پیغام آئے گا جس میں نیا خریداری نمبر ہوگا (P-000001)۔</li>
+    <li>اسٹاک لسٹ میں نیا سامان نظر آ جائے گا۔</li>
+  </ol>
+
+  <div class="ok">
+    <strong>اسٹاک بڑھ جائے گا، قیمت درست رہے گی۔</strong> سافٹ ویئر خود بھری ہوئی قیمت کو ویٹڈ اوسط سے جوڑتا ہے — تو پرانے مال کی قیمت بھی درست رہتی ہے۔
+  </div>
+
+  <h2>اگر کوئی چیز خالی ہو</h2>
+  <p>سافٹ ویئر آپ کو روکے گا نہیں — ڈیفالٹ سے بھر دے گا:</p>
+  <ul>
+    <li>نام خالی ہو تو <strong>"Unnamed Item + تاریخ"</strong> رکھ دے گا۔</li>
+    <li>سپلائر خالی ہو تو <strong>"Unknown Supplier"</strong> رکھ دے گا۔</li>
+    <li>کیٹیگری نہ ہو تو خود <strong>"General"</strong> بنا دے گا۔</li>
+  </ul>
+  <div class="tip">
+    <strong>پھر بھی بہتر ہے کہ درست بھریں</strong> — بعد میں رپورٹس میں صحت مند ڈیٹا نظر آئے گا۔
+  </div>
+</div>
+
+<!-- 12. Stock List -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۲</span>اسٹاک لسٹ — سامان کا ریکارڈ</h1>
+
+  <p>سائیڈ بار میں <strong>"📋 اسٹاک لسٹ"</strong> دبائیں — آپ کے پاس کیا کیا سامان ہے۔</p>
+
+  <div class="screenshot-placeholder">
+    <span class="ico">📋</span>
+    [Stock List — Items with A/B grade qty, cost, sale rate]
+  </div>
+
+  <h2>ہر سامان کے ساتھ کیا دکھتا ہے؟</h2>
+  <table>
+    <thead><tr><th>کالم</th><th>معنی</th></tr></thead>
+    <tbody>
+      <tr><td>SKU</td><td>سامان کا کوڈ</td></tr>
+      <tr><td>نام</td><td>سامان کا پورا نام</td></tr>
+      <tr><td>کیٹیگری</td><td>سرامکس، پلاسٹک وغیرہ</td></tr>
+      <tr><td>A اسٹاک</td><td>A گریڈ کتنے پیس ہیں</td></tr>
+      <tr><td>A لاگت</td><td>ویٹڈ اوسط قیمت</td></tr>
+      <tr><td>A بیچنا</td><td>فی پیس بیچنے کا ریٹ</td></tr>
+      <tr><td>B اسٹاک</td><td>B گریڈ کتنے پیس ہیں</td></tr>
+      <tr><td>B لاگت / بیچنا</td><td>B گریڈ کی قیمتیں</td></tr>
+      <tr><td>کل مالیت</td><td>اسٹاک کی کل قیمت (لاگت x تعداد)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>A اور B گریڈ کیا ہے؟</h2>
+  <p>پاکستان میں سرامکس میں دو گریڈ ہوتے ہیں:</p>
+  <ul>
+    <li><strong>A گریڈ:</strong> بہترین، بغیر ٹوٹ پھوٹ، گاہک کو پہلے یہ دکھائیں</li>
+    <li><strong>B گریڈ:</strong> معمولی ٹوٹ پھوٹ یا رنگ فرق، سستا بیچیں</li>
+  </ul>
+  <p>لاگت دونوں کی <strong>ایک ہی</strong> رکھیں — صرف بیچنے کا ریٹ مختلف ہوتا ہے۔</p>
+
+  <h2>⚠ کم سامان کی خبر (Low Stock Alert)</h2>
+  <p>اگر کسی سامان کا اسٹاک اس کے <strong>Reorder Level</strong> سے نیچے چلا جائے تو:</p>
+  <ul>
+    <li>وہ قطار <strong>سرخ</strong> ہو جائے گی</li>
+    <li>ڈیش بورڈ پر <strong>"کم سامان"</strong> والا کارڈ بھی دکھائے گا</li>
+  </ul>
+
+  <h2>نیا سامان شامل کرنا</h2>
+  <ol class="steps">
+    <li>اوپر <strong>"+ نیا سامان"</strong> دبائیں۔</li>
+    <li>نام، کیٹیگری، قیمتیں بھریں۔</li>
+    <li><strong>"Save"</strong> دبائیں۔</li>
+  </ol>
+
+  <div class="tip">
+    <strong>عام طور پر خریداری کے وقت</strong> نیا سامان شامل ہوتا ہے۔ الگ سے بنانا کم ضروری ہے۔
+  </div>
+</div>
+
+<!-- 13. OCR -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۳</span>OCR اسکینر (بل اسکینر)</h1>
+
+  <p>سائیڈ بار میں <strong>"📷 OCR اسکینر"</strong> پر کلک کریں۔</p>
+
+  <h2>OCR کیا کرتا ہے؟</h2>
+  <p>OCR (آپٹیکل کریکٹر ریکگنیشن) آپ کے کاغذی بل کی تصویر پڑھتا ہے اور خود خریداری بناتا ہے۔</p>
+  <ul>
+    <li>سپلائر کا نام پڑھتا ہے</li>
+    <li>ہر لائن کا سامان، تعداد، ریٹ پڑھتا ہے</li>
+    <li>کل رقم نکالتا ہے</li>
+    <li>آپ کو بس <strong>"Save Purchase"</strong> دبانا ہوتا ہے</li>
+  </ul>
+
+  <h2>استعمال کا طریقہ</h2>
+  <ol class="steps">
+    <li><strong>"📷 OCR اسکینر"</strong> دبائیں۔</li>
+    <li><strong>"Choose Image"</strong> دبا کر بل کی تصویر چنیں۔</li>
+    <li>تصویر صاف اور سیدھی ہو — اچھی روشنی میں۔</li>
+    <li><strong>"اسکین کریں"</strong> دبائیں۔</li>
+    <li>۵ سے ۱۰ سیکنڈ انتظار کریں — سافٹ ویئر سوچ رہا ہے۔</li>
+    <li>نتیجہ آئے گا: سپلائر، ٹرک، تاریخ، آئٹمز کی فہرست۔</li>
+    <li>غلطی ہو تو ٹھیک کریں، پھر <strong>"Save Purchase"</strong> دبائیں۔</li>
+  </ol>
+
+  <div class="tip">
+    <strong>بہتر نتائج کے لیے:</strong>
+    <ul>
+      <li>بل سیدھا رکھیں (ٹیڑھا نہ ہو)</li>
+      <li>اچھی روشنی میں تصویر لیں</li>
+      <li>لکھائی صاف ہو (سرخی یا جھری نہ ہو)</li>
+      <li>JPG یا PNG فارمیٹ استعمال کریں</li>
+    </ul>
+  </div>
+
+  <h2>⚠ PDF کے بارے میں</h2>
+  <div class="warn">
+    <strong>PDF بل اسکین نہیں ہوتا۔</strong> سافٹ ویئر ابھی PDF پڑھ نہیں سکتا۔ بل کی تصویر (JPG/PNG) لے کر دیں، یا پہلے PDF کو تصویر میں بدلیں۔
+  </div>
+
+  <h2>دو OCR موڈ ہیں</h2>
+  <table>
+    <thead><tr><th>موڈ</th><th>کب استعمال کریں</th><th>ضرورت</th></tr></thead>
+    <tbody>
+      <tr><td>آن لائن (Groq Vision)</td><td>انٹرنیٹ ہو، بہتر درستگی چاہیے</td><td>انٹرنیٹ + API key</td></tr>
+      <tr><td>آف لائن (PaddleOCR)</td><td>انٹنرنیٹ نہ ہو</td><td>پہلے سے ڈاؤن لوڈ ماڈلز</td></tr>
+    </tbody>
+  </table>
+  <p>سافٹ ویئر خود بہتر موڈ چنتا ہے۔</p>
+</div>
+
+<!-- 14. AI Assist -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۴</span>AI مدد — مصنوعی ذہانت سے مدد</h1>
+
+  <p>سائیڈ بار میں <strong>"🤖 AI مدد"</strong> پر کلک کریں۔</p>
+
+  <h2>AI کیا ہے؟</h2>
+  <p>یہ ایک ہوشیار مددگار ہے جو آپ کے کاروباری ڈیٹا سے جواب دیتا ہے۔</p>
+
+  <h2>آپ کیا پوچھ سکتے ہیں؟</h2>
+  <p>سادہ اردو یا انگریزی میں لکھیں، مثلاً:</p>
+  <ul>
+    <li>"آج کتنے بل بنے؟"</li>
+    <li>"اس مہینے کا کل بیچنا کتنا ہے؟"</li>
+    <li>"سب سے زیادہ بقایا کس پر ہے؟"</li>
+    <li>"کون سا سامان سب سے زیادہ بکا ہے؟"</li>
+    <li>"گزشتہ ہفتے کا روزانہ حساب دکھاؤ"</li>
+    <li>"Bilal Traders نے کب آخری بار ادائیگی کی؟"</li>
+  </ul>
+
+  <h2>استعمال</h2>
+  <ol class="steps">
+    <li><strong>"🤖 AI مدد"</strong> دبائیں۔</li>
+    <li>نیچے ٹیکسٹ باکس میں سوال لکھیں۔</li>
+    <li><strong>"پوچھیں"</strong> دبائیں۔</li>
+    <li>۳ سے ۱۰ سیکنڈ میں جواب آ جائے گا۔</li>
+  </ol>
+
+  <h2>انٹرنیٹ ضروری ہے؟</h2>
+  <p>ہاں، مکمل AI کے لیے انٹرنیٹ لازمی ہے۔ لیکن اگر انٹرنیٹ نہ ہو تو:</p>
+  <ul>
+    <li>سافٹ ویئر خود <strong>"Local keyword search"</strong> استعمال کرے گا</li>
+    <li>یہ سادہ ہے لیکن بنیادی جوابات دے سکتا ہے</li>
+  </ul>
+
+  <h2>⚠ ضروری: API Key</h2>
+  <div class="warn">
+    <strong>پہلے ترتیبات میں AI key لگائیں۔</strong> بغیر کلید کے AI کام نہیں کرے گا۔ کلید Y-Coding سے لیں۔
+  </div>
+</div>
+
+<!-- 15. Reports + Balance Sheet -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۵</span>رپورٹس اور بیلنس شیٹ</h1>
+
+  <h2>📈 رپورٹس</h2>
+  <p>سائیڈ بار میں <strong>"📈 رپورٹس"</strong> دبائیں۔</p>
+
+  <h3>دستیاب رپورٹس</h3>
+  <ul>
+    <li><strong>روزانہ کی رپورٹ:</strong> ایک مقررہ دن کا مکمل حساب</li>
+    <li><strong>ماہانہ P&L:</strong> پورا مہینہ — یہ سب سے اہم رپورٹ ہے</li>
+    <li><strong>گاہک کی رپورٹ:</strong> کسی ایک گاہک کا پورا سال</li>
+    <li><strong>سامان کی رپورٹ:</strong> کسی ایک سامان کی کارکردگی</li>
+  </ul>
+
+  <h3>ماہانہ P&L میں کیا ہوتا ہے؟</h3>
+  <ul>
+    <li>کل بیچنا (Revenue)</li>
+    <li>کل خریداری (COGS)</li>
+    <li>کل اخراجات</li>
+    <li>خالص منافع</li>
+    <li>مارجن (فیصد)</li>
+  </ul>
+
+  <h3>رپورٹ پرنٹ / PDF</h3>
+  <ol class="steps">
+    <li>رپورٹ بنائیں۔</li>
+    <li><strong>"PDF"</strong> یا <strong>"Excel"</strong> بٹن دبائیں۔</li>
+    <li>PDF خود بنے گی اور کھلے گی۔</li>
+  </ol>
+
+  <div class="tip">
+    <strong>ٹیکس اہلکاروں کے لیے:</strong> ماہانہ P&L رپورٹ PDF نکال کر FBR کے لیے رکھ سکتے ہیں۔
+  </div>
+
+  <h2>📊 بیلنس شیٹ</h2>
+  <p>سائیڈ بار میں <strong>"📊 بیلنس شیٹ"</strong> دبائیں۔</p>
+
+  <h3>بیلنس شیٹ کیا ہے؟</h3>
+  <p>آپ کے کاروبار کی <strong>مالی تصویر</strong> ایک نظر میں — کتنا مال ہے، کتنا مقروض ہیں، کتنا بچا ہے۔</p>
+
+  <table>
+    <thead><tr><th>حصہ</th><th>معنی</th><th>مثال</th></tr></thead>
+    <tbody>
+      <tr><td><strong>اثاثے (Assets)</strong></td><td>آپ کے پاس کیا ہے</td><td>نقد، اسٹاک، گاہکوں سے بقایا</td></tr>
+      <tr><td><strong>واجبات (Liabilities)</strong></td><td>آپ کسی پر کتنے مقروض ہیں</td><td>سپلائرز کو دینا</td></tr>
+      <tr><td><strong>سرمایہ (Equity)</strong></td><td>آپ کا اپنا پیسہ + کمائی</td><td>شروعاتی سرمایہ + منافع</td></tr>
+    </tbody>
+  </table>
+
+  <div class="ok">
+    <strong>اصول:</strong> اثاثے = واجبات + سرمایہ ہمیشہ برابر ہوں گے۔ اگر نہیں ہیں تو کہیں غلطی ہے۔
+  </div>
+</div>
+
+<!-- 16. Expenses, Trucks, Excel Import -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۶</span>اخراجات، ٹرکس، ایکسسل امپورٹ</h1>
+
+  <h2>اخراجات (ایکسپنسز)</h2>
+  <p>دکان کے روزمرہ اخراجات — کرایہ، بجلی، مزدوری، ٹرانسپورٹ، مرمت۔</p>
+  <ol class="steps">
+    <li><strong>"اخراجات"</strong> سیکشن کھولیں۔</li>
+    <li><strong>"+ نیا خرچ"</strong> دبائیں۔</li>
+    <li>کیٹیگری، رقم، تاریخ لکھیں۔</li>
+    <li><strong>Save</strong> دبائیں۔</li>
+  </ol>
+
+  <h3>بار بار ہونے والے اخراجات (Recurring)</h3>
+  <p>مثلاً کرایہ ہر مہینے:</p>
+  <ol class="steps">
+    <li>اخراج شامل کرتے وقت <strong>"Recurring"</strong> چیک کریں۔</li>
+    <li>تعدد چنیں (ماہانہ / سالانہ)۔</li>
+    <li>سافٹ ویئر خود ہر مہینے/سال نیا خرچ بنا دے گا۔</li>
+  </ol>
+
+  <h2>ٹرکس (مزدا)</h2>
+  <p>سائیڈ بار میں <strong>"🚚 ٹرکس (مزدا)"</strong> دبائیں۔</p>
+  <p>وہ گاڑیاں جن میں آپ کا مال آتا ہے۔</p>
+  <table>
+    <thead><tr><th>فیلڈ</th><th>کیا لکھنا ہے</th></tr></thead>
+  <tbody>
+    <tr><td>ٹرک نمبر</td><td>گاڑی کا رجسٹریشن نمبر</td></tr>
+    <tr><td>ڈرائیور</td><td>ڈرائیور کا نام</td></tr>
+    <tr><td>سائز</td><td>چھوٹی، درمیانی، بڑی</td></tr>
+    <tr><td>وزن</td><td>کتنے ٹن کی گنجائش</td></tr>
+  </tbody>
+  </table>
+  <div class="tip">
+    خریداری بناتے وقت <strong>"ٹرک نمبر"</strong> ڈراپ ڈاؤن سے چن سکتے ہیں — ڈرائیور کا نام بھی خود آ جائے گا۔
+  </div>
+
+  <h2>ایکسسل/سی ایس وی امپورٹ</h2>
+  <p>سائیڈ بار میں <strong>"📥 ایکسسل امپورٹ"</strong> دبائیں۔</p>
+  <p>اگر آپ کے پاس پہلے سے <strong>ایکسسل فائل</strong> میں گاہک، سامان، یا سپلائر کی لسٹ ہے تو اسے سافٹ ویئر میں لائیں۔</p>
+  <ol class="steps">
+    <li>پہلے <strong>"Template ڈاؤن لوڈ"</strong> دبائیں — خالی ایکسسل ملے گی۔</li>
+    <li>اس میں اپنا ڈیٹا بھریں (ایکسل میں)۔</li>
+    <li><strong>"Choose File"</strong> دبا کر فائل واپس لوڈ کریں۔</li>
+    <li><strong>"Validate"</strong> دبائیں — غلطیاں دکھائے گا۔</li>
+    <li>سب ٹھیک ہو تو <strong>"Import"</strong> دبائیں۔</li>
+  </ol>
+  <div class="warn">
+    <strong>فارمیٹ سخت ہے۔</strong> کالموں کے نام اور ترتیب ٹیمپلیٹ جیسی ہونی چاہیے۔ ورنہ امپورٹ ناکام ہو گا۔
+  </div>
+</div>
+
+<!-- 17. Backup -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۷</span>بیک اپ اور بحال</h1>
+
+  <p>سائیڈ بار میں <strong>"💾 بیک اپ اور بحال"</strong> دبائیں۔</p>
+
+  <h2>بیک اپ کیوں ضروری ہے؟</h2>
+  <div class="warn">
+    <strong>ہارڈ ڈسک خراب ہو سکتی ہے۔</strong> کمپیوٹر چوری ہو سکتا ہے۔ وائرس آ سکتا ہے۔ بیک اپ نہ ہو تو سارا ڈیٹا ضائع۔
+  </div>
+
+  <h2>خودکار بیک اپ</h2>
+  <p>سافٹ ویئر روزانہ <strong>خود بیک اپ</strong> بناتا ہے۔ ڈیفالٹ جگہ <span class="kbd-path">D:\ALBARQ-Backups</span> ہے۔</p>
+
+  <h2>دستی بیک اپ</h2>
+  <ol class="steps">
+    <li>بیک اپ پیج کھولیں۔</li>
+    <li><strong>"ابھی بیک اپ بنائیں"</strong> دبائیں۔</li>
+    <li>فائل کہاں رکھنی ہے وہاں سیٹ ہو جائے گی۔</li>
+  </ol>
+
+  <h2>بیک اپ سے بحال (Restore)</h2>
+  <div class="warn">
+    <strong>⚠ بحال کرنے سے موجودہ ڈیٹا مٹ جائے گا!</strong> صرف اسی وقت استعمال کریں جب آپ نے بیک اپ والے ڈیٹا پر واپس جانا ہو۔
+  </div>
+  <ol class="steps">
+    <li>بیک اپ پیج کھولیں۔</li>
+    <li>فائل چنیں (تاریخ دیکھ کر)۔</li>
+    <li><strong>"بحال کریں"</strong> دبائیں۔</li>
+    <li>تصدیق کریں۔</li>
+    <li>سافٹ ویئر دوبارہ شروع ہوگا۔</li>
+  </ol>
+
+  <h2>بہترین عمل</h2>
+  <div class="tip">
+    <strong>ہفتے میں ایک بار</strong> بیک اپ فائل کو USB یا گوگل ڈرائیو پر کاپی کریں۔ اس طرح اگر کمپیوٹر خراب بھی ہو جائے، ڈیٹا محفوظ رہے گا۔
+  </div>
+</div>
+
+<!-- 18. Troubleshooting -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۸</span>مسائل کا حل (ٹربل شوٹنگ)</h1>
+
+  <h2>عام مسائل اور حل</h2>
+
+  <h3>❌ سافٹ ویئر کھلتا ہی نہیں</h3>
+  <ol class="steps">
+    <li>ونڈوز ۱۰ یا اس سے اوپر ہے؟ (سیٹنگز → About)</li>
+    <li>ایک بار پھر انسٹال کریں (پہلے Uninstall)۔</li>
+    <li>اگر پھر بھی نہ ہو، لاگ فائل بھیجیں: <span class="kbd-path">C:\Users\&lt;آپ&gt;\AppData\Local\ALBARQ\crash-*.log</span></li>
+  </ol>
+
+  <h3>❌ "Windows protected your PC" آتا ہے</h3>
+  <p><strong>More info</strong> → <strong>Run anyway</strong> دبائیں۔ عام بات ہے۔</p>
+
+  <h3>❌ بٹن دبانے سے کچھ نہیں ہوتا</h3>
+  <ol class="steps">
+    <li>پہلے ڈیٹا درست بھریں (مطلوبہ فیلڈز)۔</li>
+    <li>اگر پھر بھی نہ ہو، لاگ فائل میں غلطی ڈھونڈیں۔</li>
+    <li>Y-Coding کو بھیجیں۔</li>
+  </ol>
+
+  <h3>❌ ڈیٹا ضائع ہو گیا / کچرا دان میں بھی نہیں</h3>
+  <ol class="steps">
+    <li><strong>"💾 بیک اپ"</strong> سیکشن کھولیں۔</li>
+    <li>پرانی تاریخ کی بیک اپ فائل چنیں۔</li>
+    <li><strong>"بحال کریں"</strong> دبائیں۔</li>
+  </ol>
+
+  <h3>❌ AI / OCR کام نہیں کر رہا</h3>
+  <ul>
+    <li>انٹرنیٹ چیک کریں۔</li>
+    <li>ترتیبات میں API key درست ہے؟</li>
+    <li>تصویر صاف ہے؟ (OCR کے لیے)</li>
+    <li>PDF نہیں، JPG/PNG استعمال کریں (OCR کے لیے)</li>
+  </ul>
+
+  <h3>❌ ڈیلیٹ کرنے سے "FK constraint" کی غلطی</h3>
+  <p>یہ عام ہے۔ مطلب آپ کسی چیز کو حذف کر رہے ہیں جو کسی اور چیز سے جڑی ہوئی ہے۔</p>
+  <p><strong>حل:</strong> پہلے اس پر منحصر چیزیں حذف کریں، پھر اصل چیز حذف کریں۔</p>
+
+  <h3>❌ پرنٹ نہیں ہو رہا</h3>
+  <ol class="steps">
+    <li>پرنٹر آن ہے اور جڑا ہوا ہے؟</li>
+    <li>ونڈوز سے ٹیسٹ پرنٹ لیں۔</li>
+    <li>PDF سیو کر کے دوبارہ کھول کر پرنٹ کریں۔</li>
+  </ol>
+
+  <h2>لاگ فائل کہاں ملے گی</h2>
+  <p>مسئلہ ہو تو یہ فائل Y-Coding کو بھیجیں:</p>
+  <ul>
+    <li>روزانہ لاگ: <span class="kbd-path">%LOCALAPPDATA%\ALBARQ\albarq-YYYYMMDD.log</span></li>
+    <li>کریش لاگ: <span class="kbd-path">%LOCALAPPDATA%\ALBARQ\crash-*.log</span></li>
+  </ul>
+  <p>فائل ایکسپلورر میں ایڈریس بار میں <code>%LOCALAPPDATA%\ALBARQ</code> لکھ کر Enter دبائیں — ساری لاگز وہاں ہوں گی۔</p>
+</div>
+
+<!-- 19. FAQ -->
+<div class="page">
+  <h1 class="chapter"><span class="num">۱۹</span>اکثر پوچھے گئے سوالات (ایف اے کیو)</h1>
+
+  <div class="faq">
+    <div class="faq-item">
+      <div class="faq-q">کیا یہ سافٹ ویئر مفت ہے؟</div>
+      <div class="faq-a">سافٹ ویئر کی لائسنس فیس Y-Coding سے پوچھیں۔ پہلی بار ڈیمو مفت ہے۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">اگر انٹرنیٹ چلے جائے تو کیا ہوگا؟</div>
+      <div class="faq-a">بیچنا، خریدنا، کھاتہ، اسٹاک — سب چلتا رہے گا۔ صرف AI مدد اور آن لائن OCR بند ہو جائیں گے۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">بجلی چلی جائے اور میں نے ابھی بل محفوظ نہ کیا ہو؟</div>
+      <div class="faq-a">جلد سے جلد بچاؤ کے لیے ہر گاہک کا بل الگ الگ محفوظ کریں۔ بجلی جانے سے پہلے <strong>"Save"</strong> ضرور دبائیں۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">ایک ہی بل کو دو بار محفوظ کر سکتے ہیں؟</div>
+      <div class="faq-a">نہیں، سافٹ ویئر روکے گا۔ بل نمبر یونیک ہوتا ہے۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">اگر کسی گاہک کو غلط بل دے دیا ہو؟</div>
+      <div class="faq-a">۲۴ گھنٹے کے اندر <strong>"Void"</strong> کر کے نیا بنائیں۔ ۲۴ گھنٹے بعد ہاتھ سے ٹھیک کرنا پڑے گا۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">میرے پاس دو دکانیں ہیں — کیا الگ الگ ریکارڈ رکھ سکتا ہوں؟</div>
+      <div class="faq-a">جی ہاں! <strong>"🔀 Switch Business"</strong> سے ایک سے دوسری پر جائیں۔ ہر ایک کا الگ ڈیٹا ہے۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">سافٹ ویئر سست چل رہا ہے، کیا کروں؟</div>
+      <div class="faq-a">ایک بار دوبارہ شروع کریں۔ اگر پھر بھی، تو <strong>Settings → Backup</strong> سے <strong>"Optimize DB"</strong> دبائیں۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">کیا میں دوسرے کمپیوٹر پر لے جا سکتا ہوں؟</div>
+      <div class="faq-a">جی ہاں — پہلے <strong>بیک اپ</strong> بنائیں، پھر دوسرے کمپیوٹر پر انسٹال کر کے <strong>بحال</strong> کریں۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">A گریڈ اور B گریڈ کا فرق کیا ہے؟</div>
+      <div class="faq-a">A گریڈ مکمل طور پر ٹھیک ہے، B گریڈ میں معمولی ٹوٹ پھوٹ یا رنگ کا فرق ہے۔ لاگت دونوں کی ایک، بیچنے کا ریٹ مختلف۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">NTN نمبر کیا ہے اور کیوں ضروری ہے؟</div>
+      <div class="faq-a">نیشنل ٹیکس نمبر — ہر بزنس کو FBR سے ملتا ہے۔ بل پر چھپتا ہے۔ اگر آپ کے پاس نہیں ہے تو FBR سے حاصل کریں۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">AI سے کیسے بات کروں؟</div>
+      <div class="faq-a">سائیڈ بار میں <strong>AI مدد</strong> پر جائیں۔ سوال اردو یا انگریزی میں لکھیں، جواب اردو میں ملے گا۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">اگر میں بھول جاؤں کہ میں نے کیا بیچا تھا؟</div>
+      <div class="faq-a">سیلز رجسٹر میں تاریخ لگا کر دیکھیں۔ ہر بل کی تمام اشیاء محفوظ ہیں۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">خریداری میں خرچے (expenses) کیوں شامل کرنا ضروری ہے؟</div>
+      <div class="faq-a">اس لیے کہ اصل قیمت معلوم ہو۔ مثلاً ٹائل ۱۰۰ روپے کا ہے مگر ٹرانسپورٹ ۱۰ روپے اور لیبر ۵ روپے لگی — تو اصل لاگت ۱۱۵ بنی۔ یہ <strong>ویٹڈ اوسط</strong> سے خودکار حساب ہوتا ہے۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">بیلنس شیٹ میں "اثاثے = واجبات + سرمایہ" نہیں ہو رہا۔</div>
+      <div class="faq-a">ایڈمن سے رابطہ کریں۔ یہ ایک گہری غلطی ہے اور عام استعمال میں نہیں ہوتی۔</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">کیا ہم ایک سے زیادہ یوزر بنا سکتے ہیں؟</div>
+      <div class="faq-a">نہیں۔ یہ سنگل یوزر سافٹ ویئر ہے۔ ہر شخص اپنے کمپیوٹر پر اپنی کاپی رکھے گا۔</div>
+    </div>
+  </div>
+
+  <div class="ok" style="margin-top: 20pt;">
+    <strong>شکریہ!</strong> البارق ڈیسک ٹاپ استعمال کرنے کے لیے۔ کسی بھی سوال کے لیے Y-Coding سے رابطہ کریں۔
+  </div>
+</div>
+
+</body>
+</html>

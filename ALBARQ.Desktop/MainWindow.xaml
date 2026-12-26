@@ -1,0 +1,193 @@
+<Window x:Class="ALBARQ.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:ALBARQ.Desktop.Views"
+        Title="AL-BARQ Desktop — Business Management System"
+        Icon="Resources/albarq.ico"
+        Height="800" Width="1366" MinHeight="700" MinWidth="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource PageBgBrush}"
+        FontFamily="{StaticResource Inter}">
+
+    <!-- Keyboard shortcuts: Alt+Left = back, Alt+Right = forward. Mirrors
+         browser navigation; not actually the browser back button (this is a
+         WPF app, no browser), but functionally equivalent.
+         NOTE: WPF's CommandConverter expects the simple command name (e.g. "BrowseBack"),
+         NOT the qualified "ApplicationCommands.BrowseBack" — the latter is passed as
+         a string and the converter throws NotSupportedException. -->
+    <Window.InputBindings>
+        <KeyBinding Modifiers="Alt" Key="Left" Command="BrowseBack" />
+        <KeyBinding Modifiers="Alt" Key="Right" Command="BrowseForward" />
+    </Window.InputBindings>
+    <Window.CommandBindings>
+        <CommandBinding Command="BrowseBack" Executed="BrowseBack_Executed" CanExecute="BrowseBack_CanExecute" />
+        <CommandBinding Command="BrowseForward" Executed="BrowseForward_Executed" CanExecute="BrowseForward_CanExecute" />
+    </Window.CommandBindings>
+
+    <Window.Resources>
+        <Style x:Key="NavButton" TargetType="Button">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="{DynamicResource Theme.NavForeground}" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="Padding" Value="20,7" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="FontWeight" Value="Normal" />
+            <Style.Triggers>
+                <!-- When the button's Tag matches the MainWindow's CurrentView, light it up in the
+                     active theme color (Ceramics = red, Water Tanks = teal). The lookup is
+                     DynamicResource so theme swap re-styles all buttons with no code change. -->
+                <DataTrigger Value="True">
+                    <DataTrigger.Binding>
+                        <MultiBinding Converter="{StaticResource TagEqualsCurrent}">
+                            <Binding RelativeSource="{RelativeSource AncestorType=Window}" Path="CurrentView" />
+                            <Binding RelativeSource="{RelativeSource Self}" Path="Tag" />
+                        </MultiBinding>
+                    </DataTrigger.Binding>
+                    <Setter Property="Background" Value="{DynamicResource Theme.NavActive}" />
+                    <Setter Property="FontWeight" Value="SemiBold" />
+                </DataTrigger>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="{DynamicResource Theme.NavHover}" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="240" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- LEFT SIDEBAR (Phase B2: theme-aware via DynamicResource on Theme.* keys) -->
+        <Border Grid.Column="0" Background="{DynamicResource Theme.SidebarBackground}">
+            <DockPanel>
+                <!-- Logo / brand. Phase BI Plus v6: kept the original Urdu brand text exactly as
+                     the user confirmed correct ("البارق سرامکس"). Removed the v5
+                     "کاروباری انتظام" tagline because Segoe UI doesn't have proper
+                     Urdu Nastaliq shaping — it rendered as wavy squiggles. The
+                     Al-BARQ brand already appears in the logo image itself, so
+                     a separate English tagline is the cleanest fallback.
+
+                     Phase BI Plus v8: logo PNG now has TRANSPARENT background
+                     (was solid white — looked like a sticker pasted on the dark
+                     sidebar per client feedback). Display bumped from Height=80
+                     to Height=110 so the Arabic text inside the logo is
+                     legible at typical window sizes. Source PNG is 1254x1254
+                     (HD) so even at Height=110 the rendered pixels stay crisp.
+
+                     Phase BI Plus v9: client feedback said "I can't see the
+                     ceramics written in the last". Bumped logo Height to 130
+                     + replaced the small "Business Management" caption with a
+                     bold "AL-BARQ Ceramics & Sanitary" so the business category
+                     is unmissable. Both the logo image's Arabic text AND the
+                     English caption now communicate "ceramics".
+
+                     Phase BI Plus v10: client feedback "make this white" — only
+                     this header card got switched to WHITE background (rest of
+                     the sidebar stays dark teal for contrast). Text colors
+                     flipped to dark for legibility on white. Thin teal border
+                     on the bottom keeps a clean visual separator between the
+                     white logo card and the dark nav list below. -->
+                <Border DockPanel.Dock="Top" Padding="18,16,18,14" Background="White"
+                        BorderBrush="{DynamicResource Theme.SidebarAccent}" BorderThickness="0,0,0,2">
+                    <StackPanel>
+                        <Image Source="pack://application:,,,/Resources/albarq-logo.png"
+                               Height="130" Stretch="Uniform"
+                               HorizontalAlignment="Center"
+                               SnapsToDevicePixels="True"
+                               UseLayoutRounding="True"
+                               RenderOptions.BitmapScalingMode="HighQuality" />
+                        <TextBlock Text="AL-BARQ Ceramics &amp; Sanitary"
+                                   Foreground="{DynamicResource Theme.BrandTextDark}"
+                                   FontSize="13" FontWeight="SemiBold"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,8,0,0" />
+                        <TextBlock Text="Business Management"
+                                   Foreground="{DynamicResource Theme.BrandTextMutedDark}"
+                                   FontSize="10"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,2,0,0" />
+                    </StackPanel>
+                </Border>
+
+                <!-- Phase B1: shows the ACTIVE business (set by the launcher at startup).
+                     Clicking the "Switch Business" link reopens the launcher. -->
+                <Border DockPanel.Dock="Top" Padding="20,8" Background="{DynamicResource Theme.SidebarAccent}">
+                    <StackPanel>
+                        <TextBlock Text="Active Business" Foreground="{DynamicResource Theme.ActiveBusinessTitle}" FontSize="10" Margin="0,0,0,2" />
+                        <TextBlock x:Name="ActiveBusinessText" Text="{Binding ActiveBusinessName, RelativeSource={RelativeSource AncestorType=Window}}"
+                                   Foreground="White" FontSize="14" FontWeight="SemiBold" />
+                        <Button Content="🔀 Switch Business" Click="SwitchBusiness_Click"
+                                HorizontalAlignment="Left" Margin="0,6,0,0" Padding="8,4"
+                                Background="Transparent"
+                                Foreground="{DynamicResource Theme.ActiveBusinessTitle}"
+                                BorderBrush="{DynamicResource Theme.SwitchBorder}" />
+                    </StackPanel>
+                </Border>
+
+                <!-- Bottom: language + status -->
+                <Border DockPanel.Dock="Bottom" Padding="20,12" Background="{DynamicResource Theme.SidebarAccent}">
+                    <StackPanel>
+                        <Button Content="🌐 EN / اردو" Style="{StaticResource NavButton}" Click="LanguageToggle_Click" />
+                        <TextBlock x:Name="StatusText" Text="● AI Disabled" Foreground="{DynamicResource Theme.FooterText}" FontSize="11" Margin="0,8,0,0" />
+                        <TextBlock x:Name="BackupText" Text="" Foreground="{DynamicResource Theme.FooterText}" FontSize="10" />
+                    </StackPanel>
+                </Border>
+
+<!-- Navigation items (scrollable so the user can reach every item regardless of window height).
+                     Phase B2: the panel is x:Name'd so MainWindow.ApplyNavVisibility() can walk
+                     the children and hide items that don't apply to the active business.
+
+                     Phase BI Plus v12: client-requested reorder. The shop owner's
+                     daily workflow is Dashboard → Stock → Receive (purchase) → Sell →
+                     Sales Register → Purchases Register. AI Assistant and OCR Scan
+                     promoted to top-8 because they save time on data entry. Everything
+                     else (khata, suppliers, history, reports, balance sheet, trucks,
+                     excel/backup/settings) sits below in the order the client is
+                     likely to need them. Trash moved to the very last position
+                     (it's an audit/recovery tool, not a daily-use screen). -->
+                <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                    <StackPanel x:Name="NavStack">
+                        <!-- Client-specified top-8 in order -->
+                        <Button Content="🏠  Dashboard" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="dashboard" />
+                        <!-- Phase BI Plus v20 (OcrRouteFix + UX fix): "Receive Stock (Purchase)" now comes BEFORE
+                             "Stock List" so the action is more prominent than the list. The shop owner's
+                             primary daily workflow is Receive → Sell → Check stock, not Check stock first.
+                             Phase v20 rename: "Stock" → "Stock List" to disambiguate from "Receive Stock"
+                             (the user kept clicking Stock and ending up on the catalogue editor instead of
+                             the purchase entry modal). -->
+                        <Button Content="📥  Receive Stock (F1)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="purchase" />
+                        <Button Content="📋  Stock List (F6) (سٹاک لسٹ)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="stock" />
+                        <Button Content="💰  New Sale (F2) (نئی فروخت)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="newsale" />
+                        <Button Content="📋  Sales Register (F3)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="saleslist" />
+                        <Button Content="📜  Purchases Register (خریداریاں)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="purchaselist" />
+                        <Button Content="🖼  Document Center (F5) (تصویری ریکارڈ)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="documents" />
+                        <Button Content="🤖  AI Assist (F12) (ذہین مدد)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="ai" />
+
+                        <!-- Remaining items arranged by daily-use likelihood -->
+                        <Button Content="📒  Khata (F7) (کھاتہ)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="khata" />
+                        <Button Content="📈  Reports (F8) (حساب کتاب)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="reports" />
+                        <Button Content="📊  Balance Sheet (F11) (بیلنس شیٹ)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="balancesheet" />
+                        <Button Content="💾  Backup &amp; Restore (F10)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="backuprestore" />
+                        <Button Content="⚙  Settings (F9) (ترتیب)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="settings" />
+
+                        <!-- Client-requested LAST: Trash (audit/recovery tool, not daily) -->
+                        <Button Content="🗑  Trash (کچرا دان)" Style="{StaticResource NavButton}" Click="Nav_Click" Tag="trash" />
+
+                        <!-- Back / Forward navigation (ASCII-safe Content to avoid
+                             XAML type-converter edge cases on some systems) -->
+                        <Separator Margin="20,12,20,4" Background="{DynamicResource Theme.NavSeparator}" />
+                        <Button x:Name="BackButton" Content="&lt;- Back (Alt+Left)" Style="{StaticResource NavButton}" Click="BackButton_Click" ToolTip="Go back to the previous view (Alt+Left)" />
+                        <Button x:Name="ForwardButton" Content="Forward (Alt+Right) -&gt;" Style="{StaticResource NavButton}" Click="ForwardButton_Click" ToolTip="Go forward (Alt+Right)" />
+                    </StackPanel>
+                </ScrollViewer>
+            </DockPanel>
+        </Border>
+
+        <!-- MAIN CONTENT AREA -->
+        <ContentControl x:Name="MainContent" Grid.Column="1" />
+    </Grid>
+</Window>

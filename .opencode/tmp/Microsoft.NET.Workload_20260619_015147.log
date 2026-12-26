@@ -1,0 +1,14 @@
+[2026-06-19 01:51:47.563] [00001F14] === Logging started ===
+[2026-06-19 01:51:47.606] [00001F14] Executing: "C:\Program Files\dotnet\dotnet.exe" build ALBARQ.IntegrationTest -c Release, PID: 7956, PPID: 18804
+[2026-06-19 01:51:47.616] [00001F14] IsElevated: False
+[2026-06-19 01:51:47.616] [00001F14] Is64BitProcess: True
+[2026-06-19 01:51:47.616] [00001F14] RebootPending: False
+[2026-06-19 01:51:47.616] [00001F14] ProcessorArchitecture: amd64
+[2026-06-19 01:51:47.616] [00001F14] HostArchitecture: x64
+[2026-06-19 01:51:47.616] [00001F14] SdkDirectory: 6.0.428
+[2026-06-19 01:51:47.616] [00001F14] VerifySignatures: False
+[2026-06-19 01:51:47.616] [00001F14] SDK feature band: 6.0.400
+[2026-06-19 01:51:50.783] [00001F14] Shutting down
+[2026-06-19 01:51:50.783] [00001F14] Shutdown completed.
+[2026-06-19 01:51:50.783] [00001F14] Restart required: False
+[2026-06-19 01:51:50.784] [00001F14] === Logging ended ===

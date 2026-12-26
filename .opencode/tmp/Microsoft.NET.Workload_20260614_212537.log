@@ -1,0 +1,14 @@
+[2026-06-14 21:25:37.323] [00004CF4] === Logging started ===
+[2026-06-14 21:25:37.359] [00004CF4] Executing: "C:\Program Files\dotnet\dotnet.exe" build ALBARQ.Desktop\ALBARQ.Desktop.csproj -c Release --nologo, PID: 19700, PPID: 26532
+[2026-06-14 21:25:37.365] [00004CF4] IsElevated: False
+[2026-06-14 21:25:37.365] [00004CF4] Is64BitProcess: True
+[2026-06-14 21:25:37.365] [00004CF4] RebootPending: False
+[2026-06-14 21:25:37.365] [00004CF4] ProcessorArchitecture: amd64
+[2026-06-14 21:25:37.365] [00004CF4] HostArchitecture: x64
+[2026-06-14 21:25:37.365] [00004CF4] SdkDirectory: 6.0.428
+[2026-06-14 21:25:37.365] [00004CF4] VerifySignatures: False
+[2026-06-14 21:25:37.365] [00004CF4] SDK feature band: 6.0.400
+[2026-06-14 21:25:47.213] [00004CF4] Shutting down
+[2026-06-14 21:25:47.213] [00004CF4] Shutdown completed.
+[2026-06-14 21:25:47.213] [00004CF4] Restart required: False
+[2026-06-14 21:25:47.215] [00004CF4] === Logging ended ===

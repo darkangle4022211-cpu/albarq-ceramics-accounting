@@ -1,0 +1,766 @@
+{
+    "GeneratePdf":  {
+                        "en":  "ðŸ“„ Generate PDF",
+                        "ur":  "ðŸ“„ PDF Ø¨Ù†Ø§Ø¦ÛŒÚº"
+                    },
+    "Driver":  {
+                   "en":  "Driver",
+                   "ur":  "ÚˆØ±Ø§Ø¦ÛŒÙˆØ±"
+               },
+    "To":  {
+               "en":  "To",
+               "ur":  "ØªÚ©"
+           },
+    "PaymentBank":  {
+                        "en":  "Bank Transfer",
+                        "ur":  "Ø¨ÛŒÙ†Ú© Ù…Ù†ØªÙ‚Ù„ÛŒ"
+                    },
+    "StatusCurrent":  {
+                          "en":  "Current (Jari)",
+                          "ur":  "Ø¬Ø§Ø±ÛŒ (Current)"
+                      },
+    "BGrade":  {
+                   "en":  "B-grade",
+                   "ur":  "Ø¨ÛŒ Ú¯Ø±ÛŒÚˆ"
+               },
+    "PaymentTerms":  {
+                         "en":  "Terms (days)",
+                         "ur":  "Ø´Ø±Ø§Ø¦Ø· (Ø¯Ù†)"
+                     },
+    "OcrReviewRequired":  {
+                              "en":  "I have reviewed this bill",
+                              "ur":  "Ù…ÛŒÚº Ù†Û’ ÛŒÛ Ø¨Ù„ Ø¬Ø§Ù†Ú† Ù„ÛŒØ§ ÛÛ’"
+                          },
+    "OcrTab":  {
+                   "en":  "OCR Scan",
+                   "ur":  "OCR Ø§Ø³Ú©ÛŒÙ†"
+               },
+    "WriteOff":  {
+                     "en":  "Write-off",
+                     "ur":  "Ø¶Ø§Ø¦Ø¹ (Write-off)"
+                 },
+    "BtnEdit":  {
+                    "en":  "Edit",
+                    "ur":  "ØªØ¨Ø¯ÛŒÙ„ÛŒ"
+                },
+    "KhataTitle":  {
+                       "en":  "Khata (Ú©Ú¾Ø§ØªÛ â€” Customer Ledger)",
+                       "ur":  "Ú©Ú¾Ø§ØªÛ â€” Ú¯Ø§ÛÚ© Ú©Ú¾Ø§ØªÛ"
+                   },
+    "AiConsent":  {
+                      "en":  "I understand and allow AI analysis.",
+                      "ur":  "Ù…ÛŒÚº Ø³Ù…Ø¬Ú¾ØªØ§ ÛÙˆÚº Ø§ÙˆØ± AI ØªØ¬Ø²ÛŒÛ’ Ú©ÛŒ Ø§Ø¬Ø§Ø²Øª Ø¯ÛŒØªØ§ ÛÙˆÚºÛ”"
+                  },
+    "TopCustomers":  {
+                         "en":  "Top Customers by Balance",
+                         "ur":  "Ø³Ø¨ Ø³Û’ Ø²ÛŒØ§Ø¯Û Ø¨Ø§Ù‚ÛŒ Ú¯Ø§ÛÚ©"
+                     },
+    "RestoreComplete":  {
+                            "en":  "Restore complete. Restart app to see changes.",
+                            "ur":  "Ø¨Ø­Ø§Ù„ÛŒ Ù…Ú©Ù…Ù„Û” ØªØ¨Ø¯ÛŒÙ„ÛŒØ§Úº Ø¯ÛŒÚ©Ú¾Ù†Û’ Ú©Û’ Ù„ÛŒÛ’ Ø§ÛŒÙ¾ Ø±ÛŒ Ø³Ù¹Ø§Ø±Ù¹ Ú©Ø±ÛŒÚºÛ”"
+                        },
+    "SaleCustomer":  {
+                         "en":  "Customer (Ú¯Ø§ÛÚ©)",
+                         "ur":  "Ú¯Ø§ÛÚ© (Customer)"
+                     },
+    "StockB":  {
+                   "en":  "Stock B",
+                   "ur":  "Ø³Ù¹Ø§Ú© B"
+               },
+    "Transport":  {
+                      "en":  "Transport (Ù¹Ø±Ø§Ù†Ø³Ù¾ÙˆØ±Ù¹)",
+                      "ur":  "Ù¹Ø±Ø§Ù†Ø³Ù¾ÙˆØ±Ù¹"
+                  },
+    "BtnCancel":  {
+                      "en":  "Cancel (Ø¨Ù†Ø¯ Ú©Ø±ÛŒÚº)",
+                      "ur":  "Ø¨Ù†Ø¯ Ú©Ø±ÛŒÚº (Cancel)"
+                  },
+    "GroqApiKey":  {
+                       "en":  "Groq API Key",
+                       "ur":  "Groq API Ú©Ù„ÛŒØ¯"
+                   },
+    "BusinessProfile":  {
+                            "en":  "Business Profile (Ú©Ø§Ø±ÙˆØ¨Ø§Ø± Ú©ÛŒ ØªÙØµÛŒÙ„)",
+                            "ur":  "Ú©Ø§Ø±ÙˆØ¨Ø§Ø±ÛŒ Ù¾Ø±ÙˆÙØ§Ø¦Ù„"
+                        },
+    "OcrScanner":  {
+                       "en":  "ðŸ“  Scanner",
+                       "ur":  "ðŸ“  Ø§Ø³Ú©ÛŒÙ†Ø±"
+                   },
+    "NoDataToExport":  {
+                           "en":  "No data to export.",
+                           "ur":  "Ø§ÛŒÚ©Ø³Ù¾ÙˆØ±Ù¹ Ú©Û’ Ù„ÛŒÛ’ Ú©ÙˆØ¦ÛŒ ÚˆÛŒÙ¹Ø§ Ù†ÛÛŒÚºÛ”"
+                       },
+    "BtnExportPdf":  {
+                         "en":  "ðŸ“„ PDF",
+                         "ur":  "ðŸ“„ PDF"
+                     },
+    "AiAskPlaceholder":  {
+                             "en":  "Ask about your business... (e.g., \u0027Which customer owes the most?\u0027)",
+                             "ur":  "Ø§Ù¾Ù†Û’ Ú©Ø§Ø±ÙˆØ¨Ø§Ø± Ú©Û’ Ø¨Ø§Ø±Û’ Ù…ÛŒÚº Ù¾ÙˆÚ†Ú¾ÛŒÚº... (Ù…Ø«Ù„Ø§Ù‹: \u0027Ø³Ø¨ Ø³Û’ Ø²ÛŒØ§Ø¯Û Ø¨Ø§Ù‚ÛŒ Ú©Ø³ Ù¾Ø± ÛÛ’ØŸ\u0027)"
+                         },
+    "NavAi":  {
+                  "en":  "AI Assist (Ø°ÛÛŒÙ† Ù…Ø¯Ø¯)",
+                  "ur":  "Ø°ÛÛŒÙ† Ù…Ø¯Ø¯ (AI Assist)"
+              },
+    "GenerateExcel":  {
+                          "en":  "ðŸ“Š Export Excel",
+                          "ur":  "ðŸ“Š Ø§ÛŒÚ©Ø³Ù„"
+                      },
+    "DiscountRs":  {
+                       "en":  "Discount (Rs.):",
+                       "ur":  "Ø±Ø¹Ø§ÛŒØª (Ø±ÙˆÙ¾Û’):"
+                   },
+    "TotalPayable":  {
+                         "en":  "Total Payable (Ø¢Ù¾ Ú©Ø§ Ø¨Ø§Ù‚ÛŒ):",
+                         "ur":  "Ú©Ù„ Ù‚Ø§Ø¨Ù„ Ø§Ø¯Ø§Ø¦ÛŒÚ¯ÛŒ (Ø¢Ù¾ Ú©Ø§ Ø¨Ø§Ù‚ÛŒ):"
+                     },
+    "GetStarted":  {
+                       "en":  "Get Started",
+                       "ur":  "Ø´Ø±ÙˆØ¹ Ú©Ø±ÛŒÚº"
+                   },
+    "ExpenseBreakdown":  {
+                             "en":  "Expense Breakdown",
+                             "ur":  "Ø®Ø±Ú†Û Ú©ÛŒ ØªÙØµÛŒÙ„"
+                         },
+    "BtnAddRow":  {
+                      "en":  "+ Add Row (Ù†Ø¦ÛŒ Ù„Ø§Ø¦Ù†)",
+                      "ur":  "+ Ù†Ø¦ÛŒ Ù„Ø§Ø¦Ù†"
+                  },
+    "LowStock":  {
+                     "en":  "Low Stock Items (Ú©Ù… Ø³Ù¹Ø§Ú©)",
+                     "ur":  "Ú©Ù… Ø³Ù¹Ø§Ú© (Low Stock)"
+                 },
+    "TodayExpenses":  {
+                          "en":  "Today: Expenses",
+                          "ur":  "Ø¢Ø¬: Ø®Ø±Ú†Û"
+                      },
+    "Address":  {
+                    "en":  "Address",
+                    "ur":  "Ù¾ØªÛ"
+                },
+    "Subtotal":  {
+                     "en":  "Subtotal:",
+                     "ur":  "Ø°ÛŒÙ„ÛŒ Ú©Ù„:"
+                 },
+    "BtnSave":  {
+                    "en":  "Save (Ù…Ø­ÙÙˆØ¸)",
+                    "ur":  "Ù…Ø­ÙÙˆØ¸ (Save)"
+                },
+    "Reorder":  {
+                    "en":  "Reorder",
+                    "ur":  "Ø¯ÙˆØ¨Ø§Ø±Û Ø¢Ø±ÚˆØ±"
+                },
+    "DamagedItems":  {
+                         "en":  "Damaged Items (ØªÙˆÙ¹Û’ Ù¾Ú¾ÙˆÙ¹Û’) â€” Q3: owner decides per item",
+                         "ur":  "Ø®Ø±Ø§Ø¨ Ø§Ø´ÛŒØ§Ø¡ â€” Q3: Ù…Ø§Ù„Ú© ÙÛŒØµÙ„Û Ú©Ø±ØªØ§ ÛÛ’"
+                     },
+    "AddDamagedItem":  {
+                           "en":  "+ Add Damaged Item",
+                           "ur":  "+ Ø®Ø±Ø§Ø¨ Ø´Û’ Ø´Ø§Ù…Ù„"
+                       },
+    "Step3":  {
+                  "en":  "Step 3: Add trucks (if you track transport)",
+                  "ur":  "Ù…Ø±Ø­Ù„Û 3: Ù…Ø²Ø¯Ø§ Ø´Ø§Ù…Ù„ Ú©Ø±ÛŒÚº (Ø§Ú¯Ø± Ù¹Ø±Ø§Ù†Ø³Ù¾ÙˆØ±Ù¹ Ù¹Ø±ÛŒÚ© Ú©Ø±ÛŒÚº)"
+              },
+    "TodaySales":  {
+                       "en":  "Today\u0027s Sales (Ø¢Ø¬ Ú©ÛŒ ÙØ±ÙˆØ®Øª)",
+                       "ur":  "Ø¢Ø¬ Ú©ÛŒ ÙØ±ÙˆØ®Øª (Today\u0027s Sales)"
+                   },
+    "OverdueDaysThreshold":  {
+                                 "en":  "Overdue threshold (days):",
+                                 "ur":  "Ø²Ø§Ø¦Ø¯ Ø§Ù„Ù…Ø¯Øª Ø­Ø¯ (Ø¯Ù†):"
+                             },
+    "StockA":  {
+                   "en":  "Stock A",
+                   "ur":  "Ø³Ù¹Ø§Ú© A"
+               },
+    "OcrExtractItems":  {
+                            "en":  "Extracted Items",
+                            "ur":  "Ù†Ú©Ø§Ù„ÛŒ Ú¯Ø¦ÛŒ Ø§Ø´ÛŒØ§Ø¡"
+                        },
+    "AddPayment":  {
+                       "en":  "Record Payment",
+                       "ur":  "Ø§Ø¯Ø§Ø¦ÛŒÚ¯ÛŒ Ø±ÛŒÚ©Ø§Ø±Úˆ"
+                   },
+    "FbrEnable":  {
+                      "en":  "Enable FBR-compliant invoices",
+                      "ur":  "FBR Ù…ÙˆØ§ÙÙ‚Øª ÙˆØ§Ù„Û’ Ø¨Ù„ ÙØ¹Ø§Ù„ Ú©Ø±ÛŒÚº"
+                  },
+    "NavSuppliers":  {
+                         "en":  "Suppliers (Ø³Ù¾Ù„Ø§Ø¦Ø±Ø²)",
+                         "ur":  "Ø³Ù¾Ù„Ø§Ø¦Ø±Ø² (Suppliers)"
+                     },
+    "ARAging":  {
+                    "en":  "A/R Aging (Ø§ÙØ¯Ú¾Ø§Ø± Ø¹Ù…Ø±)",
+                    "ur":  "Ø§ÙØ¯Ú¾Ø§Ø± Ú©ÛŒ Ø¹Ù…Ø±"
+                },
+    "NavDashboard":  {
+                         "en":  "Dashboard",
+                         "ur":  "ÚˆÛŒØ´ Ø¨ÙˆØ±Úˆ"
+                     },
+    "FbrMode":  {
+                    "en":  "FBR Mode",
+                    "ur":  "FBR Ù…ÙˆÚˆ"
+                },
+    "BtnSavePrint":  {
+                         "en":  "F9 â€” Save \u0026 Print",
+                         "ur":  "F9 â€” Ù…Ø­ÙÙˆØ¸ Ø§ÙˆØ± Ù¾Ø±Ù†Ù¹"
+                     },
+    "From":  {
+                 "en":  "From",
+                 "ur":  "Ø³Û’"
+             },
+    "Reason":  {
+                   "en":  "Reason",
+                   "ur":  "ÙˆØ¬Û"
+               },
+    "MonthlyStatement":  {
+                             "en":  "Monthly Statement (Ù…Ø§ÛØ§Ù†Û)",
+                             "ur":  "Ù…Ø§ÛØ§Ù†Û Ø¨ÛŒØ§Ù†"
+                         },
+    "StatusFriday":  {
+                         "en":  "Friday (Jummah)",
+                         "ur":  "Ø¬Ù…Ø¹Û (Friday)"
+                     },
+    "BtnDelete":  {
+                      "en":  "Delete",
+                      "ur":  "Ø­Ø°Ù Ú©Ø±ÛŒÚº"
+                  },
+    "NavReports":  {
+                       "en":  "Reports (Ø­Ø³Ø§Ø¨ Ú©ØªØ§Ø¨)",
+                       "ur":  "Ø­Ø³Ø§Ø¨ Ú©ØªØ§Ø¨ (Reports)"
+                   },
+    "BtnExportExcel":  {
+                           "en":  "ðŸ“Š Excel",
+                           "ur":  "ðŸ“Š Ø§ÛŒÚ©Ø³Ù„"
+                       },
+    "AiConfiguration":  {
+                            "en":  "AI Configuration",
+                            "ur":  "AI ØªØ±ØªÛŒØ¨"
+                        },
+    "SettingsTitle":  {
+                          "en":  "Settings (ØªØ±ØªÛŒØ¨ â€” Tarteeb)",
+                          "ur":  "ØªØ±ØªÛŒØ¨Ø§Øª (Settings)"
+                      },
+    "PaymentCash":  {
+                        "en":  "Cash (Ù†Ù‚Ø¯)",
+                        "ur":  "Ù†Ù‚Ø¯ (Cash)"
+                    },
+    "OcrSmartParse":  {
+                          "en":  "ðŸ¤– Smart Parse with AI (Ø°ÛÛŒÙ† Ù¾Ø§Ø±Ø³)",
+                          "ur":  "ðŸ¤– AI Ø³Û’ Ø³Ù…Ø§Ø±Ù¹ Ù¾Ø§Ø±Ø³"
+                      },
+    "GrandTotal":  {
+                       "en":  "TOTAL (Ú©Ù„):",
+                       "ur":  "Ú©Ù„ (TOTAL):"
+                   },
+    "ConfirmDelete":  {
+                          "en":  "Are you sure you want to delete this?",
+                          "ur":  "Ú©ÛŒØ§ Ø¢Ù¾ ÙˆØ§Ù‚Ø¹ÛŒ Ø§Ø³Û’ Ø­Ø°Ù Ú©Ø±Ù†Ø§ Ú†Ø§ÛØªÛ’ ÛÛŒÚºØŸ"
+                      },
+    "TodayPurchases":  {
+                           "en":  "Today: Purchases",
+                           "ur":  "Ø¢Ø¬: Ø®Ø±ÛŒØ¯Ø§Ø±ÛŒ"
+                       },
+    "NavNewPurchase":  {
+                           "en":  "New Purchase (Ù†Ø¦ÛŒ Ø®Ø±ÛŒØ¯Ø§Ø±ÛŒ)",
+                           "ur":  "Ù†Ø¦ÛŒ Ø®Ø±ÛŒØ¯Ø§Ø±ÛŒ (New Purchase)"
+                       },
+    "ImportSuccess":  {
+                          "en":  "Imported {0} {1} from {2}",
+                          "ur":  "{1} Ø³Û’ {0} Ø±ÛŒÚ©Ø§Ø±ÚˆØ² Ø¯Ø±Ø¢Ù…Ø¯ ÛÙˆØ¦Û’"
+                      },
+    "NewCustomer":  {
+                        "en":  "+ New Customer",
+                        "ur":  "+ Ù†ÛŒØ§ Ú¯Ø§ÛÚ©"
+                    },
+    "DailySummary":  {
+                         "en":  "Daily Summary (Ø±ÙˆØ²Ø§Ù†Û)",
+                         "ur":  "Ø±ÙˆØ²Ø§Ù†Û Ø®Ù„Ø§ØµÛ"
+                     },
+    "PaymentMethod":  {
+                          "en":  "Payment Method",
+                          "ur":  "Ø§Ø¯Ø§Ø¦ÛŒÚ¯ÛŒ Ú©Ø§ Ø·Ø±ÛŒÙ‚Û"
+                      },
+    "TaxRate":  {
+                    "en":  "Default Tax Rate %",
+                    "ur":  "ÚˆÛŒÙØ§Ù„Ù¹ Ù¹ÛŒÚ©Ø³ Ø±ÛŒÙ¹ Ùª"
+                },
+    "Step2":  {
+                  "en":  "Step 2: Import Excel data or enter opening balances (Q6, Q10)",
+                  "ur":  "Ù…Ø±Ø­Ù„Û 2: Ø§ÛŒÚ©Ø³Ù„ ÚˆÛŒÙ¹Ø§ Ø¯Ø±Ø¢Ù…Ø¯ Ú©Ø±ÛŒÚº ÛŒØ§ Ø§ÙØªØªØ§Ø­ÛŒ Ø¨ÛŒÙ„Ù†Ø³ Ø¯Ø±Ø¬ Ú©Ø±ÛŒÚº (Q6, Q10)"
+              },
+    "SaleDate":  {
+                     "en":  "Date:",
+                     "ur":  "ØªØ§Ø±ÛŒØ®:"
+                 },
+    "Description":  {
+                        "en":  "Description (ØªÙØµÛŒÙ„)",
+                        "ur":  "ØªÙØµÛŒÙ„"
+                    },
+    "KhataReceivable":  {
+                            "en":  "Khata Receivable (Ø¨Ø§Ù‚ÛŒ Ø§ÙØ¯Ú¾Ø§Ø±)",
+                            "ur":  "Ø¨Ø§Ù‚ÛŒ Ø§ÙØ¯Ú¾Ø§Ø± (Khata Receivable)"
+                        },
+    "Phone":  {
+                  "en":  "Phone",
+                  "ur":  "ÙÙˆÙ†"
+              },
+    "UsbLabel":  {
+                     "en":  "USB Drive Label",
+                     "ur":  "USB Ù„ÛŒØ¨Ù„"
+                 },
+    "OcrConfidence":  {
+                          "en":  "Confidence:",
+                          "ur":  "Ø§Ø¹ØªÙ…Ø§Ø¯:"
+                      },
+    "PaymentHistory":  {
+                           "en":  "Payment History",
+                           "ur":  "Ø§Ø¯Ø§Ø¦ÛŒÚ¯ÛŒ Ú©ÛŒ ØªØ§Ø±ÛŒØ®"
+                       },
+    "ConfirmWriteOff":  {
+                            "en":  "This will write off the amount as bad debt. The customer will be marked inactive. Continue?",
+                            "ur":  "ÛŒÛ Ø±Ù‚Ù… Ú©Ùˆ Ø¨Ú¾Ø§Ø±ÛŒ Ù‚Ø±Ø¶ Ú©Û’ Ù†Ù‚ØµØ§Ù† Ú©Û’ Ø·ÙˆØ± Ù¾Ø± Ù„Ú©Ú¾Û’ Ú¯Ø§Û” Ú¯Ø§ÛÚ© ØºÛŒØ± ÙØ¹Ø§Ù„ ÛÙˆ Ø¬Ø§Ø¦Û’ Ú¯Ø§Û” Ø¬Ø§Ø±ÛŒ Ø±Ú©Ú¾ÛŒÚºØŸ"
+                        },
+    "Amount":  {
+                   "en":  "Amount",
+                   "ur":  "Ø±Ù‚Ù…"
+               },
+    "BusinessName":  {
+                         "en":  "Business Name",
+                         "ur":  "Ú©Ø§Ø±ÙˆØ¨Ø§Ø± Ú©Ø§ Ù†Ø§Ù…"
+                     },
+    "AiNotConfigured":  {
+                            "en":  "AI engine not yet wired up. Configure Groq API key in Settings (v1.1).",
+                            "ur":  "AI Ø§Ù†Ø¬Ù† Ø³ÛŒÙ¹ Ø§Ù¾ Ù†ÛÛŒÚº ÛÙˆØ§Û” Groq API key ØªØ±ØªÛŒØ¨Ø§Øª Ù…ÛŒÚº (v1.1)"
+                        },
+    "NavExpenses":  {
+                        "en":  "Expenses (Ø®Ø±Ú†Û)",
+                        "ur":  "Ø®Ø±Ú†Û (Expenses)"
+                    },
+    "FirstLaunchTitle":  {
+                             "en":  "Welcome to AL-BARQ Desktop",
+                             "ur":  "Ø§Ù„Ø¨Ø§Ø±Ù‚ ÚˆÛŒØ³Ú© Ù¹Ø§Ù¾ Ù…ÛŒÚº Ø®ÙˆØ´ Ø¢Ù…Ø¯ÛŒØ¯"
+                         },
+    "OcrUploadFile":  {
+                          "en":  "Upload File (ÙØ§Ø¦Ù„ Ú†Ù†ÛŒÚº)",
+                          "ur":  "ÙØ§Ø¦Ù„ Ø§Ù¾ Ù„ÙˆÚˆ"
+                      },
+    "NavSettings":  {
+                        "en":  "Settings (ØªØ±ØªÛŒØ¨)",
+                        "ur":  "ØªØ±ØªÛŒØ¨ (Settings)"
+                    },
+    "Step1":  {
+                  "en":  "Step 1: Set Business Profile (Settings)",
+                  "ur":  "Ù…Ø±Ø­Ù„Û 1: Ú©Ø§Ø±ÙˆØ¨Ø§Ø±ÛŒ Ù¾Ø±ÙˆÙØ§Ø¦Ù„ Ø³ÛŒÙ¹ Ú©Ø±ÛŒÚº (ØªØ±ØªÛŒØ¨Ø§Øª)"
+              },
+    "DashboardTitle":  {
+                           "en":  "Dashboard (ÚˆÛŒØ´ Ø¨ÙˆØ±Úˆ)",
+                           "ur":  "ÚˆÛŒØ´ Ø¨ÙˆØ±Úˆ (Dashboard)"
+                       },
+    "KhataRules":  {
+                       "en":  "Khata Rules (Q11)",
+                       "ur":  "Ú©Ú¾Ø§ØªÛ Ù‚ÙˆØ§Ù†ÛŒÙ† (Q11)"
+                   },
+    "AutoBackupTime":  {
+                           "en":  "Auto-backup time",
+                           "ur":  "Ø®ÙˆØ¯Ú©Ø§Ø± Ø¨ÛŒÚ© Ø§Ù¾ ÙˆÙ‚Øª"
+                       },
+    "OpeningBalance":  {
+                           "en":  "Opening Balance",
+                           "ur":  "Ø§ÙØªØªØ§Ø­ÛŒ Ø¨ÛŒÙ„Ù†Ø³"
+                       },
+    "SaleBillNumber":  {
+                           "en":  "Bill:",
+                           "ur":  "Ø¨Ù„:"
+                       },
+    "AmountPaid":  {
+                       "en":  "Amount Paid:",
+                       "ur":  "Ø§Ø¯Ø§ Ú©ÛŒ Ú¯Ø¦ÛŒ:"
+                   },
+    "CostA":  {
+                  "en":  "Cost A",
+                  "ur":  "Ù„Ø§Ú¯Øª A"
+              },
+    "BackupFailed":  {
+                         "en":  "Backup failed:",
+                         "ur":  "Ø¨ÛŒÚ© Ø§Ù¾ Ù†Ø§Ú©Ø§Ù…:"
+                     },
+    "NewExpense":  {
+                       "en":  "+ New Expense (Ù†ÛŒØ§ Ø®Ø±Ú†Û)",
+                       "ur":  "+ Ù†ÛŒØ§ Ø®Ø±Ú†Û"
+                   },
+    "BalanceDue":  {
+                       "en":  "Balance Due (Ø¨Ø§Ù‚ÛŒ):",
+                       "ur":  "Ø¨Ø§Ù‚ÛŒ (Balance Due):"
+                   },
+    "NotNow":  {
+                   "en":  "Not Now (Ø§Ø¨Ú¾ÛŒ Ù†ÛÛŒÚº)",
+                   "ur":  "Ø§Ø¨Ú¾ÛŒ Ù†ÛÛŒÚº (Not Now)"
+               },
+    "ExpenseBreakdown30d":  {
+                                "en":  "Expense Breakdown (30d)",
+                                "ur":  "Ø®Ø±Ú†Û Ú©ÛŒ ØªÙØµÛŒÙ„ (30 Ø¯Ù†)"
+                            },
+    "NavStock":  {
+                     "en":  "Stock (Ø³Ù¹Ø§Ú©)",
+                     "ur":  "Ø³Ù¹Ø§Ú© (Stock)"
+                 },
+    "StockValuation":  {
+                           "en":  "Stock Valuation",
+                           "ur":  "Ø³Ù¹Ø§Ú© Ú©ÛŒ Ù‚ÛŒÙ…Øª"
+                       },
+    "SaleA":  {
+                  "en":  "Sale A",
+                  "ur":  "Ø¨ÛŒÚ†Ù†Û’ Ú©ÛŒ Ù‚ÛŒÙ…Øª A"
+              },
+    "OcrWebcam":  {
+                      "en":  "ðŸ“· Webcam",
+                      "ur":  "ðŸ“· ÙˆÛŒØ¨ Ú©ÛŒÙ…"
+                  },
+    "NewSaleTitle":  {
+                         "en":  "New Sale (Ù†Ø¦ÛŒ ÙØ±ÙˆØ®Øª)",
+                         "ur":  "Ù†Ø¦ÛŒ ÙØ±ÙˆØ®Øª (New Sale)"
+                     },
+    "Category":  {
+                     "en":  "Category",
+                     "ur":  "Ù‚Ø³Ù…"
+                 },
+    "OcrDropZone":  {
+                        "en":  "Drop image or PDF here, or click to browse",
+                        "ur":  "ØªØµÙˆÛŒØ± ÛŒØ§ PDF ÛŒÛØ§Úº ÚˆØ±Ø§Ù¾ Ú©Ø±ÛŒÚº ÛŒØ§ Ø¨Ø±Ø§Ø¤Ø² Ú©Û’ Ù„ÛŒÛ’ Ú©Ù„Ú© Ú©Ø±ÛŒÚº"
+                    },
+    "TodayProfit":  {
+                        "en":  "Today: Profit (snapshotted)",
+                        "ur":  "Ø¢Ø¬: Ù†ÙØ¹Û (snapshotted)"
+                    },
+    "CostAtSale":  {
+                       "en":  "Cost (Ø§ØµÙ„ÛŒ Ù‚ÛŒÙ…Øª)",
+                       "ur":  "Ø§ØµÙ„ÛŒ Ù‚ÛŒÙ…Øª"
+                   },
+    "BackupFolder":  {
+                         "en":  "Backup Folder",
+                         "ur":  "Ø¨ÛŒÚ© Ø§Ù¾ ÙÙˆÙ„ÚˆØ±"
+                     },
+    "StockTitle":  {
+                       "en":  "Stock / Inventory (Ø³Ù¹Ø§Ú©)",
+                       "ur":  "Ø³Ù¹Ø§Ú© / Ø§Ù†ÙˆÛŒÙ†Ù¹Ø±ÛŒ"
+                   },
+    "Ledger":  {
+                   "en":  "Ledger",
+                   "ur":  "Ú©Ú¾Ø§ØªÛ"
+               },
+    "ConfirmRestore":  {
+                           "en":  "Restoring will replace all current data. Current data will be backed up first. Continue?",
+                           "ur":  "Ø¨Ø­Ø§Ù„ Ú©Ø±Ù†Û’ Ø³Û’ ØªÙ…Ø§Ù… Ù…ÙˆØ¬ÙˆØ¯Û ÚˆÛŒÙ¹Ø§ ØªØ¨Ø¯ÛŒÙ„ ÛÙˆ Ø¬Ø§Ø¦Û’ Ú¯Ø§Û” Ù¾ÛÙ„Û’ Ø¨ÛŒÚ© Ø§Ù¾ Ø¨Ù†Ø§ÛŒØ§ Ø¬Ø§Ø¦Û’ Ú¯Ø§Û” Ø¬Ø§Ø±ÛŒ Ø±Ú©Ú¾ÛŒÚºØŸ"
+                       },
+    "CustomerStatement":  {
+                              "en":  "Customer Statement (Ú¯Ø§ÛÚ©)",
+                              "ur":  "Ú¯Ø§ÛÚ© Ú©Ø§ Ø¨ÛŒØ§Ù†"
+                          },
+    "VsYesterday":  {
+                        "en":  "vs yesterday",
+                        "ur":  "Ú©Ù„ Ø³Û’ Ù…ÙˆØ§Ø²Ù†Û"
+                    },
+    "ReportsTitle":  {
+                         "en":  "Reports (Ø­Ø³Ø§Ø¨ Ú©ØªØ§Ø¨ â€” Hisaab-Kitab)",
+                         "ur":  "Ø­Ø³Ø§Ø¨ Ú©ØªØ§Ø¨"
+                     },
+    "SaleRate":  {
+                     "en":  "Sale Rate",
+                     "ur":  "Ø¨ÛŒÚ†Ù†Û’ Ú©ÛŒ Ù‚ÛŒÙ…Øª"
+                 },
+    "Overdue":  {
+                    "en":  "Overdue: ",
+                    "ur":  "Ø²Ø§Ø¦Ø¯ Ø§Ù„Ù…Ø¯Øª: "
+                },
+    "AppSubtitle":  {
+                        "en":  "Ø§Ù„Ø¨Ø§Ø±Ù‚ Ø³Ø±Ø§Ù…Ú©Ø³ â€” Ú©Ø§Ø±ÙˆØ¨Ø§Ø± Ú©Ø§ Ø§Ù†ØªØ¸Ø§Ù…",
+                        "ur":  "Ø§Ù„Ø¨Ø§Ø±Ù‚ Ø³Ø±Ø§Ù…Ú©Ø³ â€” Ú©Ø§Ø±ÙˆØ¨Ø§Ø± Ú©Ø§ Ø§Ù†ØªØ¸Ø§Ù…"
+                    },
+    "Saved":  {
+                  "en":  "Saved",
+                  "ur":  "Ù…Ø­ÙÙˆØ¸ ÛÙˆ Ú¯ÛŒØ§"
+              },
+    "BtnSaveOnly":  {
+                        "en":  "Save Only",
+                        "ur":  "ØµØ±Ù Ù…Ø­ÙÙˆØ¸"
+                    },
+    "AiPrivacyNotice":  {
+                            "en":  "AI uses Groq. Your data is sent for analysis. Core data stays on this PC.",
+                            "ur":  "AI Groq Ø§Ø³ØªØ¹Ù…Ø§Ù„ Ú©Ø±ØªØ§ ÛÛ’Û” Ø¢Ù¾ Ú©Ø§ ÚˆÛŒÙ¹Ø§ ØªØ¬Ø²ÛŒÛ’ Ú©Û’ Ù„ÛŒÛ’ Ø¨Ú¾ÛŒØ¬Ø§ Ø¬Ø§ØªØ§ ÛÛ’Û” Ø¨Ù†ÛŒØ§Ø¯ÛŒ ÚˆÛŒÙ¹Ø§ Ø§Ø³ Ú©Ù…Ù¾ÛŒÙˆÙ¹Ø± Ù¾Ø± Ø±ÛØªØ§ ÛÛ’Û”"
+                        },
+    "Name":  {
+                 "en":  "Name",
+                 "ur":  "Ù†Ø§Ù…"
+             },
+    "AiDisabled":  {
+                       "en":  "AI is disabled. Enable in Settings â†’ AI Configuration (v1.1).",
+                       "ur":  "AI Ø¨Ù†Ø¯ ÛÛ’Û” ØªØ±ØªÛŒØ¨Ø§Øª Ù…ÛŒÚº ÙØ¹Ø§Ù„ Ú©Ø±ÛŒÚº (v1.1)"
+                   },
+    "AiOptInDescription":  {
+                               "en":  "AI features send your business data to Groq\u0027s servers for analysis. Your core data (sales, stock, khata) remains on this computer.",
+                               "ur":  "AI Ø®ØµÙˆØµÛŒØ§Øª Ø¢Ù¾ Ú©Ø§ Ú©Ø§Ø±ÙˆØ¨Ø§Ø±ÛŒ ÚˆÛŒÙ¹Ø§ Groq Ø³Ø±ÙˆØ±Ø² Ù¾Ø± Ø¨Ú¾ÛŒØ¬ØªÛŒ ÛÛŒÚºÛ” Ø¢Ù¾ Ú©Ø§ Ø¨Ù†ÛŒØ§Ø¯ÛŒ ÚˆÛŒÙ¹Ø§ Ø§Ø³ Ú©Ù…Ù¾ÛŒÙˆÙ¹Ø± Ù¾Ø± Ø±ÛØªØ§ ÛÛ’Û”"
+                           },
+    "ExpenseShare":  {
+                         "en":  "Expense Share",
+                         "ur":  "Ø®Ø±Ú†Û Ø´ÛŒØ¦Ø±"
+                     },
+    "ImportFailed":  {
+                         "en":  "Import failed:",
+                         "ur":  "Ø¯Ø±Ø¢Ù…Ø¯ Ù†Ø§Ú©Ø§Ù…:"
+                     },
+    "NewPurchaseTitle":  {
+                             "en":  "New Purchase (Ù†Ø¦ÛŒ Ø®Ø±ÛŒØ¯Ø§Ø±ÛŒ) â€” True Cost Engine",
+                             "ur":  "Ù†Ø¦ÛŒ Ø®Ø±ÛŒØ¯Ø§Ø±ÛŒ â€” Ø§ØµÙ„ Ù‚ÛŒÙ…Øª Ø§Ù†Ø¬Ù†"
+                         },
+    "Grade":  {
+                  "en":  "Grade",
+                  "ur":  "Ú¯Ø±ÛŒÚˆ"
+              },
+    "Color":  {
+                  "en":  "Color",
+                  "ur":  "Ø±Ù†Ú¯"
+              },
+    "UnitCeramics":  {
+                         "en":  "Ceramics (Ø³Ø±Ø§Ù…Ú©Ø³)",
+                         "ur":  "Ø³Ø±Ø§Ù…Ú©Ø³"
+                     },
+    "Truck":  {
+                  "en":  "Truck (Ù…Ø²Ø¯Ø§)",
+                  "ur":  "Ù…Ø²Ø¯Ø§"
+              },
+    "Disposition":  {
+                        "en":  "Disposition",
+                        "ur":  "ÙÛŒØµÙ„Û"
+                    },
+    "PurchaseSupplier":  {
+                             "en":  "Supplier (Ø³Ù¾Ù„Ø§Ø¦Ø±)",
+                             "ur":  "Ø³Ù¾Ù„Ø§Ø¦Ø±"
+                         },
+    "PaymentCheque":  {
+                          "en":  "Cheque",
+                          "ur":  "Ú†ÛŒÚ©"
+                      },
+    "NavNewSale":  {
+                       "en":  "New Sale (Ù†Ø¦ÛŒ ÙØ±ÙˆØ®Øª)",
+                       "ur":  "Ù†Ø¦ÛŒ ÙØ±ÙˆØ®Øª (New Sale)"
+                   },
+    "StatusPaid":  {
+                       "en":  "Paid (Ada)",
+                       "ur":  "Ø§Ø¯Ø§ (Paid)"
+                   },
+    "StatusOverdue":  {
+                          "en":  "Overdue (Baqi)",
+                          "ur":  "Ø¨Ø§Ù‚ÛŒ (Overdue)"
+                      },
+    "AiOptIn":  {
+                    "en":  "Enable AI (AI Ú†Ù„Ø§Ø¦ÛŒÚº)",
+                    "ur":  "AI Ú†Ù„Ø§Ø¦ÛŒÚº"
+                },
+    "WeeklyPL":  {
+                     "en":  "Weekly P\u0026L (ÛÙØªÛ ÙˆØ§Ø±)",
+                     "ur":  "ÛÙØªÛ ÙˆØ§Ø± Ù†ÙØ¹Û/Ù†Ù‚ØµØ§Ù†"
+                 },
+    "DashboardSubtitle":  {
+                              "en":  "Aaj ka Hisaab-Kitab â€” Today\u0027s Snapshot",
+                              "ur":  "Ø¢Ø¬ Ú©Ø§ Ø­Ø³Ø§Ø¨ Ú©ØªØ§Ø¨ â€” Today\u0027s Snapshot"
+                          },
+    "BtnPrint":  {
+                     "en":  "Print",
+                     "ur":  "Ù¾Ø±Ù†Ù¹"
+                 },
+    "AppTitle":  {
+                     "en":  "AL-BARQ Desktop â€” Business Management System",
+                     "ur":  "Ø§Ù„Ø¨Ø§Ø±Ù‚ ÚˆÛŒØ³Ú© Ù¹Ø§Ù¾ â€” Ú©Ø§Ø±ÙˆØ¨Ø§Ø±ÛŒ Ù†Ø¸Ø§Ù…"
+                 },
+    "SaveChanges":  {
+                        "en":  "Save Changes (ØªØ¨Ø¯ÛŒÙ„ÛŒØ§Úº Ù…Ø­ÙÙˆØ¸)",
+                        "ur":  "ØªØ¨Ø¯ÛŒÙ„ÛŒØ§Úº Ù…Ø­ÙÙˆØ¸"
+                    },
+    "ThirtyDaySalesTrend":  {
+                                "en":  "30-Day Sales Trend",
+                                "ur":  "30 Ø¯Ù† Ú©ÛŒ ÙØ±ÙˆØ®Øª Ú©Ø§ Ø±Ø¬Ø­Ø§Ù†"
+                            },
+    "NavKhata":  {
+                     "en":  "Khata (Ú©Ú¾Ø§ØªÛ)",
+                     "ur":  "Ú©Ú¾Ø§ØªÛ (Khata)"
+                 },
+    "SKU":  {
+                "en":  "SKU",
+                "ur":  "SKU"
+            },
+    "AiSend":  {
+                   "en":  "Send (Ø¨Ú¾ÛŒØ¬ÛŒÚº)",
+                   "ur":  "Ø¨Ú¾ÛŒØ¬ÛŒÚº (Send)"
+               },
+    "Qty":  {
+                "en":  "Qty",
+                "ur":  "ØªØ¹Ø¯Ø§Ø¯"
+            },
+    "Parali":  {
+                   "en":  "Parali (Ù¾Ø±Ø§Ù„ÛŒ â€” Packaging)",
+                   "ur":  "Ù¾Ø±Ø§Ù„ÛŒ (Ù¾ÛŒÚ©Ù†Ú¯)"
+               },
+    "OcrSupportedFormats":  {
+                                "en":  "Supported: JPG, PNG, PDF, BMP",
+                                "ur":  "Ø³Ù¾ÙˆØ±Ù¹: JPG, PNG, PDF, BMP"
+                            },
+    "PerPurchaseExpenses":  {
+                                "en":  "Per-Purchase Expenses (Ø®Ø±Ú†Û) â€” feeds True Cost",
+                                "ur":  "Ø®Ø±ÛŒØ¯Ø§Ø±ÛŒ Ú©Û’ Ø³Ø§ØªÚ¾ Ø®Ø±Ú†Û â€” Ø§ØµÙ„ Ù‚ÛŒÙ…Øª Ù…ÛŒÚº Ø´Ø§Ù…Ù„"
+                            },
+    "DiscountPct":  {
+                        "en":  "Discount (%):",
+                        "ur":  "Ø±Ø¹Ø§ÛŒØª (Ùª):"
+                    },
+    "UnitWaterTanks":  {
+                           "en":  "Water Tanks (Ù¾Ø§Ù†ÛŒ Ú©Û’ Ù¹ÛŒÙ†Ú©)",
+                           "ur":  "Ù¾Ø§Ù†ÛŒ Ú©Û’ Ù¹ÛŒÙ†Ú©"
+                       },
+    "OwnerNTN":  {
+                     "en":  "Owner NTN:",
+                     "ur":  "Ù…Ø§Ù„Ú© NTN:"
+                 },
+    "NavTrucks":  {
+                      "en":  "Trucks (Ù…Ø²Ø¯Ø§)",
+                      "ur":  "Ù…Ø²Ø¯Ø§ (Trucks)"
+                  },
+    "Voucher":  {
+                    "en":  "Voucher",
+                    "ur":  "ÙˆØ§Ø¤Ú†Ø±"
+                },
+    "UnitCombined":  {
+                         "en":  "Combined (Ù…Ø´ØªØ±Ú©Û)",
+                         "ur":  "Ù…Ø´ØªØ±Ú©Û"
+                     },
+    "Unit":  {
+                 "en":  "Unit",
+                 "ur":  "ÛŒÙˆÙ†Ù¹"
+             },
+    "LastPayment":  {
+                        "en":  "Last Paid",
+                        "ur":  "Ø¢Ø®Ø±ÛŒ Ø§Ø¯Ø§Ø¦ÛŒÚ¯ÛŒ"
+                    },
+    "DamagedGoods":  {
+                         "en":  "Damaged Goods (auto-filled)",
+                         "ur":  "Ø®Ø±Ø§Ø¨ Ø³Ø§Ù…Ø§Ù† (Ø®ÙˆØ¯Ú©Ø§Ø±)"
+                     },
+    "Mazdoori":  {
+                     "en":  "Mazdoori (Ù…Ø²Ø¯ÙˆØ±ÛŒ â€” Labor)",
+                     "ur":  "Ù…Ø²Ø¯ÙˆØ±ÛŒ (Labor)"
+                 },
+    "TrueCost":  {
+                     "en":  "True Cost",
+                     "ur":  "Ø§ØµÙ„ Ù‚ÛŒÙ…Øª"
+                 },
+    "BackupCreated":  {
+                          "en":  "Backup created:",
+                          "ur":  "Ø¨ÛŒÚ© Ø§Ù¾ Ø¨Ù† Ú¯ÛŒØ§:"
+                      },
+    "AddProduct":  {
+                       "en":  "+ Add Product (Ù†ÛŒØ§ Ø³Ø§Ù…Ø§Ù†)",
+                       "ur":  "+ Ù†ÛŒØ§ Ø³Ø§Ù…Ø§Ù†"
+                   },
+    "ExpensesTitle":  {
+                          "en":  "Expenses (Ø®Ø±Ú†Û â€” Kharcha)",
+                          "ur":  "Ø®Ø±Ú†Û"
+                      },
+    "ProfitPerItem":  {
+                          "en":  "Profit Per Item",
+                          "ur":  "ÙÛŒ Ø´Û’ Ù†ÙØ¹Û"
+                      },
+    "Status":  {
+                   "en":  "Status",
+                   "ur":  "Ø­Ø§Ù„Øª"
+               },
+    "AiEnable":  {
+                     "en":  "Enable AI features (opt-in per session)",
+                     "ur":  "AI ÙØ¹Ø§Ù„ Ú©Ø±ÛŒÚº (Ø¢Ù¾Ø´Ù†)"
+                 },
+    "StockTransfer":  {
+                          "en":  "Stock Transfer (Aâ†”B)",
+                          "ur":  "Ø³Ù¹Ø§Ú© Ù…Ù†ØªÙ‚Ù„ÛŒ (Aâ†”B)"
+                      },
+    "Customer":  {
+                     "en":  "Customer",
+                     "ur":  "Ú¯Ø§ÛÚ©"
+                 },
+    "GrandTotalLabel":  {
+                            "en":  "Grand Total (items + expenses):",
+                            "ur":  "Ú©Ù„ (Ø§Ø´ÛŒØ§Ø¡ + Ø®Ø±Ú†Û):"
+                        },
+    "Days":  {
+                 "en":  "Days",
+                 "ur":  "Ø¯Ù†"
+             },
+    "FirstLaunchDescription":  {
+                                   "en":  "Before we begin, you need to set up the basics. This screen will guide you through:",
+                                   "ur":  "Ø´Ø±ÙˆØ¹ Ú©Ø±Ù†Û’ Ø³Û’ Ù¾ÛÙ„Û’ØŒ Ø¨Ù†ÛŒØ§Ø¯ÛŒ ØªØ±ØªÛŒØ¨ Ø¯ÛŒÙ†Ø§ Ø¶Ø±ÙˆØ±ÛŒ ÛÛ’Û” ÛŒÛ Ø§Ø³Ú©Ø±ÛŒÙ† Ø¢Ù¾ Ú©ÛŒ Ø±ÛÙ†Ù…Ø§Ø¦ÛŒ Ú©Ø±Û’ Ú¯ÛŒ:"
+                               },
+    "CreditLimit":  {
+                        "en":  "Credit Limit",
+                        "ur":  "Ú©Ø±ÛŒÚˆÙ¹ Ø­Ø¯"
+                    },
+    "SuppliersTitle":  {
+                           "en":  "Suppliers (Ø³Ù¾Ù„Ø§Ø¦Ø±Ø²) â€” Q12: full ledger",
+                           "ur":  "Ø³Ù¾Ù„Ø§Ø¦Ø±Ø² â€” Q12: Ù…Ú©Ù…Ù„ Ú©Ú¾Ø§ØªÛ"
+                       },
+    "GenerateReport":  {
+                           "en":  "Generate",
+                           "ur":  "Ø¨Ù†Ø§Ø¦ÛŒÚº"
+                       },
+    "ReportType":  {
+                       "en":  "Report Type",
+                       "ur":  "Ø±Ù¾ÙˆØ±Ù¹ Ú©ÛŒ Ù‚Ø³Ù…"
+                   },
+    "FridayRecovery":  {
+                           "en":  "Friday Recovery (Ø¬Ù…Ø¹Û â€” Jummah)",
+                           "ur":  "Ø¬Ù…Ø¹Û Ú©ÛŒ ÙˆØµÙˆÙ„ÛŒ"
+                       },
+    "WriteOffBadDebt":  {
+                            "en":  "Write Off Bad Debt (Q7)",
+                            "ur":  "Ø¨Ú¾Ø§Ø±ÛŒ Ù‚Ø±Ø¶ Ú©Ø§ Ù†Ù‚ØµØ§Ù† (Q7)"
+                        },
+    "Bills":  {
+                  "en":  "Bills",
+                  "ur":  "Ø¨Ù„"
+              },
+    "BtnAdd":  {
+                   "en":  "+ Add",
+                   "ur":  "+ Ø´Ø§Ù…Ù„"
+               },
+    "ValueLost":  {
+                      "en":  "Value Lost",
+                      "ur":  "Ù†Ù‚ØµØ§Ù†"
+                  },
+    "PrintStatement":  {
+                           "en":  "Print Statement",
+                           "ur":  "Ú¯Ø§ÛÚ© Ú©Ø§ Ø¨ÛŒØ§Ù† Ù¾Ø±Ù†Ù¹"
+                       },
+    "Step4":  {
+                  "en":  "Step 4: Configure AI / FBR (optional, v1.1)",
+                  "ur":  "Ù…Ø±Ø­Ù„Û 4: AI / FBR ØªØ±ØªÛŒØ¨ Ø¯ÛŒÚº (Ø§Ø®ØªÛŒØ§Ø±ÛŒØŒ v1.1)"
+              },
+    "CashInHand":  {
+                       "en":  "Cash in Hand (Ù†Ù‚Ø¯)",
+                       "ur":  "Ù†Ù‚Ø¯ (Cash in Hand)"
+                   },
+    "Notes":  {
+                  "en":  "Notes",
+                  "ur":  "Ù†ÙˆÙ¹Ø³"
+              },
+    "RecentActivity":  {
+                           "en":  "Recent Activity",
+                           "ur":  "Ø­Ø§Ù„ÛŒÛ Ø³Ø±Ú¯Ø±Ù…ÛŒ"
+                       },
+    "AiTitle":  {
+                    "en":  "AI Assist (Ø°ÛÛŒÙ† Ù…Ø¯Ø¯ â€” Zeheen Madad)",
+                    "ur":  "Ø°ÛÛŒÙ† Ù…Ø¯Ø¯ (AI Assist)"
+                },
+    "Backup":  {
+                   "en":  "Backup",
+                   "ur":  "Ø¨ÛŒÚ© Ø§Ù¾"
+               }
+}

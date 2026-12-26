@@ -1,0 +1,47 @@
+<Application x:Class="ALBARQ.Desktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:conv="clr-namespace:ALBARQ.Desktop.Converters"
+             ShutdownMode="OnLastWindowClose">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles.xaml" />
+                <!--
+                    Phase B2: both theme dictionaries are merged in. ThemeManager.Apply()
+                    re-orders them at runtime so the ACTIVE theme is last in the merge
+                    list, and its {Theme.*} values win on DynamicResource lookup.
+                -->
+                <ResourceDictionary Source="Themes/CeramicsTheme.xaml" />
+                <ResourceDictionary Source="Themes/WaterTanksTheme.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- Converters -->
+            <conv:BoolToVisibilityConverter x:Key="BoolToVis" />
+            <conv:InverseBoolConverter x:Key="InvBool" />
+            <conv:DecimalToCurrencyConverter x:Key="Currency" />
+            <conv:DateToShortConverter x:Key="ShortDate" />
+            <conv:KhataStatusToColorConverter x:Key="StatusColor" />
+            <conv:KhataStatusToTextConverter x:Key="StatusText" />
+            <conv:NullToBoolConverter x:Key="NullToBool" />
+            <conv:TagEqualsCurrentConverter x:Key="TagEqualsCurrent" />
+            <!-- Phase B6+: enum-to-bool (radio button mode picker) and string-to-visibility (raw OCR text pane). -->
+            <conv:EnumBoolConverter x:Key="EnumBoolConverter" />
+            <conv:StringToVisibilityConverter x:Key="StringToVisibilityConverter" />
+            <!-- Phase B18: business-unit id → "Ceramics"/"WaterTanks" label (Stock list Unit column). -->
+            <conv:BizUnitConverter x:Key="BizUnitConverter" />
+            <!-- Phase B19: grade id → "A" / "B" label (New Purchase Items grid Grade column). -->
+            <conv:GradeToLabelConverter x:Key="GradeToLabelConverter" />
+            <!-- Phase AW+ Settings fix: feedback while saving. -->
+            <conv:NullToVisibilityConverter x:Key="NullToVisibilityConverter" />
+            <conv:SaveButtonContentConverter x:Key="SaveButtonContentConverter" />
+            <conv:InverseBoolConverter x:Key="InverseBoolConverter" />
+            <!-- Phase AW+ OCR redesign: queue-row status colours + overlay visibility. -->
+            <conv:StatusToBgConverter x:Key="StatusToBgConverter" />
+            <conv:StatusToVisibilityConverter x:Key="StatusToVisibilityConverter" />
+            <!-- Phase BI Plus v15: item-summary one-liner + balance colour for the Customer Ledger view. -->
+            <conv:ItemsSummaryConverter x:Key="ItemsSummary" />
+            <conv:BalanceBrushConverter x:Key="BalanceBrush" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

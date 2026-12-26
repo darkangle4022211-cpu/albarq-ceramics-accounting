@@ -1,0 +1,334 @@
+<UserControl x:Class="ALBARQ.Desktop.Views.StockListView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.WPF;assembly=LiveChartsCore.SkiaSharpView.WPF"
+             Background="{StaticResource PageBgBrush}">
+    <UserControl.Resources>
+        <!-- Suppress the default red WPF validation error template on number fields.
+             We validate on save instead, where a single toast tells the user what's wrong. -->
+        <Style TargetType="TextBox">
+            <Setter Property="Validation.ErrorTemplate">
+                <Setter.Value>
+                    <ControlTemplate>
+                        <!-- empty template = no visual red border on bad data -->
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Left Grid: Now occupies Row 0, spanning full width -->
+        <Grid Grid.Row="0" Margin="0,0,0,12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0" Margin="0,0,0,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                    <TextBlock Text="Stock / Inventory (سٹاک)" Style="{StaticResource H1}" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,2,0,0">
+                        <Run Text="Low stock items: " />
+                        <Run Text="{Binding LowStock.Count, Mode=OneWay}" FontWeight="Bold" Foreground="{StaticResource AmberBrush}" />
+                    </TextBlock>
+                    <!-- Phase B18: filter toggles so the user can recover items they
+                         can't find (other business, or soft-deleted). Defaults off. -->
+                    <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                        <CheckBox Content="Show all businesses" IsChecked="{Binding ShowAllBusinesses, UpdateSourceTrigger=PropertyChanged}"
+                                  VerticalAlignment="Center" Margin="0,0,16,0"
+                                  ToolTip="Items normally filter to the current business (Ceramics or WaterTanks). Tick this to see items across both — useful when an item exists but you can't find it on the current business." />
+                        <CheckBox Content="Show inactive" IsChecked="{Binding ShowInactive, UpdateSourceTrigger=PropertyChanged}"
+                                  VerticalAlignment="Center"
+                                  ToolTip="Items deleted via 🗑 Delete (with backup) are soft-deleted (is_active=0). Tick this to see them — useful for recovery." />
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <!-- Phase C: per Q1 decision, the "receive stock" workflow is
+                         folded into the Stock section. Clicking opens the existing
+                         NewPurchaseView as a modal — Save creates a Purchase record
+                         + bumps item StockQty + writes a PDF to the purchases folder. -->
+                    <Button Content="📥 Receive Stock" Style="{StaticResource PrimaryButton}"
+                            Click="ReceiveStock_Click" Margin="0,0,8,0"
+                            ToolTip="Open the receive-stock form. Same as the old 'New Purchase' page — fills the items grid, true cost, expenses, and saves a PDF receipt to the purchases folder." />
+                    <Button Content="+ New Item" Style="{StaticResource SecondaryButton}" Command="{Binding NewItemCommand}" Margin="0,0,8,0" />
+                    <Button Content="✎ Edit Selected" Command="{Binding EditSelectedCommand}" />
+                </StackPanel>
+            </Grid>
+            <TextBox Grid.Row="1" Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}" Tag="Search SKU/name/color..." Margin="0,0,0,8" Padding="8,4" />
+            <Border Grid.Row="2" Style="{StaticResource Card}" Padding="0">
+                <!--
+                    Phase C: grade-grouped columns. The 🅰/🅱 emoji prefix on every
+                    grade-specific header, plus the blue A-grade and amber B-grade
+                    backgrounds, make the two groups visually distinct at a glance.
+                    Cost B + Sale B are new (per Q4 decision) — the user kept
+                    reporting "I have 50 items of grade B with cost and sale price
+                    but the list doesn't show it" because those two columns were
+                    silently missing from the grid.
+                -->
+                <DataGrid ItemsSource="{Binding Items}" SelectedItem="{Binding SelectedItem}"
+                          IsReadOnly="True" AutoGenerateColumns="False" SelectionMode="Single"
+                          HeadersVisibility="Column" GridLinesVisibility="Horizontal" AlternatingRowBackground="#F8FAFC">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="SKU" Binding="{Binding SKU}" Width="100" />
+                        <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="2*" />
+                        <DataGridCheckBoxColumn Header="Active" Binding="{Binding IsActive}" Width="50" />
+                        <DataGridTextColumn Header="Unit" Binding="{Binding BusinessUnitId, Converter={StaticResource BizUnitConverter}}" Width="80" />
+                        <DataGridTextColumn Header="Cat ID" Binding="{Binding CategoryId}" Width="50" />
+                        <DataGridTextColumn Header="Color" Binding="{Binding Color}" Width="80" />
+                        <!-- A-grade group: blue-tinted headers via CellStyle -->
+                        <DataGridTextColumn Header="🅰 Stock" Binding="{Binding StockQtyA, StringFormat=N2}" Width="72">
+                            <DataGridTextColumn.HeaderStyle>
+                                <Style TargetType="DataGridColumnHeader" BasedOn="{StaticResource {x:Type DataGridColumnHeader}}">
+                                    <Setter Property="Background" Value="#DBEAFE" />
+                                    <Setter Property="Foreground" Value="#1E3A8A" />
+                                </Style>
+                            </DataGridTextColumn.HeaderStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="🅰 Cost" Binding="{Binding WeightedCostA, StringFormat=N2}" Width="80">
+                            <DataGridTextColumn.HeaderStyle>
+                                <Style TargetType="DataGridColumnHeader" BasedOn="{StaticResource {x:Type DataGridColumnHeader}}">
+                                    <Setter Property="Background" Value="#DBEAFE" />
+                                    <Setter Property="Foreground" Value="#1E3A8A" />
+                                </Style>
+                            </DataGridTextColumn.HeaderStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="🅰 Sale" Binding="{Binding SaleRateA, StringFormat=N2}" Width="80">
+                            <DataGridTextColumn.HeaderStyle>
+                                <Style TargetType="DataGridColumnHeader" BasedOn="{StaticResource {x:Type DataGridColumnHeader}}">
+                                    <Setter Property="Background" Value="#DBEAFE" />
+                                    <Setter Property="Foreground" Value="#1E3A8A" />
+                                </Style>
+                            </DataGridTextColumn.HeaderStyle>
+                        </DataGridTextColumn>
+                        <!-- Visual separator between A and B groups -->
+                        <DataGridTextColumn Header="" Width="6" IsReadOnly="True" CanUserSort="False">
+                            <DataGridTextColumn.HeaderStyle>
+                                <Style TargetType="DataGridColumnHeader" BasedOn="{StaticResource {x:Type DataGridColumnHeader}}">
+                                    <Setter Property="Background" Value="#94A3B8" />
+                                    <Setter Property="BorderThickness" Value="0" />
+                                </Style>
+                            </DataGridTextColumn.HeaderStyle>
+                            <DataGridTextColumn.CellStyle>
+                                <Style TargetType="DataGridCell">
+                                    <Setter Property="Background" Value="#94A3B8" />
+                                    <Setter Property="BorderThickness" Value="0" />
+                                </Style>
+                            </DataGridTextColumn.CellStyle>
+                        </DataGridTextColumn>
+                        <!-- B-grade group: amber-tinted headers -->
+                        <DataGridTextColumn Header="🅱 Stock" Binding="{Binding StockQtyB, StringFormat=N2}" Width="72">
+                            <DataGridTextColumn.HeaderStyle>
+                                <Style TargetType="DataGridColumnHeader" BasedOn="{StaticResource {x:Type DataGridColumnHeader}}">
+                                    <Setter Property="Background" Value="#FEF3C7" />
+                                    <Setter Property="Foreground" Value="#92400E" />
+                                </Style>
+                            </DataGridTextColumn.HeaderStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="🅱 Cost" Binding="{Binding WeightedCostB, StringFormat=N2}" Width="80">
+                            <DataGridTextColumn.HeaderStyle>
+                                <Style TargetType="DataGridColumnHeader" BasedOn="{StaticResource {x:Type DataGridColumnHeader}}">
+                                    <Setter Property="Background" Value="#FEF3C7" />
+                                    <Setter Property="Foreground" Value="#92400E" />
+                                </Style>
+                            </DataGridTextColumn.HeaderStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="🅱 Sale" Binding="{Binding SaleRateB, StringFormat=N2}" Width="80">
+                            <DataGridTextColumn.HeaderStyle>
+                                <Style TargetType="DataGridColumnHeader" BasedOn="{StaticResource {x:Type DataGridColumnHeader}}">
+                                    <Setter Property="Background" Value="#FEF3C7" />
+                                    <Setter Property="Foreground" Value="#92400E" />
+                                </Style>
+                            </DataGridTextColumn.HeaderStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="Reorder" Binding="{Binding ReorderLevel}" Width="70" />
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Border>
+            <StackPanel Grid.Row="3" Orientation="Horizontal" Margin="0,8,0,0">
+                <Button Content="🔄 Refresh" Command="{Binding RefreshCommand}" />
+                <TextBlock Text="{Binding StatusMessage}" Style="{StaticResource Caption}" Margin="12,0,0,0" VerticalAlignment="Center" />
+            </StackPanel>
+        </Grid>
+
+        <!-- Bottom Border: Item Form now occupies Row 1, spanning full width -->
+        <Border Grid.Row="1" Style="{StaticResource Card}">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="1.5*" />
+                    <ColumnDefinition Width="1.5*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Column 0: General Info -->
+                <Grid Grid.Column="0" Margin="0,0,16,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="16" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="3" Text="Item Form" Style="{StaticResource H2}" FontSize="14" Margin="0,0,0,8" />
+
+                    <!-- SKU -->
+                    <StackPanel Grid.Row="1" Grid.Column="0">
+                        <TextBlock Text="🔖 SKU" Style="{StaticResource Caption}" />
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBox Grid.Column="0" Text="{Binding EditSku, UpdateSourceTrigger=PropertyChanged, Mode=OneWay}"
+                                     IsReadOnly="True" Background="#F1F5F9" FontWeight="SemiBold" Padding="6,4" />
+                            <Button Grid.Column="1" Content="🔄" Style="{StaticResource SecondaryButton}"
+                                    Command="{Binding RegenerateSkuCommand}" Margin="4,0,0,0" Padding="6,2" />
+                        </Grid>
+                    </StackPanel>
+
+                    <!-- Name -->
+                    <StackPanel Grid.Row="1" Grid.Column="2">
+                        <TextBlock Text="Name *" Style="{StaticResource Caption}" />
+                        <TextBox Text="{Binding EditName, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                    </StackPanel>
+
+                    <!-- Category -->
+                    <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,6,0,0">
+                        <TextBlock Text="Category" Style="{StaticResource Caption}" />
+                        <ComboBox ItemsSource="{Binding AvailableCategories}"
+                                  SelectedValuePath="Id"
+                                  DisplayMemberPath="Name"
+                                  SelectedValue="{Binding EditCategoryId, UpdateSourceTrigger=PropertyChanged}"
+                                  Text="{Binding EditCategoryText, UpdateSourceTrigger=PropertyChanged}"
+                                  IsEditable="True"
+                                  StaysOpenOnEdit="True"
+                                  Padding="6,4" />
+                    </StackPanel>
+
+                    <!-- HSN Code -->
+                    <StackPanel Grid.Row="2" Grid.Column="2" Margin="0,6,0,0">
+                        <TextBlock Text="HSN Code" Style="{StaticResource Caption}" />
+                        <TextBox Text="{Binding EditHsnCode, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                    </StackPanel>
+
+                    <!-- Color -->
+                    <StackPanel Grid.Row="3" Grid.Column="0" Margin="0,6,0,0">
+                        <TextBlock Text="Color" Style="{StaticResource Caption}" />
+                        <TextBox Text="{Binding EditColor, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                    </StackPanel>
+
+                    <!-- Unit -->
+                    <StackPanel Grid.Row="3" Grid.Column="2" Margin="0,6,0,0">
+                        <TextBlock Text="Unit" Style="{StaticResource Caption}" />
+                        <TextBox Text="{Binding EditUnit, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                    </StackPanel>
+                </Grid>
+
+                <!-- Column 1: A-Grade Specs -->
+                <StackPanel Grid.Column="1" Margin="0,0,16,0">
+                    <TextBlock Text="A-Grade Specifications" Style="{StaticResource H2}" FontSize="14" Margin="0,0,0,8" />
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="12" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Row="0" Grid.Column="0">
+                            <TextBlock Text="Stock" Style="{StaticResource Caption}" />
+                            <TextBox Text="{Binding EditStockA, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="0" Grid.Column="2">
+                            <TextBlock Text="Cost" Style="{StaticResource Caption}" />
+                            <TextBox Text="{Binding EditCostA, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,8,0,0">
+                            <TextBlock Text="Sale Rate" Style="{StaticResource Caption}" />
+                            <TextBox Text="{Binding EditSaleA, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="1" Grid.Column="2" Margin="0,8,0,0">
+                            <TextBlock Text="MRP" Style="{StaticResource Caption}" />
+                            <TextBox Text="{Binding EditMrpA, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+
+                <!-- Column 2: B-Grade Specs + Reorder + Actions -->
+                <Grid Grid.Column="2">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Text="B-Grade &amp; Reorder" Style="{StaticResource H2}" FontSize="14" Margin="0,0,0,8" />
+
+                    <Grid Grid.Row="1">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="12" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Row="0" Grid.Column="0">
+                            <TextBlock Text="Stock" Style="{StaticResource Caption}" />
+                            <TextBox Text="{Binding EditStockB, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="0" Grid.Column="2">
+                            <TextBlock Text="Cost" Style="{StaticResource Caption}" />
+                            <TextBox Text="{Binding EditCostB, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,8,0,0">
+                            <TextBlock Text="Sale Rate" Style="{StaticResource Caption}" />
+                            <TextBox Text="{Binding EditSaleB, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="1" Grid.Column="2" Margin="0,8,0,0">
+                            <TextBlock Text="MRP" Style="{StaticResource Caption}" />
+                            <TextBox Text="{Binding EditMrpB, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                        </StackPanel>
+                    </Grid>
+
+                    <StackPanel Grid.Row="2" Margin="0,8,0,0">
+                        <TextBlock Text="Reorder Level" Style="{StaticResource Caption}" />
+                        <TextBox Text="{Binding EditReorderLevel, UpdateSourceTrigger=LostFocus}" Padding="6,4" KeyDown="TextBox_KeyDown" />
+                    </StackPanel>
+
+                    <!-- Sticky action bar at the very bottom of the grid -->
+                    <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+                        <Button Content="🗑 Delete (with backup)" Command="{Binding DeleteSelectedCommand}" Style="{StaticResource SecondaryButton}" Background="#FEE2E2" Foreground="#991B1B" Margin="0,0,8,0" Padding="12,6" />
+                        <Button Content="💾 Save Item" Style="{StaticResource PrimaryButton}" Command="{Binding SaveCommand}" Padding="16,6" />
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

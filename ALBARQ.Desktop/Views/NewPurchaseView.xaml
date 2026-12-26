@@ -1,0 +1,265 @@
+<UserControl x:Class="ALBARQ.Desktop.Views.NewPurchaseView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource PageBgBrush}">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="24">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0" Text="New Purchase (نئی خریداری) — True Cost Engine"
+                       Style="{StaticResource H1}" Margin="0,0,0,12" />
+
+            <!-- Step 1: Header — Supplier + truck + driver + date + billty (Phase B14) -->
+            <Border Grid.Row="1" Style="{StaticResource Card}" Margin="0,0,0,12"
+                    BorderThickness="3,1,1,1" BorderBrush="{StaticResource PrimaryRedBrush}">
+                <StackPanel>
+                    <TextBlock Text="🚚  1)  Header — Supplier, Truck, Driver, Date, Billty"
+                               Style="{StaticResource H2}" FontWeight="Bold" Margin="0,0,0,8" />
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0" Margin="0,0,8,0">
+                            <TextBlock Text="🏭 Supplier (سپلائر)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold" />
+                            <ComboBox ItemsSource="{Binding Suppliers}"
+                                      SelectedItem="{Binding SelectedSupplier, UpdateSourceTrigger=PropertyChanged}"
+                                      DisplayMemberPath="Name" IsEditable="True" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Margin="4,0">
+                            <TextBlock Text="🚛 Truck No. (مزدا نمبر)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold" />
+                            <TextBox Text="{Binding TruckNumber}" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="2" Margin="4,0">
+                            <TextBlock Text="👤 Driver (ڈرائیور)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold" />
+                            <TextBox Text="{Binding DriverName}" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="3" Margin="4,0">
+                            <TextBlock Text="📅 Date (تاریخ)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold" />
+                            <DatePicker SelectedDate="{Binding PurchaseDate}" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="4" Margin="8,0,0,0">
+                            <TextBlock Text="🧾 Billty No. (بِلٹی نمبر)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold"
+                                       ToolTip="Driver's freight receipt chit — the small receipt the truck driver hands over at delivery." />
+                            <TextBox Text="{Binding BilltyNumber, UpdateSourceTrigger=PropertyChanged}" />
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <!-- Step 2: Items from stock -->
+            <Border Grid.Row="2" Style="{StaticResource Card}" Padding="0" Margin="0,0,0,12"
+                    BorderThickness="3,1,1,1" BorderBrush="{StaticResource EmeraldBrush}">
+                <StackPanel>
+                    <Grid Margin="16,12,16,8">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0"
+                                   Text="📦  2)  Items Purchased (اشیاء) — pick from your stock list below"
+                                   Style="{StaticResource H2}" FontWeight="Bold" VerticalAlignment="Center" />
+                        <Button Grid.Column="1" Content="➕ Add Item" Style="{StaticResource EmeraldButton}"
+                                Command="{Binding AddLineCommand}" Padding="16,6" FontWeight="Bold" />
+                    </Grid>
+                    <Grid>
+                        <DataGrid ItemsSource="{Binding Lines}" MinHeight="140">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="#" Binding="{Binding Sequence}" Width="32" />
+                                <DataGridTextColumn Header="🔖 SKU" Binding="{Binding SelectedItem.SKU}" Width="90"
+                                                    IsReadOnly="True" />
+                                <DataGridTemplateColumn Header="📦 Product" Width="2*" MinWidth="140">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <ComboBox ItemsSource="{Binding DataContext.Items, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                      SelectedItem="{Binding SelectedItem, UpdateSourceTrigger=PropertyChanged}"
+                                                      DisplayMemberPath="Name"
+                                                      IsEditable="True"
+                                                      IsTextSearchEnabled="True"
+                                                      TextSearch.TextPath="Name" />
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTextColumn Header="🎨 Color" Binding="{Binding ItemColor, UpdateSourceTrigger=PropertyChanged}" Width="80" />
+                                <DataGridTextColumn Header="📂 Cat" Binding="{Binding SelectedItem.CategoryId}" Width="44"
+                                                    IsReadOnly="True" />
+                                <DataGridTextColumn Header="📊 On Hand" Binding="{Binding SelectedItem.StockQtyA, StringFormat=N2}" Width="68"
+                                                    IsReadOnly="True" />
+                                <DataGridTextColumn Header="🏷 Grade" Binding="{Binding GradeId, Converter={StaticResource GradeToLabelConverter}, UpdateSourceTrigger=PropertyChanged}" Width="58" />
+                                <DataGridTextColumn Header="🔢 Qty" Binding="{Binding Quantity, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" Width="60" />
+                                <DataGridTextColumn Header="📈 Rate" Binding="{Binding PurchaseRate, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" Width="80" />
+                                <DataGridTextColumn Header="💰 Cur Cost" Binding="{Binding SelectedItem.WeightedCostA, StringFormat=N2}" Width="78"
+                                                    IsReadOnly="True" />
+                                <DataGridTextColumn Header="🛒 Sale" Binding="{Binding SelectedItem.SaleRateA, StringFormat=N2}" Width="78"
+                                                    IsReadOnly="True" />
+                                <DataGridTextColumn Header="📈 Markup" Width="80" IsReadOnly="True"
+                                                    Binding="{Binding SaleMarkupDisplay, Mode=OneWay}">
+                                </DataGridTextColumn>
+                                <DataGridTextColumn Header="📦 Share" Binding="{Binding ExpenseShare, StringFormat=N2}" IsReadOnly="True" Width="78" />
+                                <DataGridTextColumn Header="✨ True Cost" Binding="{Binding TrueCost, StringFormat=N2}" IsReadOnly="True" Width="86">
+                                    <DataGridTextColumn.ElementStyle>
+                                        <Style TargetType="TextBlock">
+                                            <Setter Property="Foreground" Value="{StaticResource EmeraldBrush}" />
+                                            <Setter Property="FontWeight" Value="SemiBold" />
+                                        </Style>
+                                    </DataGridTextColumn.ElementStyle>
+                                </DataGridTextColumn>
+                                <DataGridTemplateColumn Width="44">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <Button Content="🗑" Background="Transparent" Foreground="{StaticResource ErrorRedBrush}" BorderThickness="0"
+                                                    Command="{Binding DataContext.RemoveLineCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                    CommandParameter="{Binding}" />
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                        <!-- Empty-state hint when no products are loaded -->
+                        <Border Background="#FEF3C7" Padding="12,8" CornerRadius="4"
+                                HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,8,0,0"
+                                Visibility="{Binding ShowEmptyStateHint, Converter={StaticResource BoolToVis}}">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="⚠️  No products in stock.  " FontWeight="SemiBold" />
+                                <Button Content="➕ Add Product" Style="{StaticResource SecondaryButton}" Padding="8,2" Click="GoToStock_Click" />
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <!-- Step 3: Per-Purchase Expenses — POLISHED FOR VISIBILITY -->
+            <Border Grid.Row="3" Style="{StaticResource Card}" Margin="0,0,0,12"
+                    BorderThickness="3,1,1,1" BorderBrush="{StaticResource SecondaryBlueBrush}">
+                <StackPanel>
+                    <TextBlock Text="💸  3)  Per-Purchase Expenses (خرچہ) — Mazdoori, Parali, Transport, Damaged"
+                               Style="{StaticResource H2}" FontWeight="Bold" Margin="0,0,0,8" />
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0" Margin="0,0,8,0">
+                            <TextBlock Text="👷 Mazdoori (مزدوری — Labor)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold" />
+                            <TextBox Text="{Binding MazdooriAmount, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" FontSize="15" Height="38" Padding="6,0" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Margin="4,0">
+                            <TextBlock Text="📦 Parali (پرالی — Packaging)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold" />
+                            <TextBox Text="{Binding ParaliAmount, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" FontSize="15" Height="38" Padding="6,0" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="2" Margin="4,0">
+                            <TextBlock Text="🚚 Transport (ٹرانسپورٹ)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold" />
+                            <TextBox Text="{Binding TransportAmount, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" FontSize="15" Height="38" Padding="6,0" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="3" Margin="4,0">
+                            <TextBlock Text="💥 Damaged (ٹوٹا — auto)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold"
+                                       ToolTip="Auto-filled from the Damaged Items table below." />
+                            <TextBox Text="{Binding DamagedGoodsAmount, StringFormat=N2}" IsReadOnly="True" Background="#F1F5F9"
+                                     FontSize="15" Height="38" Padding="6,0" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="4" Margin="8,0,0,0">
+                            <TextBlock Text="🧾 Billty (بِلٹی — see top)" Style="{StaticResource Caption}" Margin="0,0,0,4" FontWeight="SemiBold"
+                                       ToolTip="Billty number is also at the top of the form (next to Truck/Driver). Mirrored here for the expenses summary view." />
+                            <TextBox Text="{Binding BilltyNumber, UpdateSourceTrigger=PropertyChanged}" FontSize="15" Height="38" Padding="6,0" />
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <!-- Step 4: Damaged items (Q3: owner decides per item) -->
+            <Border Grid.Row="4" Style="{StaticResource Card}" Margin="0,0,0,12"
+                    BorderThickness="3,1,1,1" BorderBrush="{StaticResource AmberBrush}">
+                <StackPanel>
+                    <Grid Margin="16,12,16,8">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="💥  4)  Damaged Items (توٹے پھوٹے) — Q3: owner decides per item"
+                                   Style="{StaticResource H2}" FontWeight="Bold" VerticalAlignment="Center" />
+                        <Button Grid.Column="1" Content="➕ Add Damaged Item" Style="{StaticResource AmberButton}"
+                                Command="{Binding AddDamagedCommand}" Padding="16,6" FontWeight="Bold" />
+                    </Grid>
+                    <DataGrid ItemsSource="{Binding Damaged}" MaxHeight="180">
+                        <DataGrid.Columns>
+                            <DataGridTemplateColumn Header="Item" Width="2*">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <ComboBox ItemsSource="{Binding DataContext.Items, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                  SelectedItem="{Binding SelectedItem, UpdateSourceTrigger=PropertyChanged}"
+                                                  DisplayMemberPath="Name"
+                                                  IsTextSearchEnabled="True" TextSearch.TextPath="Name" />
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="Color" Binding="{Binding ItemColor, UpdateSourceTrigger=PropertyChanged}" Width="80" />
+                            <DataGridTextColumn Header="Qty" Binding="{Binding Quantity, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" Width="60" />
+                            <DataGridTextColumn Header="Rate" Binding="{Binding Rate, UpdateSourceTrigger=PropertyChanged, StringFormat=N2}" Width="80" />
+                            <DataGridTextColumn Header="Value Lost" Binding="{Binding ValueLost, StringFormat=N2}" IsReadOnly="True" Width="100">
+                                <DataGridTextColumn.ElementStyle>
+                                    <Style TargetType="TextBlock">
+                                        <Setter Property="Foreground" Value="{StaticResource ErrorRedBrush}" />
+                                        <Setter Property="FontWeight" Value="SemiBold" />
+                                    </Style>
+                                </DataGridTextColumn.ElementStyle>
+                            </DataGridTextColumn>
+                            <DataGridTemplateColumn Header="Disposition" Width="120">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <ComboBox SelectedIndex="{Binding DispositionId}">
+                                            <ComboBoxItem Content="Write-off" Tag="1" />
+                                            <ComboBoxItem Content="B-grade" Tag="2" />
+                                        </ComboBox>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="Reason" Binding="{Binding Reason, UpdateSourceTrigger=PropertyChanged}" Width="*" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </StackPanel>
+            </Border>
+
+            <!-- Step 5: Grand total calculator + Save -->
+            <Grid Grid.Row="5">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Border Grid.Column="0" Background="{StaticResource PrimaryRedBrush}" CornerRadius="8"
+                        Padding="20,14" Margin="0,0,12,0">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="🧮  5)  Items Subtotal" Style="{StaticResource Caption}" Foreground="#FFE4E6" FontWeight="SemiBold" />
+                        <TextBlock Text="{Binding TotalItemValue, Converter={StaticResource Currency}, StringFormat=N2}"
+                                   FontSize="18" FontWeight="Bold" Foreground="White" />
+                        <TextBlock Text="🏁  GRAND TOTAL  (items + all expenses)"
+                                   Style="{StaticResource Caption}" Margin="0,8,0,0" Foreground="#FFE4E6" FontWeight="SemiBold" />
+                        <TextBlock Text="{Binding GrandTotal, Converter={StaticResource Currency}, StringFormat=N2}"
+                                   FontSize="32" FontWeight="Bold" Foreground="White" />
+                    </StackPanel>
+                </Border>
+                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                    <Button Content="💾  Save Purchase" Style="{StaticResource PrimaryButton}"
+                            Command="{Binding SaveCommand}" Height="60" Padding="24,0" FontSize="18" FontWeight="Bold" />
+                    <TextBlock Text="📁 Also writes a JSON copy" Style="{StaticResource Caption}" Margin="0,4,0,0" HorizontalAlignment="Center" />
+                    <TextBlock Text="to %LOCALAPPDATA%\ALBARQ\purchases\" Style="{StaticResource Caption}" HorizontalAlignment="Center" FontSize="11" />
+                    <Button Content="📜 View All Purchases" Style="{StaticResource SecondaryButton}"
+                            Margin="0,8,0,0" Padding="12,6" Click="GoToPurchaseList_Click"
+                            HorizontalAlignment="Center" />
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

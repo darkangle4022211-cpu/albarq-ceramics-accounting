@@ -1,0 +1,14 @@
+[2026-06-16 17:17:16.632] [00004388] === Logging started ===
+[2026-06-16 17:17:16.676] [00004388] Executing: "C:\Program Files\dotnet\dotnet.exe" publish ALBARQ.Desktop -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o publish-standalone, PID: 17288, PPID: 19816
+[2026-06-16 17:17:16.682] [00004388] IsElevated: False
+[2026-06-16 17:17:16.683] [00004388] Is64BitProcess: True
+[2026-06-16 17:17:16.683] [00004388] RebootPending: False
+[2026-06-16 17:17:16.683] [00004388] ProcessorArchitecture: amd64
+[2026-06-16 17:17:16.683] [00004388] HostArchitecture: x64
+[2026-06-16 17:17:16.683] [00004388] SdkDirectory: 6.0.428
+[2026-06-16 17:17:16.683] [00004388] VerifySignatures: False
+[2026-06-16 17:17:16.683] [00004388] SDK feature band: 6.0.400
+[2026-06-16 17:17:50.589] [00004388] Shutting down
+[2026-06-16 17:17:50.589] [00004388] Shutdown completed.
+[2026-06-16 17:17:50.589] [00004388] Restart required: False
+[2026-06-16 17:17:50.589] [00004388] === Logging ended ===

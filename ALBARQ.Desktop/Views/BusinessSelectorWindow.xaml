@@ -1,0 +1,95 @@
+<Window x:Class="ALBARQ.Desktop.Views.BusinessSelectorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="AL-BARQ — Select Business"
+        Icon="/Resources/albarq.ico"
+        Height="640" Width="900"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#0F172A">
+    <Window.Resources>
+        <!-- Big clickable tile style for each business -->
+        <Style x:Key="BusinessTile" TargetType="Border">
+            <Setter Property="Background" Value="#1E293B" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="32,28" />
+            <Setter Property="Margin" Value="0,0,16,0" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#334155" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="48">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="AL-BARQ" FontSize="36" FontWeight="Bold" Foreground="#C8102E" />
+            <TextBlock Text="Business Management System" FontSize="14" Foreground="#94A3B8" Margin="0,2,0,0" />
+        </StackPanel>
+
+        <TextBlock Grid.Row="1" Margin="0,32,0,8" Text="Select a business to manage" FontSize="20" Foreground="White" FontWeight="SemiBold" />
+        <TextBlock Grid.Row="1" Margin="0,32,0,8" HorizontalAlignment="Right" VerticalAlignment="Center"
+                   Text="یہ ایپ دو الگ الگ کاروباروں کے لیے بنائی گئی ہے"
+                   FontSize="11" Foreground="#64748B" />
+
+        <!-- Business tiles -->
+        <Grid Grid.Row="2" Margin="0,16,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- Ceramics tile -->
+            <Border Grid.Column="0" Style="{StaticResource BusinessTile}" MouseLeftButtonUp="CeramicsTile_Click">
+                <StackPanel>
+                    <TextBlock Text="🏭" FontSize="56" />
+                    <TextBlock Text="Ceramics" FontSize="28" FontWeight="Bold" Foreground="White" Margin="0,8,0,0" />
+                    <TextBlock Text="سرامکس" FontSize="20" Foreground="#94A3B8" Margin="0,2,0,0" />
+                    <TextBlock TextWrapping="Wrap" Foreground="#CBD5E1" FontSize="12" Margin="0,16,0,0">
+                        Tiles, sanitary, hardware. Track items by A/B grade, weighted-average cost,
+                        and snapshot the cost at sale time so historical profit is frozen.
+                    </TextBlock>
+                    <TextBlock Text="Stock • A/B Grade Transfer • Sales Register • Khata"
+                               FontSize="10" Foreground="#64748B" Margin="0,16,0,0" />
+                    <Button Content="Open Ceramics →" Style="{StaticResource PrimaryButton}"
+                            HorizontalAlignment="Left" Margin="0,16,0,0"
+                            Click="CeramicsTile_Click" />
+                </StackPanel>
+            </Border>
+
+            <!-- Water Tanks tile -->
+            <Border Grid.Column="1" Style="{StaticResource BusinessTile}" MouseLeftButtonUp="WaterTanksTile_Click">
+                <StackPanel>
+                    <TextBlock Text="💧" FontSize="56" />
+                    <TextBlock Text="Water Tanks" FontSize="28" FontWeight="Bold" Foreground="White" Margin="0,8,0,0" />
+                    <TextBlock Text="واٹر ٹینکس" FontSize="20" Foreground="#94A3B8" Margin="0,2,0,0" />
+                    <TextBlock TextWrapping="Wrap" Foreground="#CBD5E1" FontSize="12" Margin="0,16,0,0">
+                        Truck tracking, capacity-based inventory, and customer deliveries.
+                        No A/B grade — tanks are either in stock or out. Customers ledger in Rs.
+                    </TextBlock>
+                    <TextBlock Text="Trucks • Capacity Stock • Deliveries • Customers"
+                               FontSize="10" Foreground="#64748B" Margin="0,16,0,0" />
+                    <Button Content="Open Water Tanks →" Style="{StaticResource PrimaryButton}"
+                            HorizontalAlignment="Left" Margin="0,16,0,0" Background="#0EA5E9" Foreground="White"
+                            Click="WaterTanksTile_Click" />
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- Footer note -->
+        <TextBlock Grid.Row="3" Margin="0,16,0,0" HorizontalAlignment="Center"
+                   Text="Each business has its own data, customers, and stock. You can switch from the main window at any time."
+                   FontSize="11" Foreground="#64748B" />
+    </Grid>
+</Window>
